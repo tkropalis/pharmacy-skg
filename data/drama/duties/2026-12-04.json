@@ -7,49 +7,9 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-11-29T13:29:12.027Z"
+        "uploadedAt": "2026-11-29T22:43:56.471Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521020550",
-              "name": "ΖΑΒΕΡΔΑ ΧΑΡΑ-ΓΙΑΝΝΑΚΗ Ο.Ε.",
-              "address": "ΛΕΩΦ. ΣΤΡΑΤΟΎ 2",
-              "locality": "Δράμα",
-              "phone": "2521020550"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "10:00 ΕΩΣ 19:00",
-          "hours": {
-            "from": "10:00",
-            "to": "19:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521032233",
-              "name": "Σ.Φ. ΜΙΧΑΗΛΙΔΟΥ Μ. - ΚΛΕΪΔΗΣ Α. Ο.Ε.",
-              "address": "19ΗΣ ΜΑΪ́ΟΥ 71",
-              "locality": "Δράμα",
-              "phone": "2521032233"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -72,6 +32,26 @@
         },
         {
           "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521020550",
+              "name": "ΖΑΒΕΡΔΑ ΧΑΡΑ-ΓΙΑΝΝΑΚΗ Ο.Ε.",
+              "address": "ΛΕΩΦ. ΣΤΡΑΤΟΎ 2",
+              "locality": "Δράμα",
+              "phone": "2521020550"
+            }
+          ]
+        },
+        {
+          "kind": "day",
           "heading": "17:30 ΕΩΣ 21:00",
           "hours": {
             "from": "17:30",
@@ -87,6 +67,26 @@
               "address": "ΔΡΑΜΑ",
               "locality": "Δράμα",
               "phone": ""
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "10:00 ΕΩΣ 19:00",
+          "hours": {
+            "from": "10:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521032233",
+              "name": "Σ.Φ. ΜΙΧΑΗΛΙΔΟΥ Μ. - ΚΛΕΪΔΗΣ Α. Ο.Ε.",
+              "address": "19ΗΣ ΜΑΪ́ΟΥ 71",
+              "locality": "Δράμα",
+              "phone": "2521032233"
             }
           ]
         }

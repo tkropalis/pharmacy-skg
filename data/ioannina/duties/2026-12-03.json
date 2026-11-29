@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-11-29T13:29:57.568Z"
+        "uploadedAt": "2026-11-29T22:44:40.514Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651066590",
-              "name": "Σ.Φ. ΖΗΚΟΥ ΑΝΝΑ - ΠΑΠΑΝΔΡΕΟΥ ΑΡΙΣΤΟΤΕΛΗΣ",
-              "address": "ΠΛΑΤΕΙΑ ΟΜΗΡΟΥ 12",
-              "locality": "Ιωάννινα",
-              "phone": "2651066590"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "Μ.ΑΛΕΞΑΝΔΡΟΥ & ΒΟΡΕΙΟΥ ΗΠΕΙΡΟΥ 1",
               "locality": "Ιωάννινα",
               "phone": "2651030247"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651066590",
+              "name": "Σ.Φ. ΖΗΚΟΥ ΑΝΝΑ - ΠΑΠΑΝΔΡΕΟΥ ΑΡΙΣΤΟΤΕΛΗΣ",
+              "address": "ΠΛΑΤΕΙΑ ΟΜΗΡΟΥ 12",
+              "locality": "Ιωάννινα",
+              "phone": "2651066590"
             }
           ]
         }
