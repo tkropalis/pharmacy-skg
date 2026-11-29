@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "groups": [
+    {
+      "id": "ioannina",
+      "name": "Ιωάννινα",
+      "source": {
+        "url": "https://ioannina.efhmeries.gr/",
+        "uploadedAt": "2026-11-29T13:29:57.568Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651022901",
+              "name": "ΛΙΟΛΙΟΥ ΠΑΡΑΣΚΕΥΗ - ΜΑΡΙΑ",
+              "address": "28 ΟΚΤΩΒΡΙΟΥ 55",
+              "locality": "Ιωάννινα",
+              "phone": "2651022901"
+            },
+            {
+              "pharmacyId": "2651003516",
+              "name": "ΜΠΡΑΧΑΝΤΙΝΗΣ ΙΑΣΩΝ",
+              "address": "ΣΤΑΥΡΙΑΚΟΥ 8 & ΕΛΕΥΘΕΡΙΑΣ",
+              "locality": "Ιωάννινα",
+              "phone": "2651003516"
+            },
+            {
+              "pharmacyId": "2651064534",
+              "name": "ΠΑΠΑΓΕΩΡΓΙΟΥ ΧΡΙΣΤΙΝΑ",
+              "address": "ΘΩΜΑ ΠΑΣΧΙΔΗ 2 ΑΜΠΕΛΟΚΗΠΟΙ",
+              "locality": "Ιωάννινα",
+              "phone": "2651064534"
+            },
+            {
+              "pharmacyId": "2651030640",
+              "name": "ΠΑΠΑΓΕΩΡΓΙΟΥ ΧΡΥΣΑΝΘΗ-ΝΙΚΟΛΕΤΤΑ",
+              "address": "ΓΡΗΓΟΡΙΟΥ ΣΑΚΚΑ 9",
+              "locality": "Ιωάννινα",
+              "phone": "2651030640"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651040370",
+              "name": "ΣΕΚΚΑ ΑΛΕΞΑΝΔΡΑ – ΣΕΒΑΣΤΗ",
+              "address": "ΚΕΝΑΝ ΜΕΣΣΑΡΕ & ΕΥΡΙΠΙΔΗ ΓΩΝΙΑ",
+              "locality": "Ιωάννινα",
+              "phone": "2651040370"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

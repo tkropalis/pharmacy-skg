@@ -55,7 +55,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.52688,
         "lon": 22.2033584,
@@ -233,6 +233,27 @@
       }
     },
     {
+      "id": "2331025000",
+      "name": "ΤΥΡΙΝΤΖΗΣ ΑΝΕΣΤΗΣ & ΣΙΑ ΟΕ",
+      "address": "ΕΞΩΘΕΝ ΝΟΣΟΚΟΜΕΙΟΥ ΒΕΡΟΙΑΣ",
+      "locality": "Βέροια",
+      "postcode": null,
+      "phone": "2331025000",
+      "groupId": "imathia",
+      "sources": [
+        "iteq-imathia"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "location": {
+        "lat": 40.5038433,
+        "lon": 22.2170949,
+        "ref": "https://imathia.efhmeries.gr/Home/Details/6370",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2331025130",
       "name": "ΚΑΛΟΚΥΡΗ ΕΛΙΣΑΒΕΤ",
       "address": "ΕΛ. ΒΕΝΙΖΈΛΟΥ 28",
@@ -328,7 +349,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.5278383,
         "lon": 22.2047059,
@@ -370,7 +391,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.5291408,
         "lon": 22.2037712,
@@ -475,7 +496,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.5545487,
         "lon": 22.2539374,
@@ -811,7 +832,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.5272051,
         "lon": 22.2033525,
@@ -979,7 +1000,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.6267951,
         "lon": 22.0711161,
@@ -1210,7 +1231,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.6298234,
         "lon": 22.0688401,
@@ -1399,7 +1420,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.6259441,
         "lon": 22.4394364,
@@ -1525,7 +1546,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 40.6279304,
         "lon": 22.4412141,

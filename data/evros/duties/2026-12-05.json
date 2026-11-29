@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "groups": [
+    {
+      "id": "evros",
+      "name": "Έβρος",
+      "source": {
+        "url": "https://evros.efhmeries.gr/",
+        "uploadedAt": "2026-11-29T13:29:25.532Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551083638",
+              "name": "Σ.Φ. ΠΑΓΙΑΝΝΙΔΟΥ Θ.-ΚΟΥΚΟΥΒΗ Ι.",
+              "address": "Ηροδότου & Προκόπη 14 (προς Παλαγία)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551083638"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2552112450",
+              "name": "ΖΗΣΙΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "Λ. ΒΑΣ. ΚΩΝΣΤΑΝΤΙΝΟΥ 36",
+              "locality": "Ορεστιάδα",
+              "phone": "2552112450"
+            },
+            {
+              "pharmacyId": "2553022322",
+              "name": "ΠΑΤΣΟΥΡΙΔΗΣ ΠΑΡΑΣΚΕΥΑΣ",
+              "address": "ΒΑΣ. ΑΛΕΞΑΝΔΡΟΥ 24",
+              "locality": "Διδυμότειχο",
+              "phone": "2553022322"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2554024303",
+              "name": "ΡΟΚΚΑ ΘΕΟΔΩΡΑ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 88",
+              "locality": "Σουφλί",
+              "phone": "2554024303"
+            },
+            {
+              "pharmacyId": "2554042042",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
+              "address": "ΝΙΚΗΣ 19",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042042"
+            },
+            {
+              "pharmacyId": "2555022744",
+              "name": "ΧΑΤΖΗ ΔΗΜΗΤΡΑ",
+              "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
+              "locality": "Φέρες",
+              "phone": "2555022744"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551026214",
+              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
+              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551026214"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:30-14:00",
+          "hours": {
+            "from": "08:30",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2552029290",
+              "name": "ΚΑΦΕΤΖΗ Π. ΚΛΕΟΝΙΚΗ",
+              "address": "ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ 190",
+              "locality": "Ορεστιάδα",
+              "phone": "2552029290"
+            },
+            {
+              "pharmacyId": "2552029084",
+              "name": "ΜΠΕΔΡΕΛΗΣ ΧΡΙΣΤΟΔΟΥΛΟΣ",
+              "address": "ΑΓ. ΘΕΟΔΩΡΩΝ 150",
+              "locality": "Ορεστιάδα",
+              "phone": "2552029084"
+            },
+            {
+              "pharmacyId": "2552022456",
+              "name": "Σ.Φ ΚΑΛΛΙΝΑΚΗ Π-ΤΣΑΒΔΑΡΙΔΟΥ Δ",
+              "address": "ΕΥΡΙΠΙΔΟΥ 17",
+              "locality": "Ορεστιάδα",
+              "phone": "2552022456"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00-14:30",
+          "hours": {
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2553023544",
+              "name": "ΠΑΡΑΣΚΕΥΟΠΟΥΛΟΣ ΙΩΑΝΝΗΣ",
+              "address": "ΒΕΝΙΖΕΛΟΥ 101",
+              "locality": "Διδυμότειχο",
+              "phone": "2553023544"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -34,7 +34,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 39.6563027,
         "lon": 20.8404604,
@@ -244,7 +244,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-10-21",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 39.6671606,
         "lon": 20.851807,
@@ -669,6 +669,27 @@
         "lat": 39.6669793,
         "lon": 20.8531542,
         "ref": "https://ioannina.efhmeries.gr/Home/Details/5046",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2651030640",
+      "name": "ΠΑΠΑΓΕΩΡΓΙΟΥ ΧΡΥΣΑΝΘΗ-ΝΙΚΟΛΕΤΤΑ",
+      "address": "ΓΡΗΓΟΡΙΟΥ ΣΑΚΚΑ 9",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651030640",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "location": {
+        "lat": 39.6645284,
+        "lon": 20.8507529,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5172",
         "source": "list",
         "precision": "exact"
       }
@@ -1189,7 +1210,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-05",
       "location": {
         "lat": 39.6525388,
         "lon": 20.8487308,
@@ -1404,6 +1425,27 @@
         "lat": 39.6588612,
         "lon": 20.8511128,
         "ref": "https://ioannina.efhmeries.gr/Home/Details/5010",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2651064534",
+      "name": "ΠΑΠΑΓΕΩΡΓΙΟΥ ΧΡΙΣΤΙΝΑ",
+      "address": "ΘΩΜΑ ΠΑΣΧΙΔΗ 2 ΑΜΠΕΛΟΚΗΠΟΙ",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651064534",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "location": {
+        "lat": 39.6776092,
+        "lon": 20.8365827,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5169",
         "source": "list",
         "precision": "exact"
       }

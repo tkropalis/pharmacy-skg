@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "groups": [
+    {
+      "id": "pella",
+      "name": "Πέλλα",
+      "source": {
+        "url": "https://pella.efhmeries.gr/",
+        "uploadedAt": "2026-11-29T13:31:10.188Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382029108",
+              "name": "ΑΘΑΝΑΣΙΑΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΠΛΑΣΤΗΡΑ 29",
+              "locality": "Γιαννιτσά",
+              "phone": "2382029108"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2384023066",
+              "name": "ΖΙΑΚΑΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΚΥΠΡΟΥ 33",
+              "locality": "Αριδαία",
+              "phone": "2384023066"
+            },
+            {
+              "pharmacyId": "2381024131",
+              "name": "ΜΟΝΑ ΚΑΛΛΙΟΠΗ",
+              "address": "ΑΘΑΝΑΣΙΟΥ ΣΤΟΓΙΟΥ 22",
+              "locality": "Έδεσσα",
+              "phone": "2381024131"
+            },
+            {
+              "pharmacyId": "2382083233",
+              "name": "Σ.Φ. ΜΑΜΑΓΚΙΝΙΔΟΥ ΕΜΜΑΝΟΥΕΛΑ - ΚΥΡΙΑΚΙΔΗΣ ΕΥΑΓΓΕΛΟΣ",
+              "address": "ΜΠΑΦΡΑΣ 18",
+              "locality": "Γιαννιτσά",
+              "phone": "2382083233"
+            },
+            {
+              "pharmacyId": "2381089980",
+              "name": "ΦΑΝΤΙΔΟΥ ΕΙΡΗΝΗ",
+              "address": "ΑΡΓΥΡΟΥΠΟΛΕΩΣ 23",
+              "locality": "Σκύδρα",
+              "phone": "2381089980"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382062100",
+              "name": "Σ.Φ. ΑΔΑΜΙΔΗΣ ΘΕΟΔΟΣΙΟΣ -ΑΔΑΜΙΔΟΥ ΜΑΡΘΑ",
+              "address": "ΒΑΣ. ΠΑΥΛΟΥ 77",
+              "locality": "Κρύα Βρύση",
+              "phone": "2382062100"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
