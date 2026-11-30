@@ -7,9 +7,29 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-11-29T22:45:54.599Z"
+        "uploadedAt": "2026-11-30T15:38:46.562Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351028889",
+              "name": "ΡΑΦΤΟΠΟΥΛΟΣ ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΜΕΓ. ΑΛΕΞΆΝΔΡΟΥ 60",
+              "locality": "Κατερίνη",
+              "phone": "2351028889"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -123,26 +143,6 @@
               "address": "ΒΑΣ. ΚΩΝΣΤΑΝΤΙΝΟΥ 56",
               "locality": "Λιτόχωρο",
               "phone": "2352301789"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351028889",
-              "name": "ΡΑΦΤΟΠΟΥΛΟΣ ΔΗΜΗΤΡΙΟΣ",
-              "address": "ΜΕΓ. ΑΛΕΞΆΝΔΡΟΥ 60",
-              "locality": "Κατερίνη",
-              "phone": "2351028889"
             }
           ]
         }

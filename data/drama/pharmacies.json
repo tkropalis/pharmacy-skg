@@ -412,7 +412,7 @@
         "iteq-drama"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-06",
       "location": {
         "lat": 41.150828,
         "lon": 24.1476356,
@@ -832,7 +832,7 @@
         "iteq-drama"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-06",
       "location": {
         "lat": 41.1500336,
         "lon": 24.1476403,
@@ -979,7 +979,7 @@
         "iteq-drama"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-06",
       "location": {
         "lat": 41.1494561,
         "lon": 24.1485122,
@@ -1168,13 +1168,34 @@
         "iteq-drama"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-10-28",
       "location": {
         "lat": 41.1502273,
         "lon": 24.1469489,
         "ref": "https://drama.efhmeries.gr/Home/Details/3184",
         "source": "list",
         "precision": "exact"
+      }
+    },
+    {
+      "id": "x-b88167e1e4",
+      "name": "10:00-19:00 ΕΚΤΑΚΤΗ ΕΦΗΜΕΡΙΑ",
+      "address": "ΔΡΑΜΑ",
+      "locality": "Δράμα",
+      "postcode": null,
+      "phone": null,
+      "groupId": "drama",
+      "sources": [
+        "iteq-drama"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-06",
+      "location": {
+        "lat": 41.149912,
+        "lon": 24.146884,
+        "source": "nominatim",
+        "precision": "locality",
+        "ref": "Δράμα"
       }
     }
   ]

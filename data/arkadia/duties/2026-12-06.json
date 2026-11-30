@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "groups": [
+    {
+      "id": "arkadia",
+      "name": "Αρκαδία",
+      "source": {
+        "url": "https://arkadia.efhmeries.gr/",
+        "uploadedAt": "2026-11-30T15:36:27.500Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2755022112",
+              "name": "ΓΑΪΤΑΝΗΣ ΑΝΔΡΕΑΣ",
+              "address": "ΑΣΤΡΟΣ",
+              "locality": "Άστρος",
+              "phone": "2755022112"
+            },
+            {
+              "pharmacyId": "2797022444",
+              "name": "ΓΟΥΣΙΑ ΣΠΥΡΙΔΟΥΛΑ ΚΑΙ ΣΙΑ ΟΕ",
+              "address": "ΤΡΟΠΑΙΑ",
+              "locality": "Τρόπαια",
+              "phone": "2797022444"
+            },
+            {
+              "pharmacyId": "2710232301",
+              "name": "ΛΑΜΠΡΟΠΟΥΛΟΥ ΚΑΛΛΙΟΠΗ",
+              "address": "ΔΕΛΗΓΙΑΝΝΗ 31",
+              "locality": "Τρίπολη",
+              "phone": "2710232301"
+            },
+            {
+              "pharmacyId": "2757023570",
+              "name": "ΛΥΒΙΖΟΥ ΜΑΡΙΑ",
+              "address": "ΛΕΩΝΙΔΙΟ",
+              "locality": "Λεωνίδιο",
+              "phone": "2757023570"
+            },
+            {
+              "pharmacyId": "2791025471",
+              "name": "ΣΙΑΜΠΗΣ ΔΗΜΗΤΡΙΟΣ ΚΑΙ ΣΙΑ ΕΕ",
+              "address": "ΑΓ. ΚΩΝ.ΝΟΥ 5",
+              "locality": "Μεγαλόπολη",
+              "phone": "2791025471"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

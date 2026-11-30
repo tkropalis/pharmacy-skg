@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "groups": [
+    {
+      "id": "drama",
+      "name": "Δράμα",
+      "source": {
+        "url": "https://drama.efhmeries.gr/",
+        "uploadedAt": "2026-11-30T15:36:46.045Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521039715",
+              "name": "ΠΑΡΑΛΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΒΕΡΓΙΝΑΣ 51",
+              "locality": "Δράμα",
+              "phone": "2521039715"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "10:00 ΕΩΣ 19:00",
+          "hours": {
+            "from": "10:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "x-b88167e1e4",
+              "name": "10:00-19:00 ΕΚΤΑΚΤΗ ΕΦΗΜΕΡΙΑ",
+              "address": "ΔΡΑΜΑ",
+              "locality": "Δράμα",
+              "phone": ""
+            },
+            {
+              "pharmacyId": "2521025734",
+              "name": "ΤΣΑΠΑΚΙΔΟΥ ΔΕΣΠΟΙΝΑ",
+              "address": "ΑΡΜΕΝ 24",
+              "locality": "Δράμα",
+              "phone": "2521025734"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521036333",
+              "name": "Σ.Φ. ΖΑΧΑΡΙΑΔΟΥ Δ.-ΜΑΝΤΙΟΥ Β. ΟΕ",
+              "address": "ΓΕΩΡ. ΠΑΠΑΝΔΡΕΟΥ 2",
+              "locality": "Δράμα",
+              "phone": "2521036333"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

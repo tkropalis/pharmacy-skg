@@ -7,40 +7,47 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-11-29T22:43:19.871Z"
+        "uploadedAt": "2026-11-30T15:36:09.816Z"
       },
       "sections": [
         {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 (ΤΗΣ ΠΡΟΗΓΟΥΜΕΝΗΣ) ΕΩΣ ΤΙΣ 8:00",
+          "kind": "day",
+          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2661031992",
-              "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
+              "pharmacyId": "2661020970",
+              "name": "ΚΟΣΚΙΝΑΣ ΣΠΥΡΟΣ",
+              "address": "ΙΟΥΛΙΑΣ ΑΝΔΡΕΑΔΗ 11 (ΠΛΑΤΥΤΕΡΑ)",
               "locality": "Κέρκυρα",
-              "phone": "2661031992"
+              "phone": "2661020970"
             },
             {
-              "pharmacyId": "2661075673",
-              "name": "ΤΡΙΒΥΖΑΣ ΝΙΚΟΛΑΟΣ (ΜΑΝΤΟΣ ΜΙΧΑΗΛ)",
-              "address": "ΜΩΡΑΪΤΙΚΑ",
-              "locality": "Μωραΐτικα",
-              "phone": "2661075673"
+              "pharmacyId": "2661027627",
+              "name": "ΒΑΛΜΑ ΧΡΙΣΤΙΝΑ",
+              "address": "ΔΙΑΣΤΑΥΡΩΣΗ ΒΡΥΩΝΗ",
+              "locality": "Βρυώνη",
+              "phone": "2661027627"
             },
             {
-              "pharmacyId": "2663063140",
-              "name": "ΒΑΡΕΛΗ ΑΘΗΝΑ",
-              "address": "ΑΧΑΡΑΒΗ",
-              "locality": "Αχαράβη",
-              "phone": "2663063140"
+              "pharmacyId": "2663081432",
+              "name": "ΨΩΜΑΔΕΛΗ ΑΛΕΞΑΝΔΡΑ",
+              "address": "ΚΑΣΣΙΩΠΗ",
+              "locality": "Κασσιώπη",
+              "phone": "2663081432"
+            },
+            {
+              "pharmacyId": "2662051814",
+              "name": "ΚΟΥΠΠΑΡΗ ΗΛΙΑΝΑ",
+              "address": "ΠΕΤΡΙΤΗ",
+              "locality": "Πετρίτη",
+              "phone": "2662051814"
             },
             {
               "pharmacyId": "2662024143",

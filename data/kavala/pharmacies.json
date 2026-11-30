@@ -55,7 +55,7 @@
         "iteq-kavala"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "location": {
         "lat": 40.9363158,
         "lon": 24.4067609,
@@ -496,7 +496,7 @@
         "iteq-kavala"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-10-28",
+      "lastSeen": "2026-12-06",
       "location": {
         "lat": 40.9360646,
         "lon": 24.4081128,
@@ -858,6 +858,27 @@
         "lat": 40.940469,
         "lon": 24.417946,
         "ref": "https://kavala.efhmeries.gr/Home/Details/4060",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2510836542",
+      "name": "Σ.Φ. ΚΟΝΔΑΚΟΥ ΣΟΦΙΑ - ΠΛΑΣΑΤΗ ΑΝΑΣΤΑΣΙΑ Ο.Ε.",
+      "address": "ΠΕΡΔΙΚΑ 4",
+      "locality": "Καβάλα",
+      "postcode": null,
+      "phone": "2510836542",
+      "groupId": "kavala",
+      "sources": [
+        "iteq-kavala"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "location": {
+        "lat": 40.9395356,
+        "lon": 24.413509,
+        "ref": "https://kavala.efhmeries.gr/Home/Details/4075",
         "source": "list",
         "precision": "exact"
       }

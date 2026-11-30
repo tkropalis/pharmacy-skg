@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-11-29T22:44:03.605Z"
+        "uploadedAt": "2026-11-30T15:36:53.680Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "ΠΛΗΣΙΟΝ ΚΤΕΛ",
               "locality": "Ιστιαία",
               "phone": "2226053141"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221087998",
-              "name": "ΚΡΗΤΙΚΑΚΗ ΜΑΡΙΑ",
-              "address": "ΕΥΒΟΙΑΣ 49 ΠΛΗΣΙΟΝ ΤΕΧΝΙΚΟΥ ΛΥΚΕΙΟΥ",
-              "locality": "Χαλκίδα",
-              "phone": "2221087998"
             }
           ]
         },
@@ -102,6 +82,26 @@
               "address": "ΝΕΟΦΥΤΟΥ 10",
               "locality": "Χαλκίδα",
               "phone": "2221077929"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221087998",
+              "name": "ΚΡΗΤΙΚΑΚΗ ΜΑΡΙΑ",
+              "address": "ΕΥΒΟΙΑΣ 49 ΠΛΗΣΙΟΝ ΤΕΧΝΙΚΟΥ ΛΥΚΕΙΟΥ",
+              "locality": "Χαλκίδα",
+              "phone": "2221087998"
             }
           ]
         }
