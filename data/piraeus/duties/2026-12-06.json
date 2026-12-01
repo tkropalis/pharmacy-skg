@@ -7,7 +7,7 @@
       "name": "Πειραιάς",
       "source": {
         "url": "https://piraeus.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:38:34.097Z"
+        "uploadedAt": "2026-12-01T06:59:30.226Z"
       },
       "sections": [
         {
@@ -307,22 +307,22 @@
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 17:00",
           "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "17:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2104651302",
-              "name": "ΜΠΕΓΝΗ ΙΩΑΝΝΑ",
-              "address": "Λ. ΦΑΝΕΡΩΜΕΝΗΣ 56",
-              "locality": "Σαλαμίνα",
-              "phone": "2104651302"
+              "pharmacyId": "2104651240",
+              "name": "ΒΙΛΛΙΩΤΗ ΣΟΦΙΑ & ΣΙΑ ΟΕ",
+              "address": "Λ.ΣΑΛΑΜΙΝΑΣ 231 (Δίπλα ΙΚΑ)",
+              "locality": "Αιάντειο",
+              "phone": "2104651240"
             }
           ]
         },
@@ -367,22 +367,22 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 17:00",
+          "kind": "overnight",
+          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "17:00",
-            "toNextDay": false
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2104651240",
-              "name": "ΒΙΛΛΙΩΤΗ ΣΟΦΙΑ & ΣΙΑ ΟΕ",
-              "address": "Λ.ΣΑΛΑΜΙΝΑΣ 231 (Δίπλα ΙΚΑ)",
-              "locality": "Αιάντειο",
-              "phone": "2104651240"
+              "pharmacyId": "2104651302",
+              "name": "ΜΠΕΓΝΗ ΙΩΑΝΝΑ",
+              "address": "Λ. ΦΑΝΕΡΩΜΕΝΗΣ 56",
+              "locality": "Σαλαμίνα",
+              "phone": "2104651302"
             }
           ]
         }

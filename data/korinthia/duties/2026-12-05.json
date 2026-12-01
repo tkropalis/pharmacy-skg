@@ -7,7 +7,7 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:37:57.066Z"
+        "uploadedAt": "2026-12-01T06:58:52.667Z"
       },
       "sections": [
         {
@@ -242,26 +242,6 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "09:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "09:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741031655",
-              "name": "Σ.Φ.ΣΥΓΓΟΥΝΑ Α.-Α.&ΣΥΓΓΟΥΝΑ Χ. Ο.Ε.",
-              "address": "ΑΡΧΑΙΑ ΚΟΡΙΝΘΟΣ (4Ομ ΑΠΟ ΤΟ ΚΕΝΤΡΟ)",
-              "locality": "Αρχαία Κόρινθος",
-              "phone": "2741031655"
-            }
-          ]
-        },
-        {
           "kind": "overnight",
           "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
           "hours": {
@@ -279,6 +259,26 @@
               "address": "ΒΕΛΟ",
               "locality": "Βέλο",
               "phone": "2742032220"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "09:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "09:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741031655",
+              "name": "Σ.Φ.ΣΥΓΓΟΥΝΑ Α.-Α.&ΣΥΓΓΟΥΝΑ Χ. Ο.Ε.",
+              "address": "ΑΡΧΑΙΑ ΚΟΡΙΝΘΟΣ (4Ομ ΑΠΟ ΤΟ ΚΕΝΤΡΟ)",
+              "locality": "Αρχαία Κόρινθος",
+              "phone": "2741031655"
             }
           ]
         }

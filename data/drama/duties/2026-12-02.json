@@ -7,7 +7,7 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:36:46.045Z"
+        "uploadedAt": "2026-12-01T06:57:42.537Z"
       },
       "sections": [
         {
@@ -27,6 +27,26 @@
               "address": "ΛΑΜΠΡΙΑΝΙΔΟΥ ΛΑΜΠΡΟΥ 14",
               "locality": "Δράμα",
               "phone": "2521020502"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521032256",
+              "name": "ΔΙΓΚΑ ΜΑΡΙΑ",
+              "address": "ΣΜΥΡΝΗΣ 34",
+              "locality": "Δράμα",
+              "phone": "2521032256"
             }
           ]
         },
@@ -54,26 +74,6 @@
               "address": "ΓΑΛΗΝΟΥ & ΦΙΛΙΠΠΟΥΠΟΛΕΩΣ 1",
               "locality": "Δράμα",
               "phone": "2521039495"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521032256",
-              "name": "ΔΙΓΚΑ ΜΑΡΙΑ",
-              "address": "ΣΜΥΡΝΗΣ 34",
-              "locality": "Δράμα",
-              "phone": "2521032256"
             }
           ]
         }

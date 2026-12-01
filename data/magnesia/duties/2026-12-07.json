@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "groups": [
+    {
+      "id": "magnesia",
+      "name": "Μαγνησία",
+      "source": {
+        "url": "https://magnesia.efhmeries.gr/",
+        "uploadedAt": "2026-12-01T06:59:11.650Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421032224",
+              "name": "ΑΡΤΕΜΙΣ ΚΩΣΤΑΚΟΠΟΥΛΟΥ",
+              "address": "ΕΛ.ΒΕΝΙΖΕΛΟΥ 48Α & ΓΑΖΗ",
+              "locality": "Βόλος",
+              "phone": "2421032224"
+            },
+            {
+              "pharmacyId": "2421066644",
+              "name": "ΒΑΣΙΛΕΙΟΣ ΜΕΙΚΟΠΟΥΛΟΣ",
+              "address": "ΛΕΩΦ. ΕΙΡΗΝΗΣ 104",
+              "locality": "Νέα Ιωνία",
+              "phone": "2421066644"
+            },
+            {
+              "pharmacyId": "2421031690",
+              "name": "ΔΗΜΗΤΡΙΟΣ ΚΑΨΑΛΑΣ",
+              "address": "ΘΟΥΚΥΔΙΔΟΥ 18Α",
+              "locality": "Βόλος",
+              "phone": "2421031690"
+            },
+            {
+              "pharmacyId": "2421033121",
+              "name": "ΚΟΝΔΥΛΙΑ ΔΡΙΚΑΚΗ",
+              "address": "ΑΛΕΞΑΝΔΡΑΣ-ΓΚΛΑΒΑΝΗ",
+              "locality": "Βόλος",
+              "phone": "2421033121"
+            },
+            {
+              "pharmacyId": "2421046866",
+              "name": "ΦΩΤΕΙΝΗ ΚΕΣΜΕΤΖΗ",
+              "address": "ΕΛ.ΒΕΝΙΖΕΛΟΥ 147Β(κάτω απο Γ.Δήμου)",
+              "locality": "Βόλος",
+              "phone": "2421046866"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421064130",
+              "name": "ΑΣΠΑΣΙΑ ΤΣΑΛΑΒΟΥ",
+              "address": "ΧΙΟΥ 61(ΒΑΜΒΑΚΟΥΡΓΕΙΑ)",
+              "locality": "Νέα Ιωνία",
+              "phone": "2421064130"
+            },
+            {
+              "pharmacyId": "2421071900",
+              "name": "ΙΩΑΝΝΗΣ ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ",
+              "address": "ΑΝΑΛΗΨΕΩΣ 317",
+              "locality": "Βόλος",
+              "phone": "2421071900"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421064130",
+              "name": "ΑΣΠΑΣΙΑ ΤΣΑΛΑΒΟΥ",
+              "address": "ΧΙΟΥ 61(ΒΑΜΒΑΚΟΥΡΓΕΙΑ)",
+              "locality": "Νέα Ιωνία",
+              "phone": "2421064130"
+            },
+            {
+              "pharmacyId": "2421071900",
+              "name": "ΙΩΑΝΝΗΣ ΑΛΕΞΑΝΔΡΟΠΟΥΛΟΣ",
+              "address": "ΑΝΑΛΗΨΕΩΣ 317",
+              "locality": "Βόλος",
+              "phone": "2421071900"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

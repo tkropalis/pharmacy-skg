@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "groups": [
+    {
+      "id": "corfu",
+      "name": "Κέρκυρα",
+      "source": {
+        "url": "https://farmakeu.static.otenet.gr/phduties.php",
+        "uploadedAt": "2026-12-01T06:57:09.520Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2661031992",
+              "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
+              "locality": "Κέρκυρα",
+              "phone": "2661031992"
+            },
+            {
+              "pharmacyId": "2661047610",
+              "name": "ΓΚΙΚΑΣ ΗΛΙΑΣ & ΣΙΑ Ε.Ε. (ΜΑΡΑΜΠΟΣ ΜΑΡΚΟΣ)",
+              "address": "ΑΛΕΠΟΥ",
+              "locality": "Αλεπού",
+              "phone": "2661047610"
+            },
+            {
+              "pharmacyId": "2662051109",
+              "name": "ΠΑΝΑΓΟΥ ΗΛΙΑΝΑ",
+              "address": "ΑΡΓΥΡΑΔΕΣ",
+              "locality": "Αργυράδες",
+              "phone": "2662051109"
+            },
+            {
+              "pharmacyId": "2663031199",
+              "name": "ΒΡΑΔΗ ΑΛΕΞΑΝΔΡΑ",
+              "address": "ΑΓΡΑΦΟΙ (ΘΕΣΗ ΑΓΚΩΝΑΡΙ)",
+              "locality": "Άγραφοι",
+              "phone": "2663031199"
+            },
+            {
+              "pharmacyId": "2662024143",
+              "name": "ΒΑΡΕΛΗΣ ΒΑΣΙΛΕΙΟΣ-ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΡΙΓΓΛΑΔΕΣ",
+              "locality": "Ρίγγλαδες",
+              "phone": "2662024143"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

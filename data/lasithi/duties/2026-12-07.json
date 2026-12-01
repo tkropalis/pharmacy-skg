@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "groups": [
+    {
+      "id": "lasithi",
+      "name": "Λασίθι",
+      "source": {
+        "url": "https://lasithi.efhmeries.gr/",
+        "uploadedAt": "2026-12-01T06:59:05.414Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2842028884",
+              "name": "ΒΑΦΕΙΑΔΗΣ Ι. ΚΩΝΣΤΑΝΤΙΝΟΣ",
+              "address": "ΝΑΥΑΡΧΟΥ ΚΟΥΝΤΟΥΡΙΩΤΟΥ 31 / 31, NAVARCHOU KOUNTOURIOTOU STR.",
+              "locality": "Ιεράπετρα",
+              "phone": "2842028884"
+            },
+            {
+              "pharmacyId": "2841028298",
+              "name": "ΖΩΑΚΗ Ι. ΚΑΛΛΙΟΠΗ",
+              "address": "ΣΟΦΟΚΛΗ ΒΕΝΙΖΕΛΟΥ 12 / 12, SOFOKLI VENIZELOU STR.",
+              "locality": "Άγιος Νικόλαος",
+              "phone": "2841028298"
+            },
+            {
+              "pharmacyId": "2843023374",
+              "name": "Σ.Φ. ΣΤΑΥΡΟΣ ΣΥΛΛΙΓΑΡΔΑΚΗΣ-ΓΕΩΡΓΙΑ ΣΥΛΛΙΓΑΡΔΑΚΗ Ο.Ε.",
+              "address": "ΕΛΕΥΘΕΡΙΟΥ ΒΕΝΙΖΕΛΟΥ 7 / 7, ELEFTHERIOU VENIZELOU STR.",
+              "locality": "Σητεία",
+              "phone": "2843023374"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2841041308",
+              "name": "Σ.Φ. ΔΕΣΠΟΙΝΑ ΤΣΑΝΙΚΛΙΔΟΥ - ΝΙΚΟΛΑΟΣ ΠΑΠΑΣΤΑΥΡΑΚΗΣ Ο.Ε.",
+              "address": "ΠΛΑΤΕΙΑ ΜΠΟΤΗ ΣΦΑΚΙΑΝΑΚΗ 15 / 15, MPOTI SFAKIANAKI SQ.",
+              "locality": "Ελούντα",
+              "phone": "2841041308"
+            },
+            {
+              "pharmacyId": "2841033533",
+              "name": "Σ.Φ. ΞΕΝΗ ΣΚΟΝΤΙΝΗ ΚΑΙ ΠΑΡΑΣΧΟΣ ΧΟΥΡΣΑΝΙΔΗΣ Ο.Ε.",
+              "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ 3-5 / 3-5, ETHNIKIS ΑΝΤΙSΤΑSΕΟS STR.",
+              "locality": "Νεάπολη",
+              "phone": "2841033533"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
