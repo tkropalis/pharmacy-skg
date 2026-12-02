@@ -7,9 +7,98 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-01T06:58:08.445Z"
+        "uploadedAt": "2026-12-02T13:57:14.712Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331027355",
+              "name": "Σ.Φ. ΜΟΥΡΤΖΙΛΑ Β. - ΜΟΥΡΤΖΙΛΑΣ Γ. ΟΕ",
+              "address": "ΤΡΕΜΠΕΣΙΝΑΣ 20 - ΚΤΕΛ",
+              "locality": "Βέροια",
+              "phone": "2331027355"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2333026434",
+              "name": "ΚΩΝΣΤΑΝΤΙΝΟΠΟΥΛΟΣ ΠΑΝ. ΙΟΡΔΑΝΗΣ",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 25",
+              "locality": "Αλεξάνδρεια",
+              "phone": "2333026434"
+            },
+            {
+              "pharmacyId": "2332027180",
+              "name": "ΣΤΑΜΠΟΥΛΗΣ Δ & ΣΙΑ ΕΕ",
+              "address": "ΚΩΝΣΤΑΝΤΙΝΙΔΟΥ 15",
+              "locality": "Νάουσα",
+              "phone": "2332027180"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00* Κυριακές & Αργίες 9:00-13:00",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331041833",
+              "name": "ΜΠΟΥΡΑΣ Δ. ΧΡΥΣΟΣΤΟΜΟΣ",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 180-ΜΑΚΡΟΧΩΡΙ",
+              "locality": "Μακροχώρι",
+              "phone": "2331041833"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 08:00* Κυριακές & Αργίες 9:00-13:00",
+          "hours": {
+            "from": "09:00",
+            "to": "13:00",
+            "toNextDay": false
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331041833",
+              "name": "ΜΠΟΥΡΑΣ Δ. ΧΡΥΣΟΣΤΟΜΟΣ",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 180-ΜΑΚΡΟΧΩΡΙ",
+              "locality": "Μακροχώρι",
+              "phone": "2331041833"
+            }
+          ]
+        },
         {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 14:30",
@@ -59,74 +148,6 @@
           ]
         },
         {
-          "kind": "on-duty",
-          "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2333026434",
-              "name": "ΚΩΝΣΤΑΝΤΙΝΟΠΟΥΛΟΣ ΠΑΝ. ΙΟΡΔΑΝΗΣ",
-              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 25",
-              "locality": "Αλεξάνδρεια",
-              "phone": "2333026434"
-            },
-            {
-              "pharmacyId": "2332027180",
-              "name": "ΣΤΑΜΠΟΥΛΗΣ Δ & ΣΙΑ ΕΕ",
-              "address": "ΚΩΝΣΤΑΝΤΙΝΙΔΟΥ 15",
-              "locality": "Νάουσα",
-              "phone": "2332027180"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331041833",
-              "name": "ΜΠΟΥΡΑΣ Δ. ΧΡΥΣΟΣΤΟΜΟΣ",
-              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 180-ΜΑΚΡΟΧΩΡΙ",
-              "locality": "Μακροχώρι",
-              "phone": "2331041833"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331027355",
-              "name": "Σ.Φ. ΜΟΥΡΤΖΙΛΑ Β. - ΜΟΥΡΤΖΙΛΑΣ Γ. ΟΕ",
-              "address": "ΤΡΕΜΠΕΣΙΝΑΣ 20 - ΚΤΕΛ",
-              "locality": "Βέροια",
-              "phone": "2331027355"
-            }
-          ]
-        },
-        {
           "kind": "day",
           "heading": "19:00 ΕΩΣ 21:00",
           "hours": {
@@ -138,11 +159,11 @@
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331025000",
-              "name": "ΤΥΡΙΝΤΖΗΣ ΑΝΕΣΤΗΣ & ΣΙΑ ΟΕ",
-              "address": "ΕΞΩΘΕΝ ΝΟΣΟΚΟΜΕΙΟΥ ΒΕΡΟΙΑΣ",
+              "pharmacyId": "2331027475",
+              "name": "ΧΟΤΟΥΡΑΣ Α. ΟΔΥΣΣΕΑΣ",
+              "address": "ΜΑΥΡΟΜΙΧΑΛΗ 2",
               "locality": "Βέροια",
-              "phone": "2331025000"
+              "phone": "2331027475"
             }
           ]
         },
@@ -158,11 +179,11 @@
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331025000",
-              "name": "ΤΥΡΙΝΤΖΗΣ ΑΝΕΣΤΗΣ & ΣΙΑ ΟΕ",
-              "address": "ΕΞΩΘΕΝ ΝΟΣΟΚΟΜΕΙΟΥ ΒΕΡΟΙΑΣ",
+              "pharmacyId": "2331027475",
+              "name": "ΧΟΤΟΥΡΑΣ Α. ΟΔΥΣΣΕΑΣ",
+              "address": "ΜΑΥΡΟΜΙΧΑΛΗ 2",
               "locality": "Βέροια",
-              "phone": "2331025000"
+              "phone": "2331027475"
             }
           ]
         }

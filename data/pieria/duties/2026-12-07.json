@@ -7,7 +7,7 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-01T06:59:43.069Z"
+        "uploadedAt": "2026-12-02T13:58:48.731Z"
       },
       "sections": [
         {
@@ -87,6 +87,26 @@
           ]
         },
         {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2352083388",
+              "name": "ΧΡΙΣΤΟΓΙΑΝΝΗΣ ΔΙΟΝΥΣΙΟΣ",
+              "address": "ΑΓΊΟΥ ΓΕΩΡΓΊΟΥ 41",
+              "locality": "Λιτόχωρο",
+              "phone": "2352083388"
+            }
+          ]
+        },
+        {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 - 14:30 & 17:30 - 8:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
@@ -123,26 +143,6 @@
               "address": "16ΗΣ ΟΚΤΩΒΡΙΟΥ 2",
               "locality": "Κατερίνη",
               "phone": "2351028018"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2352083388",
-              "name": "ΧΡΙΣΤΟΓΙΑΝΝΗΣ ΔΙΟΝΥΣΙΟΣ",
-              "address": "ΑΓΊΟΥ ΓΕΩΡΓΊΟΥ 41",
-              "locality": "Λιτόχωρο",
-              "phone": "2352083388"
             }
           ]
         }

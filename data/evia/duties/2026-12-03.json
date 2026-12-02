@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:36:53.680Z"
+        "uploadedAt": "2026-12-02T13:56:55.883Z"
       },
       "sections": [
         {
@@ -39,6 +39,26 @@
           ]
         },
         {
+          "kind": "day",
+          "heading": "14:00 ΕΩΣ 17:30",
+          "hours": {
+            "from": "14:00",
+            "to": "17:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025295",
+              "name": "ΠΑΠΑΚΩΝΣΤΑΝΤΙΝΟΥ ΠΑΝΑΓΙΩΤΑ",
+              "address": "ΜΕΣΣΑΠΙΩΝ 26",
+              "locality": "Χαλκίδα",
+              "phone": "2221025295"
+            }
+          ]
+        },
+        {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
@@ -62,26 +82,6 @@
               "address": "28ης ΟΚΤΩΒΡΙΟΥ 1",
               "locality": "Ιστιαία",
               "phone": "2226052506"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:00 ΕΩΣ 17:30",
-          "hours": {
-            "from": "14:00",
-            "to": "17:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221025295",
-              "name": "ΠΑΠΑΚΩΝΣΤΑΝΤΙΝΟΥ ΠΑΝΑΓΙΩΤΑ",
-              "address": "ΜΕΣΣΑΠΙΩΝ 26",
-              "locality": "Χαλκίδα",
-              "phone": "2221025295"
             }
           ]
         },

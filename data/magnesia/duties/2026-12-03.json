@@ -7,49 +7,9 @@
       "name": "Μαγνησία",
       "source": {
         "url": "https://magnesia.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:38:15.774Z"
+        "uploadedAt": "2026-12-02T13:58:16.718Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "13:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2421059531",
-              "name": "ΑΓΟΥΡΙΑ ΝΤΟΝΤΗ- ΡΑΠΤΟΔΗΜΟΥ",
-              "address": "ΑΝΑΛΗΨΕΩΣ 66Α - ΒΑΣΣΑΝΗ",
-              "locality": "Βόλος",
-              "phone": "2421059531"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2421059531",
-              "name": "ΑΓΟΥΡΙΑ ΝΤΟΝΤΗ- ΡΑΠΤΟΔΗΜΟΥ",
-              "address": "ΑΝΑΛΗΨΕΩΣ 66Α - ΒΑΣΣΑΝΗ",
-              "locality": "Βόλος",
-              "phone": "2421059531"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -108,6 +68,46 @@
               "address": "ΒΟΥΤΖΑ 17",
               "locality": "Νέα Ιωνία",
               "phone": "2421085500"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "13:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421059531",
+              "name": "ΑΓΟΥΡΙΑ ΝΤΟΝΤΗ- ΡΑΠΤΟΔΗΜΟΥ",
+              "address": "ΑΝΑΛΗΨΕΩΣ 66Α - ΒΑΣΣΑΝΗ",
+              "locality": "Βόλος",
+              "phone": "2421059531"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421059531",
+              "name": "ΑΓΟΥΡΙΑ ΝΤΟΝΤΗ- ΡΑΠΤΟΔΗΜΟΥ",
+              "address": "ΑΝΑΛΗΨΕΩΣ 66Α - ΒΑΣΣΑΝΗ",
+              "locality": "Βόλος",
+              "phone": "2421059531"
             }
           ]
         }

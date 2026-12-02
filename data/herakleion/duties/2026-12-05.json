@@ -7,7 +7,7 @@
       "name": "Ηράκλειο",
       "source": {
         "url": "https://herakleion.efhmeries.gr/",
-        "uploadedAt": "2026-12-01T06:58:14.998Z"
+        "uploadedAt": "2026-12-02T13:57:20.886Z"
       },
       "sections": [
         {
@@ -168,6 +168,26 @@
           ]
         },
         {
+          "kind": "day",
+          "heading": "ΑΠΟ 09:00 ΕΩΣ 19:00",
+          "hours": {
+            "from": "09:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2897032222",
+              "name": "ΧΟΝΔΡΟΣ ΣΤ. ΧΡΗΣΤΟΣ",
+              "address": "ΑΓ. ΙΩΑΝΝΟΥ 103 ΣΤΑΛΙΔΑ",
+              "locality": "Σταλίδα, Μόχος, Γωνιές, Ποταμιές",
+              "phone": "2897032222"
+            }
+          ]
+        },
+        {
           "kind": "overnight",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 22:00 ΕΩΣ 08:30 ΠΡΩΙ",
           "hours": {
@@ -211,26 +231,6 @@
               "address": "ΚΟΡΑΚΑ 41",
               "locality": "Μοίρες",
               "phone": "2892022587"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "ΑΠΟ 09:00 ΕΩΣ 19:00",
-          "hours": {
-            "from": "09:00",
-            "to": "19:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2897032222",
-              "name": "ΧΟΝΔΡΟΣ ΣΤ. ΧΡΗΣΤΟΣ",
-              "address": "ΑΓ. ΙΩΑΝΝΟΥ 103 ΣΤΑΛΙΔΑ",
-              "locality": "Σταλίδα, Μόχος, Γωνιές, Ποταμιές",
-              "phone": "2897032222"
             }
           ]
         }

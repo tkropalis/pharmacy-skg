@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-01T06:57:56.214Z"
+        "uploadedAt": "2026-12-02T13:57:02.019Z"
       },
       "sections": [
         {
@@ -54,60 +54,6 @@
               "address": "ΒΑΣ. ΑΛΕΞΑΝΔΡΟΥ 24",
               "locality": "Διδυμότειχο",
               "phone": "2553022322"
-            }
-          ]
-        },
-        {
-          "kind": "saturday-extra",
-          "heading": "08:30-14:00",
-          "hours": {
-            "from": "08:30",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2552029290",
-              "name": "ΚΑΦΕΤΖΗ Π. ΚΛΕΟΝΙΚΗ",
-              "address": "ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ 190",
-              "locality": "Ορεστιάδα",
-              "phone": "2552029290"
-            },
-            {
-              "pharmacyId": "2552029084",
-              "name": "ΜΠΕΔΡΕΛΗΣ ΧΡΙΣΤΟΔΟΥΛΟΣ",
-              "address": "ΑΓ. ΘΕΟΔΩΡΩΝ 150",
-              "locality": "Ορεστιάδα",
-              "phone": "2552029084"
-            },
-            {
-              "pharmacyId": "2552022456",
-              "name": "Σ.Φ ΚΑΛΛΙΝΑΚΗ Π-ΤΣΑΒΔΑΡΙΔΟΥ Δ",
-              "address": "ΕΥΡΙΠΙΔΟΥ 17",
-              "locality": "Ορεστιάδα",
-              "phone": "2552022456"
-            }
-          ]
-        },
-        {
-          "kind": "saturday-extra",
-          "heading": "08:00-14:30",
-          "hours": {
-            "from": "08:00",
-            "to": "14:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2553023544",
-              "name": "ΠΑΡΑΣΚΕΥΟΠΟΥΛΟΣ ΙΩΑΝΝΗΣ",
-              "address": "ΒΕΝΙΖΕΛΟΥ 101",
-              "locality": "Διδυμότειχο",
-              "phone": "2553023544"
             }
           ]
         },
@@ -163,6 +109,60 @@
               "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551026214"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:30-14:00",
+          "hours": {
+            "from": "08:30",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2552029290",
+              "name": "ΚΑΦΕΤΖΗ Π. ΚΛΕΟΝΙΚΗ",
+              "address": "ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ 190",
+              "locality": "Ορεστιάδα",
+              "phone": "2552029290"
+            },
+            {
+              "pharmacyId": "2552029084",
+              "name": "ΜΠΕΔΡΕΛΗΣ ΧΡΙΣΤΟΔΟΥΛΟΣ",
+              "address": "ΑΓ. ΘΕΟΔΩΡΩΝ 150",
+              "locality": "Ορεστιάδα",
+              "phone": "2552029084"
+            },
+            {
+              "pharmacyId": "2552022456",
+              "name": "Σ.Φ ΚΑΛΛΙΝΑΚΗ Π-ΤΣΑΒΔΑΡΙΔΟΥ Δ",
+              "address": "ΕΥΡΙΠΙΔΟΥ 17",
+              "locality": "Ορεστιάδα",
+              "phone": "2552022456"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00-14:30",
+          "hours": {
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2553023544",
+              "name": "ΠΑΡΑΣΚΕΥΟΠΟΥΛΟΣ ΙΩΑΝΝΗΣ",
+              "address": "ΒΕΝΙΖΕΛΟΥ 101",
+              "locality": "Διδυμότειχο",
+              "phone": "2553023544"
             }
           ]
         }

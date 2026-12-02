@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:36:53.680Z"
+        "uploadedAt": "2026-12-02T13:56:55.883Z"
       },
       "sections": [
         {
@@ -67,6 +67,26 @@
         },
         {
           "kind": "day",
+          "heading": "14:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "14:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221076486",
+              "name": "Σ.Φ. ΝΤΙΑΝΑ ΒΑΛΤΣΑΝΟΒΑ ΠΑΠΑΠΟΣΤΟΛΟΥ - ΜΑΡΤΙΝ ΠΑΠΑΠΟΣΤΟΛΟΥ ΟΕ",
+              "address": "ΑΡΕΘΟΥΣΗΣ 217",
+              "locality": "Χαλκίδα",
+              "phone": "2221076486"
+            }
+          ]
+        },
+        {
+          "kind": "day",
           "heading": "17:30 ΕΩΣ 21:00",
           "hours": {
             "from": "17:30",
@@ -102,26 +122,6 @@
               "address": "ΓΑΖΕΠΗ ΗΡΑΚΛΗ 49",
               "locality": "Χαλκίδα",
               "phone": "2221028079"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "14:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221076486",
-              "name": "Σ.Φ. ΝΤΙΑΝΑ ΒΑΛΤΣΑΝΟΒΑ ΠΑΠΑΠΟΣΤΟΛΟΥ - ΜΑΡΤΙΝ ΠΑΠΑΠΟΣΤΟΛΟΥ ΟΕ",
-              "address": "ΑΡΕΘΟΥΣΗΣ 217",
-              "locality": "Χαλκίδα",
-              "phone": "2221076486"
             }
           ]
         }

@@ -7,49 +7,9 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:39:17.227Z"
+        "uploadedAt": "2026-12-02T13:59:19.304Z"
       },
       "sections": [
-        {
-          "kind": "saturday-extra",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
-          "hours": {
-            "from": "08:30",
-            "to": "14:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2821041594",
-              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
-              "locality": "Χανιά",
-              "phone": "2821041594"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:30",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2821041594",
-              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
-              "locality": "Χανιά",
-              "phone": "2821041594"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
@@ -136,6 +96,46 @@
               "address": "ΚΑΣΤΕΛΙ ΠΛΑΤΕΙΑ ΕΛ. ΒΕΝΙΖΕΛΟΥ (ΔΙΠΛΑ ΑΠΟ ΤΗΝ ΕΘΝ. ΤΡΑΠΕΖΑ)/ΚΑSΤΕLΙ PLATIA EL. VENIZELOU",
               "locality": "Δήμος Κισσάμου",
               "phone": "2822022451"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821041594",
+              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
+              "locality": "Χανιά",
+              "phone": "2821041594"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821041594",
+              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
+              "locality": "Χανιά",
+              "phone": "2821041594"
             }
           ]
         }

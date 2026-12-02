@@ -223,7 +223,7 @@
         "iteq-evia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-12",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 38.4628098,
         "lon": 23.5928468,
@@ -538,7 +538,7 @@
         "iteq-evia"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 38.5148962,
         "lon": 23.6379147,
@@ -664,7 +664,7 @@
         "iteq-evia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 38.3913492,
         "lon": 23.7944804,
@@ -989,6 +989,27 @@
       }
     },
     {
+      "id": "2221085616",
+      "name": "ΤΣΑΤΣΟΥΛΗ ΤΑΝΙΑ",
+      "address": "ΑΝΤΙΓΟΝΟΥ 23 - ΠΛΑΤΕΙΑ ΑΛΩΝΑΚΙΟΥ",
+      "locality": "Χαλκίδα",
+      "postcode": null,
+      "phone": "2221085616",
+      "groupId": "evia",
+      "sources": [
+        "iteq-evia"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "location": {
+        "lat": 38.457471,
+        "lon": 23.601606,
+        "ref": "https://evia.efhmeries.gr/Home/Details/9420",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2221085705",
       "name": "Σ.Φ. Δ.ΧΑΝΤΖΗΣ-Ζ.ΧΑΝΤΖΗ Ο.Ε.",
       "address": "ΧΑΪΝΑ 28",
@@ -1273,7 +1294,7 @@
         "iteq-evia"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 38.0139844,
         "lon": 24.4199375,
@@ -1357,7 +1378,7 @@
         "iteq-evia"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 38.953651,
         "lon": 23.150381,

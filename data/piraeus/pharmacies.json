@@ -139,7 +139,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.956675,
         "lon": 23.617914,
@@ -391,7 +391,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9357647,
         "lon": 23.6503551,
@@ -496,7 +496,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.945537,
         "lon": 23.644447,
@@ -601,7 +601,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.94499,
         "lon": 23.652502,
@@ -1378,7 +1378,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.929691,
         "lon": 23.632431,
@@ -2449,7 +2449,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.962392,
         "lon": 23.601826,
@@ -2680,7 +2680,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9703977,
         "lon": 23.6184127,
@@ -3436,7 +3436,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.935689,
         "lon": 23.643151,
@@ -4444,7 +4444,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.95767,
         "lon": 23.628136,
@@ -4822,7 +4822,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9626594,
         "lon": 23.4869486,
@@ -4864,7 +4864,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9643165,
         "lon": 23.4960506,
@@ -5179,7 +5179,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9458101,
         "lon": 23.6704616,
@@ -5284,7 +5284,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.953588,
         "lon": 23.679571,
@@ -5688,6 +5688,27 @@
         "lat": 37.9781576,
         "lon": 23.6332297,
         "ref": "https://piraeus.efhmeries.gr/Home/Details/39182",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2104905196",
+      "name": "ΜΑΡΓΑΡΙΤΑΚΗΣ Ε. ΜΙΧΑΗΛ",
+      "address": "ΓΡΕΒΕΝΩΝ 276 ΚΑΙ ΘΕΣΣΑΛΙΑΣ",
+      "locality": "Νίκαια",
+      "postcode": null,
+      "phone": "2104905196",
+      "groupId": "piraeus",
+      "sources": [
+        "iteq-piraeus"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "location": {
+        "lat": 37.9747255,
+        "lon": 23.6416296,
+        "ref": "https://piraeus.efhmeries.gr/Home/Details/43751",
         "source": "list",
         "precision": "exact"
       }
@@ -6502,7 +6523,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.9672622,
         "lon": 23.6613426,
@@ -7048,7 +7069,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.976868,
         "lon": 23.660898,
@@ -7069,7 +7090,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.978883,
         "lon": 23.650377,
@@ -7321,7 +7342,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.972835,
         "lon": 23.651041,
@@ -7972,7 +7993,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.986483,
         "lon": 23.650453,
@@ -8917,7 +8938,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.497224,
         "lon": 23.445792,
@@ -8938,7 +8959,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.49674,
         "lon": 23.44842,
@@ -8959,7 +8980,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 37.496382,
         "lon": 23.448271,

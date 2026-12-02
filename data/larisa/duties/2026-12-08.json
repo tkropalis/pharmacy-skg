@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "groups": [
+    {
+      "id": "agia",
+      "name": "Αγιά",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2494022636",
+              "name": "ΤΣΟΤΣΑ Η. ΜΑΡΙΑ",
+              "address": "ΑΓΙΟΚΑΜΠΟΥ 50",
+              "locality": "Αγιά",
+              "phone": "2494022636"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ampelonas",
+      "name": "Αμπελώνας",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2492031741",
+              "name": "ΑΛΜΠΑΝΗ Θ. ΑΣΠΑΣΙΑ",
+              "address": "ΓΡ. ΛΑΜΠΡΑΚΗ 38",
+              "locality": "Αμπελώνας",
+              "phone": "2492031741"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elassona",
+      "name": "Ελασσόνα",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2493024377",
+              "name": "ΦΩΤΙΟΥ Σ. ΚΥΡΙΑΚΟΣ",
+              "address": "ΑΝΑΠΑΥΣΕΩΣ (ΑΦΡΟΔΙΤΗΣ) 24",
+              "locality": "Ελασσόνα",
+              "phone": "2493024377"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falani",
+      "name": "Φαλάνη",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2410942053",
+              "name": "ΠΑΝΙΔΟΥ ΑΝΑΣΤΑΣΙΑ ΚΑΙ ΣΙΑ Ο.Ε.",
+              "address": "ΑΜΠΕΛΩΝΟΣ 28",
+              "locality": "Φαλάνη",
+              "phone": "2410942053"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farsala",
+      "name": "Φάρσαλα",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2491024414",
+              "name": "ΚΟΝΤΟΝΙΚΑΣ Ν. & ΣΙΑ Ο.Ε.",
+              "address": "ΛΑΜΙΑΣ 15",
+              "locality": "Φάρσαλα",
+              "phone": "2491024414"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giannouli",
+      "name": "Γιάννουλη",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2411811945",
+              "name": "Σ.Φ. ΚΑΚΑΡΟΝΤΖΑΣ ΓΕΩΡΓΙΟΣ - ΚΑΚΑΡΟΝΤΖΑΣ ΣΟΛΩΝ Ο.Ε.",
+              "address": "ΚΟΖΑΝΗΣ 63",
+              "locality": "Γιάννουλη",
+              "phone": "2411811945"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "larisa",
+      "name": "Λάρισα",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 08:00 ΕΩΣ 23:00",
+          "hours": {
+            "from": "08:00",
+            "to": "23:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2410289611",
+              "name": "ΒΟΥΝΤΑ ΕΛΕΝΗ",
+              "address": "ΝΙΚΗΤΑΡΑ 33 (Πλησίον πρώην Υποθηκοφυλακείου)",
+              "locality": "Λάρισα",
+              "phone": "2410289611"
+            },
+            {
+              "pharmacyId": "2410259776",
+              "name": "ΚΑΛΑΜΠΟΥΚΑΣ Κ. ΑΘΑΝΑΣΙΟΣ",
+              "address": "ΑΣΚΛΗΠΙΟΥ 34",
+              "locality": "Λάρισα",
+              "phone": "2410259776"
+            },
+            {
+              "pharmacyId": "2410287824",
+              "name": "ΚΑΦΦΕ ΠΑΝΑΓΙΩΤΑ",
+              "address": "ΠΑΛΑΜΑ 1 & ΑΛ. ΠΑΝΑΓΟΥΛΗ",
+              "locality": "Λάρισα",
+              "phone": "2410287824"
+            },
+            {
+              "pharmacyId": "2410232050",
+              "name": "ΚΕΧΑΓΙΑΣ ΣΩΚΡΑΤΗΣ-ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΑΓΙΑΣ 83 (Δίπλα στην πύλη ΑΤΑ)",
+              "locality": "Λάρισα",
+              "phone": "2410232050"
+            },
+            {
+              "pharmacyId": "2410238822",
+              "name": "ΝΙΚΟΥ ΤΡΙΑΝΤΑΦΥΛΛΙΑ",
+              "address": "ΝΙΚΗΦΟΡΟΥ ΦΩΚΑ 1 (Πλησίον Σταθμού ΟΣΕ)",
+              "locality": "Λάρισα",
+              "phone": "2410238822"
+            },
+            {
+              "pharmacyId": "2410613798",
+              "name": "Σ.Φ. ΡΩΜΑΝΟΠΟΥΛΟΥ Ε. - ΦΕΣΛΗΚΙΔΗ Θ. Ο.Ε.",
+              "address": "ΚΑΡΑΟΛΗ-ΔΗΜΗΤΡΙΟΥ 31 (Πλατεία Νεάπολης)",
+              "locality": "Λάρισα",
+              "phone": "2410613798"
+            },
+            {
+              "pharmacyId": "2410626223",
+              "name": "ΤΗΝΕΛΗ ΓΙΑΝΝΙΚΗ ΜΥΡΣΙΝΗ",
+              "address": "ΠΑΠΑΝΑΣΤΑΣΙΟΥ 121 (Πλησίον κτηνιατρείου)",
+              "locality": "Λάρισα",
+              "phone": "2410626223"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 23:00 ΕΩΣ 08:00",
+          "hours": {
+            "from": "23:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2410251375",
+              "name": "ΡΩΜΑΝΟΠΟΥΛΟΣ ΑΝΑΣΤΑΣΙΟΣ Ε.Ε.",
+              "address": "ΚΎΠΡΟΥ 63 (Παραπλεύρως της γωνίας Κύπρου & Ρούσβελτ)",
+              "locality": "Λάρισα",
+              "phone": "2410251375"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nikaia",
+      "name": "Νίκαια",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2410921760",
+              "name": "Σ.Φ. ΝΙΚΟΛΟΥΛΗΣ Α. - ΝΙΚΟΛΟΥΛΗ Μ. Ο.Ε.",
+              "address": "ΦΑΡΣΑΛΩΝ 131",
+              "locality": "Νίκαια",
+              "phone": "2410921760"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tyrnavos",
+      "name": "Τύρναβος",
+      "source": {
+        "url": "https://larisa.efhmeries.gr/",
+        "uploadedAt": "2026-12-02T13:55:47.212Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2492024754",
+              "name": "ΣΑΡΧΩΣΗΣ ΑΘΑΝΑΣΙΟΣ ΚΑΙ ΣΙΑ Ε.Ε.",
+              "address": "ΠΛΑΤΕΙΑ ΑΓΟΡΑΣ (ΠΕΖΟΔΡΟΜΟΣ)",
+              "locality": "Τύρναβος",
+              "phone": "2492024754"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
