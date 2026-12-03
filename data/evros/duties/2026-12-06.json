@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:36:59.793Z"
+        "uploadedAt": "2026-12-03T18:19:40.407Z"
       },
       "sections": [
         {
@@ -27,6 +27,46 @@
               "address": "Θράκης 10 (περιοχή Μουσικού Γυμνασίου)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551031988"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "10:00-14:00 & 18:00-08:00",
+          "hours": {
+            "from": "10:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551400229",
+              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
+              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551400229"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "10:00-14:00 & 18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551400229",
+              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
+              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551400229"
             }
           ]
         },
@@ -89,46 +129,6 @@
               "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
               "locality": "Φέρες",
               "phone": "2555022744"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "10:00-14:00 & 18:00-08:00",
-          "hours": {
-            "from": "10:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551400229",
-              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
-              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551400229"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "10:00-14:00 & 18:00-08:00",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551400229",
-              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
-              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551400229"
             }
           ]
         }

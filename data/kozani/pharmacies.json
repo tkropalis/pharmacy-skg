@@ -118,7 +118,7 @@
         "iteq-kozani"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 40.3052552,
         "lon": 21.7892783,
@@ -622,7 +622,7 @@
         "iteq-kozani"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 40.302298,
         "lon": 21.7884351,
@@ -690,6 +690,27 @@
         "lat": 40.3000631,
         "lon": 21.7882714,
         "ref": "https://kozani.efhmeries.gr/Home/Details/6468",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2461036217",
+      "name": "ΒΟΥΖΙΑΝΑ ΕΛΕΝΗ",
+      "address": "ΤΣΙΜΙΝΑΚΗ 10",
+      "locality": "Κοζάνη",
+      "postcode": null,
+      "phone": "2461036217",
+      "groupId": "kozani",
+      "sources": [
+        "iteq-kozani"
+      ],
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "location": {
+        "lat": 40.2997661,
+        "lon": 21.7889817,
+        "ref": "https://kozani.efhmeries.gr/Home/Details/6489",
         "source": "list",
         "precision": "exact"
       }
@@ -1441,7 +1462,7 @@
         "iteq-kozani"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 40.5137072,
         "lon": 21.67975,
@@ -1483,7 +1504,7 @@
         "iteq-kozani"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 40.511562,
         "lon": 21.6756726,

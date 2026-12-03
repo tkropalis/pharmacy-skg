@@ -7,7 +7,7 @@
       "name": "Φθιώτιδα",
       "source": {
         "url": "https://fthiotida.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:59:13.114Z"
+        "uploadedAt": "2026-12-03T18:21:54.211Z"
       },
       "sections": [
         {
@@ -27,6 +27,46 @@
               "address": "ΠΑΠΑΦΛΕΣΣΑ 3",
               "locality": "Λαμία",
               "phone": "2231033790"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231030900",
+              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
+              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
+              "locality": "Λαμία",
+              "phone": "2231030900"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231030900",
+              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
+              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
+              "locality": "Λαμία",
+              "phone": "2231030900"
             }
           ]
         },
@@ -111,46 +151,6 @@
               "address": "ΜΑΚΡΑΚΩΜΗ",
               "locality": "Μακρακώμη",
               "phone": "2236022766"
-            }
-          ]
-        },
-        {
-          "kind": "saturday-extra",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231030900",
-              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
-              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
-              "locality": "Λαμία",
-              "phone": "2231030900"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231030900",
-              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
-              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
-              "locality": "Λαμία",
-              "phone": "2231030900"
             }
           ]
         }

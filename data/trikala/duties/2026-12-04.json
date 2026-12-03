@@ -7,29 +7,9 @@
       "name": "Τρίκαλα",
       "source": {
         "url": "https://trikala.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:59:06.967Z"
+        "uploadedAt": "2026-12-03T18:21:47.980Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 23:00",
-          "hours": {
-            "from": "08:00",
-            "to": "23:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2431023000",
-              "name": "ΜΠΑΜΠΟΥΡΗ ΑΝΑΣΤΑΣΙΑ",
-              "address": "ΙΟΥΛ. ΑΔΑΜ 10",
-              "locality": "Τρίκαλα",
-              "phone": "2431023000"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -67,6 +47,26 @@
               "address": "ΚΟΝΔΥΛΗ ΓΕΩΡΓΙΟΥ 52",
               "locality": "Τρίκαλα",
               "phone": "2431073736"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 23:00",
+          "hours": {
+            "from": "08:00",
+            "to": "23:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2431023000",
+              "name": "ΜΠΑΜΠΟΥΡΗ ΑΝΑΣΤΑΣΙΑ",
+              "address": "ΙΟΥΛ. ΑΔΑΜ 10",
+              "locality": "Τρίκαλα",
+              "phone": "2431023000"
             }
           ]
         }

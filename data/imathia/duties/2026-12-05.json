@@ -7,7 +7,7 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:57:14.712Z"
+        "uploadedAt": "2026-12-03T18:19:53.103Z"
       },
       "sections": [
         {
@@ -27,6 +27,26 @@
               "address": "ΤΡΕΜΠΕΣΙΝΑΣ 20 - ΚΤΕΛ",
               "locality": "Βέροια",
               "phone": "2331027355"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "19:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "19:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331027475",
+              "name": "ΧΟΤΟΥΡΑΣ Α. ΟΔΥΣΣΕΑΣ",
+              "address": "ΜΑΥΡΟΜΙΧΑΛΗ 2",
+              "locality": "Βέροια",
+              "phone": "2331027475"
             }
           ]
         },
@@ -144,26 +164,6 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 35",
               "locality": "Βέροια",
               "phone": "2331022080"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "19:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "19:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331027475",
-              "name": "ΧΟΤΟΥΡΑΣ Α. ΟΔΥΣΣΕΑΣ",
-              "address": "ΜΑΥΡΟΜΙΧΑΛΗ 2",
-              "locality": "Βέροια",
-              "phone": "2331027475"
             }
           ]
         },

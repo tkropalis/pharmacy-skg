@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:57:02.019Z"
+        "uploadedAt": "2026-12-03T18:19:40.407Z"
       },
       "sections": [
         {
@@ -58,6 +58,26 @@
           ]
         },
         {
+          "kind": "overnight",
+          "heading": "18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551026214",
+              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
+              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551026214"
+            }
+          ]
+        },
+        {
           "kind": "on-duty",
           "heading": "08:00-08:00*",
           "hours": {
@@ -89,26 +109,6 @@
               "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
               "locality": "Φέρες",
               "phone": "2555022744"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "18:00-08:00",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551026214",
-              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
-              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551026214"
             }
           ]
         },

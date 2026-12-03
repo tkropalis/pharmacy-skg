@@ -7,29 +7,9 @@
       "name": "Τρίκαλα",
       "source": {
         "url": "https://trikala.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:59:06.967Z"
+        "uploadedAt": "2026-12-03T18:21:47.980Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 23:00",
-          "hours": {
-            "from": "08:00",
-            "to": "23:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2431021789",
-              "name": "Σ.Φ. ΚΟΥΡΣΟΒΙΤΗ ΕΒΙΤΑ - ΣΑΡΓΙΩΤΗΣ ΚΩΝ/ΝΟΣ Ο.Ε.",
-              "address": "25ΗΣ ΜΑΡΤΙΟΥ 12",
-              "locality": "Τρίκαλα",
-              "phone": "2431021789"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "18:00 ΕΩΣ 21:00",
@@ -54,6 +34,26 @@
               "address": "ΑΠΟΛΛΩΝΟΣ 19 & ΓΑΡΙΒΑΛΔΗ",
               "locality": "Τρίκαλα",
               "phone": "2431029797"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 23:00",
+          "hours": {
+            "from": "08:00",
+            "to": "23:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2431021789",
+              "name": "Σ.Φ. ΚΟΥΡΣΟΒΙΤΗ ΕΒΙΤΑ - ΣΑΡΓΙΩΤΗΣ ΚΩΝ/ΝΟΣ Ο.Ε.",
+              "address": "25ΗΣ ΜΑΡΤΙΟΥ 12",
+              "locality": "Τρίκαλα",
+              "phone": "2431021789"
             }
           ]
         },

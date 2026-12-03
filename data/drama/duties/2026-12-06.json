@@ -7,7 +7,7 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:56:48.939Z"
+        "uploadedAt": "2026-12-03T18:19:26.493Z"
       },
       "sections": [
         {
@@ -27,6 +27,26 @@
               "address": "ΒΕΡΓΙΝΑΣ 51",
               "locality": "Δράμα",
               "phone": "2521039715"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521036333",
+              "name": "Σ.Φ. ΖΑΧΑΡΙΑΔΟΥ Δ.-ΜΑΝΤΙΟΥ Β. ΟΕ",
+              "address": "ΓΕΩΡ. ΠΑΠΑΝΔΡΕΟΥ 2",
+              "locality": "Δράμα",
+              "phone": "2521036333"
             }
           ]
         },
@@ -54,26 +74,6 @@
               "address": "ΑΡΜΕΝ 24",
               "locality": "Δράμα",
               "phone": "2521025734"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521036333",
-              "name": "Σ.Φ. ΖΑΧΑΡΙΑΔΟΥ Δ.-ΜΑΝΤΙΟΥ Β. ΟΕ",
-              "address": "ΓΕΩΡ. ΠΑΠΑΝΔΡΕΟΥ 2",
-              "locality": "Δράμα",
-              "phone": "2521036333"
             }
           ]
         }

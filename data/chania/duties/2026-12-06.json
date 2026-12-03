@@ -7,9 +7,49 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:59:19.304Z"
+        "uploadedAt": "2026-12-03T18:22:00.368Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821008222",
+              "name": "ΦΙΩΤΑΚΗΣ ΚΩΝ/ΝΟΣ/FΙΟΤΑΚΙS KONSTANTINOS",
+              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 6/ELEFTHERIAS SQUARE 6",
+              "locality": "Χανιά",
+              "phone": "2821008222"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821008222",
+              "name": "ΦΙΩΤΑΚΗΣ ΚΩΝ/ΝΟΣ/FΙΟΤΑΚΙS KONSTANTINOS",
+              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 6/ELEFTHERIAS SQUARE 6",
+              "locality": "Χανιά",
+              "phone": "2821008222"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
@@ -96,46 +136,6 @@
               "address": "ΚΑΣΤΕΛΙ ΠΛΑΤΕΙΑ ΕΛ. ΒΕΝΙΖΕΛΟΥ (ΔΙΠΛΑ ΑΠΟ ΤΗΝ ΕΘΝ. ΤΡΑΠΕΖΑ)/ΚΑSΤΕLΙ PLATIA EL. VENIZELOU",
               "locality": "Δήμος Κισσάμου",
               "phone": "2822022451"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
-          "hours": {
-            "from": "08:30",
-            "to": "14:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2821008222",
-              "name": "ΦΙΩΤΑΚΗΣ ΚΩΝ/ΝΟΣ/FΙΟΤΑΚΙS KONSTANTINOS",
-              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 6/ELEFTHERIAS SQUARE 6",
-              "locality": "Χανιά",
-              "phone": "2821008222"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:30",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2821008222",
-              "name": "ΦΙΩΤΑΚΗΣ ΚΩΝ/ΝΟΣ/FΙΟΤΑΚΙS KONSTANTINOS",
-              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 6/ELEFTHERIAS SQUARE 6",
-              "locality": "Χανιά",
-              "phone": "2821008222"
             }
           ]
         }

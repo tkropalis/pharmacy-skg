@@ -7,9 +7,49 @@
       "name": "Μαγνησία",
       "source": {
         "url": "https://magnesia.efhmeries.gr/",
-        "uploadedAt": "2026-12-02T13:58:16.718Z"
+        "uploadedAt": "2026-12-03T18:20:56.994Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "13:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421061456",
+              "name": "ΑΙΚΑΤΕΡΙΝΗ ΚΑΡΑΚΑΝΑ",
+              "address": "Μπότσαρη-Βρ.Θεοδωρητου 20",
+              "locality": "Βόλος",
+              "phone": "2421061456"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421061456",
+              "name": "ΑΙΚΑΤΕΡΙΝΗ ΚΑΡΑΚΑΝΑ",
+              "address": "Μπότσαρη-Βρ.Θεοδωρητου 20",
+              "locality": "Βόλος",
+              "phone": "2421061456"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -68,46 +108,6 @@
               "address": "ΑΝΘ.ΓΑΖΗ-ΧΑΤΖΗΑΡΓΥΡΗ",
               "locality": "Βόλος",
               "phone": "2421034240"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "13:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2421061456",
-              "name": "ΑΙΚΑΤΕΡΙΝΗ ΚΑΡΑΚΑΝΑ",
-              "address": "Μπότσαρη-Βρ.Θεοδωρητου 20",
-              "locality": "Βόλος",
-              "phone": "2421061456"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2421061456",
-              "name": "ΑΙΚΑΤΕΡΙΝΗ ΚΑΡΑΚΑΝΑ",
-              "address": "Μπότσαρη-Βρ.Θεοδωρητου 20",
-              "locality": "Βόλος",
-              "phone": "2421061456"
             }
           ]
         }
