@@ -1,7 +1,15 @@
 import { t } from '../src/i18n/index.ts';
+import type { Page } from '@playwright/test';
 import { expect, openControls, test, waitForRows } from './support.ts';
 
 const text = t('el').app;
+
+/** The first row's pharmacy. Later steps use the row by its id: `.first()` is looked up again on
+ * every action, and the list may re-sort once the position and the duty lists arrive. */
+async function firstRowId(page: Page): Promise<string> {
+  const id = await (await waitForRows(page)).first().getAttribute('id');
+  return (id ?? '').replace('row-', '');
+}
 
 test.describe('"Το βρήκα κλειστό" on a pharmacy shown as open', () => {
   test('sends a report after one confirmation, with when and what the app showed', async ({
@@ -13,8 +21,8 @@ test.describe('"Το βρήκα κλειστό" on a pharmacy shown as open', ()
       await route.fulfill({ status: 201, json: { ok: true } });
     });
     await page.goto('/');
-    const row = (await waitForRows(page)).first();
-    const id = ((await row.getAttribute('id')) ?? '').replace('row-', '');
+    const id = await firstRowId(page);
+    const row = page.locator(`#row-${id}`);
     await row.locator('.row-toggle').click();
 
     await row.getByRole('button', { name: new RegExp(`^${text.closedReport.button}`) }).click();
@@ -35,7 +43,7 @@ test.describe('"Το βρήκα κλειστό" on a pharmacy shown as open', ()
       return route.fulfill({ status: 201, json: { ok: true } });
     });
     await page.goto('/');
-    const row = (await waitForRows(page)).first();
+    const row = page.locator(`#row-${await firstRowId(page)}`);
     await row.locator('.row-toggle').click();
     await row.getByRole('button', { name: new RegExp(`^${text.closedReport.button}`) }).click();
     await row.getByRole('button', { name: text.closedReport.cancel }).click();
@@ -52,8 +60,8 @@ test.describe('"Το βρήκα κλειστό" on a pharmacy shown as open', ()
       route.fulfill({ status: 503, json: { error: 'unavailable' } }),
     );
     await page.goto('/');
-    const row = (await waitForRows(page)).first();
-    const id = ((await row.getAttribute('id')) ?? '').replace('row-', '');
+    const id = await firstRowId(page);
+    const row = page.locator(`#row-${id}`);
     await row.locator('.row-toggle').click();
     await row.getByRole('button', { name: new RegExp(`^${text.closedReport.button}`) }).click();
     await row.getByRole('button', { name: text.closedReport.send }).click();
