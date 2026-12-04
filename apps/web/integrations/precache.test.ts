@@ -51,6 +51,7 @@ describe('precacheEntries', () => {
       file('sitemaps/pages.xml'),
       file('robots.txt'),
       file('llms.txt'),
+      file('fdcd0aa122176f48c964d68634dd81fb.txt'),
       file('og-image.png'),
       file('icons/icon-192.png'),
       file('_astro/HomePage.dME8wzR7.css'),

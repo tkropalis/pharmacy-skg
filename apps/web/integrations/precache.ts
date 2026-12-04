@@ -54,8 +54,8 @@ const LAZY_MAP = [/^_astro\/map-controller\.[^/]+\.js$/, /^_astro\/maplibre-[^/]
 
 /**
  * Files that must never be precached: the worker itself, the data (network-first), crawler
- * files that no page needs (the sitemap alone is 1 MB), the link-preview image (only crawlers
- * fetch it, no page of the app shows it), and the lazy map.
+ * files that no page needs (the sitemap alone is 1 MB, the IndexNow key is for Bing), the
+ * link-preview image (only crawlers fetch it, no page of the app shows it), and the lazy map.
  */
 const EXCLUDED = [
   /^sw\.js$/,
@@ -65,6 +65,7 @@ const EXCLUDED = [
   /^sitemaps\//,
   /^robots\.txt$/,
   /^llms\.txt$/,
+  /^[0-9a-f]{32}\.txt$/,
   /^og-image\.png$/,
   /\.map$/,
   ...LAZY_MAP,

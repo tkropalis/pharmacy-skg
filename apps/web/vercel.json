@@ -5,11 +5,13 @@
   "git": { "deploymentEnabled": { "master": true, "**": false } },
   "rewrites": [
     { "source": "/api/report/", "destination": "/api/report" },
-    { "source": "/api/cron/", "destination": "/api/cron" }
+    { "source": "/api/cron/", "destination": "/api/cron" },
+    { "source": "/api/indexnow/", "destination": "/api/indexnow" }
   ],
   "crons": [
     { "path": "/api/cron/", "schedule": "20 * * * *" },
-    { "path": "/api/cron/", "schedule": "5 * * * *" }
+    { "path": "/api/cron/", "schedule": "5 * * * *" },
+    { "path": "/api/indexnow/", "schedule": "45 * * * *" }
   ],
   "redirects": [
     {
