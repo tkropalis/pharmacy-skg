@@ -3,7 +3,14 @@
   "framework": "astro",
   "trailingSlash": true,
   "git": { "deploymentEnabled": { "master": true, "**": false } },
-  "rewrites": [{ "source": "/api/report/", "destination": "/api/report" }],
+  "rewrites": [
+    { "source": "/api/report/", "destination": "/api/report" },
+    { "source": "/api/cron/", "destination": "/api/cron" }
+  ],
+  "crons": [
+    { "path": "/api/cron/", "schedule": "20 * * * *" },
+    { "path": "/api/cron/", "schedule": "5 * * * *" }
+  ],
   "redirects": [
     {
       "source": "/efimeries/tinos/:rest*",
