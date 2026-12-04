@@ -6,7 +6,15 @@
   "rewrites": [
     { "source": "/api/report/", "destination": "/api/report" },
     { "source": "/api/cron/", "destination": "/api/cron" },
-    { "source": "/api/indexnow/", "destination": "/api/indexnow" }
+    { "source": "/api/indexnow/", "destination": "/api/indexnow" },
+    {
+      "source": "/efimeries/:city/:date(\\d{4}-\\d{2}-\\d{2})/",
+      "destination": "/api/expired?lang=el&city=:city&date=:date"
+    },
+    {
+      "source": "/en/duty/:city/:date(\\d{4}-\\d{2}-\\d{2})/",
+      "destination": "/api/expired?lang=en&city=:city&date=:date"
+    }
   ],
   "crons": [
     { "path": "/api/cron/", "schedule": "20 * * * *" },
