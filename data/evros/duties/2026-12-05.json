@@ -7,29 +7,9 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-04T09:04:32.588Z"
+        "uploadedAt": "2026-12-04T23:19:25.921Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551083638",
-              "name": "Σ.Φ. ΠΑΓΙΑΝΝΙΔΟΥ Θ.-ΚΟΥΚΟΥΒΗ Ι.",
-              "address": "Ηροδότου & Προκόπη 14 (προς Παλαγία)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551083638"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "08:00-08:00",
@@ -54,6 +34,81 @@
               "address": "ΒΑΣ. ΑΛΕΞΑΝΔΡΟΥ 24",
               "locality": "Διδυμότειχο",
               "phone": "2553022322"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551026214",
+              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
+              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551026214"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2554024303",
+              "name": "ΡΟΚΚΑ ΘΕΟΔΩΡΑ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 88",
+              "locality": "Σουφλί",
+              "phone": "2554024303"
+            },
+            {
+              "pharmacyId": "2554042042",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
+              "address": "ΝΙΚΗΣ 19",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042042"
+            },
+            {
+              "pharmacyId": "2555022744",
+              "name": "ΧΑΤΖΗ ΔΗΜΗΤΡΑ",
+              "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
+              "locality": "Φέρες",
+              "phone": "2555022744"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551083638",
+              "name": "Σ.Φ. ΠΑΓΙΑΝΝΙΔΟΥ Θ.-ΚΟΥΚΟΥΒΗ Ι.",
+              "address": "Ηροδότου & Προκόπη 14 (προς Παλαγία)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551083638"
             }
           ]
         },
@@ -108,61 +163,6 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 101",
               "locality": "Διδυμότειχο",
               "phone": "2553023544"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00-08:00*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2554024303",
-              "name": "ΡΟΚΚΑ ΘΕΟΔΩΡΑ",
-              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 88",
-              "locality": "Σουφλί",
-              "phone": "2554024303"
-            },
-            {
-              "pharmacyId": "2554042042",
-              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
-              "address": "ΝΙΚΗΣ 19",
-              "locality": "Τυχερό, Προβατώνας",
-              "phone": "2554042042"
-            },
-            {
-              "pharmacyId": "2555022744",
-              "name": "ΧΑΤΖΗ ΔΗΜΗΤΡΑ",
-              "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
-              "locality": "Φέρες",
-              "phone": "2555022744"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "18:00-08:00",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551026214",
-              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
-              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551026214"
             }
           ]
         }

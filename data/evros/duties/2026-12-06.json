@@ -7,29 +7,9 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:19:40.407Z"
+        "uploadedAt": "2026-12-04T23:19:25.921Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551031988",
-              "name": "ΤΡΕΜΜΑΣ ΒΑΣΙΛΕΙΟΣ",
-              "address": "Θράκης 10 (περιοχή Μουσικού Γυμνασίου)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551031988"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "10:00-14:00 & 18:00-08:00",
@@ -129,6 +109,26 @@
               "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
               "locality": "Φέρες",
               "phone": "2555022744"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551031988",
+              "name": "ΤΡΕΜΜΑΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "Θράκης 10 (περιοχή Μουσικού Γυμνασίου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551031988"
             }
           ]
         }

@@ -7,26 +7,26 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-04T09:04:44.960Z"
+        "uploadedAt": "2026-12-04T23:19:38.373Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:30",
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
-            "from": "08:00",
-            "to": "14:30",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331062989",
-              "name": "ΚΑΛΑΪΤΖΙΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "ΗΡΑΣ 9 - κοντά στα ΚΤΕΛ",
+              "pharmacyId": "2331060064",
+              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
+              "address": "ΕΛΗΑΣ 4",
               "locality": "Βέροια",
-              "phone": "2331062989"
+              "phone": "2331060064"
             }
           ]
         },
@@ -42,18 +42,18 @@
           "notes": [],
           "entries": [
             {
+              "pharmacyId": "2332022269",
+              "name": "ΑΝΔΡΕΑΔΗΣ Π. ΑΛΕΞΑΝΔΡΟΣ",
+              "address": "ΔΗΜΑΡΧΙΑΣ 17",
+              "locality": "Νάουσα",
+              "phone": "2332022269"
+            },
+            {
               "pharmacyId": "2333028009",
               "name": "ΠΕΚΙΑΡΙΔΗΣ ΔΗΜΟΣ ΤΟΥ ΙΟΡΔΑΝΗ",
               "address": "Δ.ΒΕΤΣΟΠΟΥΛΟΥ 134",
               "locality": "Αλεξάνδρεια",
               "phone": "2333028009"
-            },
-            {
-              "pharmacyId": "2332027000",
-              "name": "Σ.Φ. ΜΑΝΤΣΟΥ ΜΑΓΔ.-ΔΕΣΠ. Ο.Ε.",
-              "address": "ΠΛΑΤΕΙΑ ΚΑΡΑΤΑΣΟΥ 1",
-              "locality": "Νάουσα",
-              "phone": "2332027000"
             }
           ]
         },
@@ -101,6 +101,26 @@
         },
         {
           "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:30",
+          "hours": {
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331062989",
+              "name": "ΚΑΛΑΪΤΖΙΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΗΡΑΣ 9 - κοντά στα ΚΤΕΛ",
+              "locality": "Βέροια",
+              "phone": "2331062989"
+            }
+          ]
+        },
+        {
+          "kind": "day",
           "heading": "14:30 ΕΩΣ 21:00",
           "hours": {
             "from": "14:30",
@@ -126,26 +146,6 @@
             "from": "19:00",
             "to": "21:00",
             "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331060064",
-              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
-              "address": "ΕΛΗΑΣ 4",
-              "locality": "Βέροια",
-              "phone": "2331060064"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],

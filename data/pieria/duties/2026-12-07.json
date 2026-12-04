@@ -7,29 +7,9 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:21:29.158Z"
+        "uploadedAt": "2026-12-04T23:21:12.701Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351023755",
-              "name": "ΜΥΣΤΡΙΔΟΥ ΔΟΜΝΙΚΗ-ΣΟΦΙΑ",
-              "address": "ΜΕΓ. ΑΛΕΞΑΝΔΡΟΥ 29",
-              "locality": "Κατερίνη",
-              "phone": "2351023755"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -143,6 +123,26 @@
               "address": "ΑΓΊΟΥ ΓΕΩΡΓΊΟΥ 41",
               "locality": "Λιτόχωρο",
               "phone": "2352083388"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351023755",
+              "name": "ΜΥΣΤΡΙΔΟΥ ΔΟΜΝΙΚΗ-ΣΟΦΙΑ",
+              "address": "ΜΕΓ. ΑΛΕΞΑΝΔΡΟΥ 29",
+              "locality": "Κατερίνη",
+              "phone": "2351023755"
             }
           ]
         }
