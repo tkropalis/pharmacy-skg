@@ -77,6 +77,16 @@ test('the pharmacy page answers what to do when it is closed', async ({ page }) 
   await expect(page.locator('[data-hours-static]')).toBeHidden();
 });
 
+test('a pharmacy page links to its city’s page for today, and keeps live text out of snippets', async ({
+  page,
+}) => {
+  await page.goto(pharmacyPath('el', PHARMACY_ID));
+  await expect(
+    page.locator('footer.site-footer').getByRole('link', { name: 'Εφημερίες σήμερα, Θεσσαλονίκη' }),
+  ).toHaveAttribute('href', `/efimeries/${CITY_ID}/`);
+  await expect(page.locator('[data-pharmacy-status]')).toHaveAttribute('data-nosnippet', '');
+});
+
 test('an English pharmacy page is readable without Greek and keeps the Greek for the sign', async ({
   page,
 }) => {

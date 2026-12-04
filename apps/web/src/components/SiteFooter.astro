@@ -2,12 +2,15 @@
 import type { Locale } from '@pharmacy-skg/core';
 import { localizedPath, t } from '../i18n/index.ts';
 import { areaIndexPath, dutyIndexPath } from '../i18n/routes.ts';
+import type { PageLink } from '../lib/seo/views.ts';
 
 interface Props {
   locale: Locale;
+  /** On a city's pages, its page for today in place of the list of dates. */
+  today?: PageLink | undefined;
 }
 
-const { locale } = Astro.props;
+const { locale, today } = Astro.props;
 const d = t(locale).footer;
 const seo = t(locale).seo;
 const theme = t(locale).app.footer.theme;
@@ -18,7 +21,7 @@ const links = [
   { href: about, label: d.aboutShort },
   { href: localizedPath(locale, 'privacy'), label: d.privacy },
   { href: localizedPath(locale, 'report'), label: d.report },
-  { href: dutyIndexPath(locale), label: seo.footerDuty },
+  today ?? { href: dutyIndexPath(locale), label: seo.footerDuty },
   { href: areaIndexPath(locale), label: seo.footerArea },
 ];
 ---

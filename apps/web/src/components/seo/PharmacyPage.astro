@@ -10,7 +10,7 @@ import { SITE_URL } from '../../config.ts';
 import { t } from '../../i18n/index.ts';
 import { faSvg } from '../../lib/fa.ts';
 import { loadSeoModel } from '../../lib/seo/site-data.ts';
-import { pharmacyPageProps } from '../../lib/seo/views.ts';
+import { cityTodayLink, pharmacyPageProps } from '../../lib/seo/views.ts';
 import PharmacyDutyList from './PharmacyDutyList.astro';
 import SeoLayout from './SeoLayout.astro';
 
@@ -50,6 +50,7 @@ const dutyOnly = page.regularHours === null;
   meta={page.meta}
   jsonLd={page.jsonLd}
   updated={{ at: page.updatedAt, text: page.updatedAtText }}
+  today={cityTodayLink(model, locale) ?? undefined}
 >
   {page.map !== null && (
     <section

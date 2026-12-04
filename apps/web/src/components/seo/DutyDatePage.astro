@@ -6,7 +6,7 @@ import { t } from '../../i18n/index.ts';
 import { faSvg } from '../../lib/fa.ts';
 import { loadSeoModel } from '../../lib/seo/site-data.ts';
 import { breadcrumbJsonLd, jsonLdScript } from '../../lib/seo/jsonld.ts';
-import { dutyPageProps } from '../../lib/seo/views.ts';
+import { cityTodayLink, dutyPageProps } from '../../lib/seo/views.ts';
 import DutyDayContent from './DutyDayContent.astro';
 import SeoLayout from './SeoLayout.astro';
 
@@ -31,6 +31,7 @@ const located = page.groups.some((group) =>
   meta={page.meta}
   jsonLd={jsonLdScript(breadcrumbJsonLd(page.breadcrumbs, origin))}
   updated={{ at: page.updatedAt, text: page.updatedAtText }}
+  today={cityTodayLink(model, locale) ?? undefined}
 >
   {/* The day's pharmacies on duty, as on a pharmacy's page: a picture that opens the home map. */}
   {located && (

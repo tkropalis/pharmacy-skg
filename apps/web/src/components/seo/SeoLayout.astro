@@ -2,7 +2,7 @@
 import type { Locale } from '@pharmacy-skg/core';
 import Base from '../../layouts/Base.astro';
 import { t } from '../../i18n/index.ts';
-import type { PageMeta } from '../../lib/seo/views.ts';
+import type { PageLink, PageMeta } from '../../lib/seo/views.ts';
 import '../../styles/seo.css';
 
 interface Props {
@@ -14,9 +14,11 @@ interface Props {
    * only once its script has read it.
    */
   updated?: { readonly at: string; readonly text: string } | undefined;
+  /** The city's page for today, linked from the footer. */
+  today?: PageLink | undefined;
 }
 
-const { meta, jsonLd, updated } = Astro.props;
+const { meta, jsonLd, updated, today } = Astro.props;
 const locale: Locale = meta.locale;
 const d = t(locale);
 ---
@@ -27,6 +29,7 @@ const d = t(locale);
   title={meta.title}
   description={meta.description}
   alternates={meta.alternates}
+  today={today}
 >
   {jsonLd !== undefined && (
     <script slot="head" type="application/ld+json" is:inline set:html={jsonLd} />

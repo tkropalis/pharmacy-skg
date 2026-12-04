@@ -544,6 +544,24 @@ export function dutyPageProps(model: SeoModel, locale: Locale, date: string): Du
  * published date, otherwise the last one. The page is built twice a day, so between midnight and
  * the morning build it still shows the day before; its heading always names the date.
  */
+/** A link on screen. */
+export interface PageLink {
+  readonly href: string;
+  readonly label: string;
+}
+
+/**
+ * The link to the city's page for today ("Εφημερίες σήμερα, Θεσσαλονίκη"), from its other pages,
+ * so search engines reach the page for the most searched words; null when the city has none.
+ */
+export function cityTodayLink(model: SeoModel, locale: Locale): PageLink | null {
+  if (todayDutyDate(model) === null) return null;
+  return {
+    href: dutyCityPath(locale, model.cityId),
+    label: fill(t(locale).seo.footerToday, { city: cityName(model.cityId, locale) }),
+  };
+}
+
 export function todayDutyDate(model: SeoModel): string | null {
   const dates = model.publishedDates;
   if (dates.includes(model.today)) return model.today;
