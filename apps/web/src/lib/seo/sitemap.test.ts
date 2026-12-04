@@ -118,6 +118,16 @@ describe('the sitemap per city', () => {
     expect(paths('pages').some((p) => p.startsWith('/farmakeio/'))).toBe(false);
   });
 
+  it("dates a city's page for today by the day it shows when its data is older", () => {
+    const old = { ...model, updatedAt: '2026-10-01T06:00:00Z' };
+    const entries = entriesForSitemap('thessaloniki', [old]) ?? [];
+    const today = entries.find((entry) => entry.alternates.el === '/efimeries/thessaloniki/');
+    const dated = entries.find((e) => e.alternates.el === '/efimeries/thessaloniki/2026-10-05/');
+    expect(today?.lastmod).toBe('2026-10-05');
+    expect(dated?.lastmod).toBe('2026-10-01');
+    expect(sitemapRefs([old]).map((ref) => ref.lastmod)).toEqual(['2026-10-05', '2026-10-05']);
+  });
+
   it('knows no other name', () => {
     expect(entriesForSitemap('nowhere', models)).toBeNull();
   });

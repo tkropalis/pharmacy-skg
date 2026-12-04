@@ -79,6 +79,21 @@ describe('pharmacyPageProps', () => {
     expect(pharmacyPageProps(model, 'el', 'nope', ORIGIN)).toBeNull();
   });
 
+  it('adds the street to the title only when the locality has another of the same name', () => {
+    const key = (p: { name: string; locality: string }) => `${p.name}|${p.locality}`;
+    const counts = new Map<string, number>();
+    for (const p of model.pharmacies) counts.set(key(p), (counts.get(key(p)) ?? 0) + 1);
+    const shared = model.pharmacies.find((p) => (counts.get(key(p)) ?? 0) > 1);
+    if (shared === undefined) throw new Error('fixture has no two pharmacies with one name');
+    expect(pharmacyPageProps(model, 'el', shared.id, ORIGIN)?.meta.title).toContain(
+      `, ${shared.address}, `,
+    );
+    const single = pharmacyPageProps(model, 'el', id, ORIGIN);
+    expect(single?.meta.title).toBe(
+      `Φαρμακείο ${single?.name}, ${single?.localityLabel}: ωράριο και τηλέφωνο`,
+    );
+  });
+
   it('words the regular hours and links the report form with the id', () => {
     const page = pharmacyPageProps(model, 'el', id, ORIGIN);
     expect(page?.regularHours?.text).toBe(
@@ -312,6 +327,22 @@ describe('dutyTodayPageProps', () => {
     expect(el?.h1).toBe('Εφημερεύοντα φαρμακεία, Θεσσαλονίκη, Δευτέρα 5 Οκτωβρίου 2026');
   });
 
+  it('names the town people search where the area is named after something else', () => {
+    const magnesia = realModel('2026-12-04', 'magnesia');
+    expect(dutyTodayPageProps(magnesia, 'el')?.meta.title).toBe(
+      'Εφημερεύοντα φαρμακεία σήμερα, Βόλος, Μαγνησία',
+    );
+    expect(dutyTodayPageProps(magnesia, 'en')?.meta.title).toBe(
+      'Pharmacies on duty today, Volos, Magnesia',
+    );
+    const date = todayDutyDate(magnesia) ?? '';
+    expect(dutyPageProps(magnesia, 'el', date)?.h1).toMatch(
+      /^Εφημερεύοντα φαρμακεία, Βόλος, Μαγνησία, /,
+    );
+    // The breadcrumb keeps the area's own name.
+    expect(dutyTodayPageProps(magnesia, 'el')?.breadcrumbs[1]?.name).toBe('Μαγνησία');
+  });
+
   it('ends its breadcrumb at the city and keeps the links to the days around it', () => {
     expect(el?.breadcrumbs.map((c) => c.path)).toEqual(['/efimeries/', '/efimeries/thessaloniki/']);
     expect(el?.prev?.path).toBe('/efimeries/thessaloniki/2026-10-04/');
@@ -388,16 +419,22 @@ describe('areaPageProps', () => {
 
   it('names the city in the title, unless the area is the city itself', () => {
     expect(areaPageProps(model, 'el', 'nea-michaniona')?.meta.title).toBe(
-      'Φαρμακεία Νέα Μηχανιώνα, Θεσσαλονίκη: ωράριο και εφημερίες',
+      'Εφημερεύοντα φαρμακεία Νέα Μηχανιώνα, Θεσσαλονίκη: ωράριο και τηλέφωνα',
     );
     expect(areaPageProps(model, 'en', 'nea-michaniona')?.meta.title).toBe(
-      'Pharmacies in Nea Michaniona, Thessaloniki: hours and duty days',
+      'Pharmacies on duty in Nea Michaniona, Thessaloniki: hours and phone numbers',
     );
+    expect(areaPageProps(larisa, 'el', 'tyrnavos')?.meta.title).toBe(
+      'Εφημερεύοντα φαρμακεία Τύρναβος, Λάρισα: ωράριο και τηλέφωνα',
+    );
+  });
+
+  it("leaves the duty query of a city's main town to the city's page for today", () => {
     expect(areaPageProps(model, 'el', 'thessaloniki')?.meta.title).toBe(
       'Φαρμακεία Θεσσαλονίκη: ωράριο και εφημερίες',
     );
-    expect(areaPageProps(larisa, 'el', 'tyrnavos')?.meta.title).toBe(
-      'Φαρμακεία Τύρναβος, Λάρισα: ωράριο και εφημερίες',
+    expect(areaPageProps(model, 'en', 'thessaloniki')?.meta.title).toBe(
+      'Pharmacies in Thessaloniki: hours and duty days',
     );
   });
 });

@@ -219,6 +219,7 @@ export const en: Dictionary = {
 
     pharmacy: {
       title: 'Pharmacy {name}, {locality}: opening hours and phone',
+      titleWithAddress: 'Pharmacy {name}, {address}, {locality}: opening hours and phone',
       description:
         'Pharmacy {name}, {address}, {locality}. Whether it is open now, phone, opening hours, map and official duty days.',
       statusHeading: 'Right now',
@@ -285,7 +286,8 @@ export const en: Dictionary = {
       otherGroup: 'Other areas',
       countOne: '1 pharmacy',
       countMany: '{count} pharmacies',
-      pageTitle: 'Pharmacies in {area}: hours and duty days',
+      pageTitle: 'Pharmacies on duty in {area}: hours and phone numbers',
+      pageTitleMain: 'Pharmacies in {area}: hours and duty days',
       pageDescription:
         'The {count} pharmacies in {area}: address, phone, which ones are open today and the official duty days.',
       pageDescriptionOne:
