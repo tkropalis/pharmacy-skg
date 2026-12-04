@@ -169,15 +169,3 @@ export function renderSitemapIndex(refs: readonly SitemapRef[], origin: string):
     '',
   ].join('\n');
 }
-
-export function renderRobots(origin: string): string {
-  return [
-    'User-agent: *',
-    'Allow: /',
-    'Disallow: /api/',
-    'Disallow: /data/',
-    '',
-    `Sitemap: ${new URL('/sitemap.xml', origin).href}`,
-    '',
-  ].join('\n');
-}

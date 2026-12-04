@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { SITE_URL } from '../config.ts';
-import { renderRobots } from '../lib/seo/sitemap.ts';
+import { renderRobots } from '../lib/seo/robots.ts';
 
 export const GET: APIRoute = ({ site }) => {
   const origin = (site ?? new URL(SITE_URL)).origin;
