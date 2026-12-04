@@ -63,6 +63,9 @@ const TRIM_EVERY_MS = 60 * 60_000;
 // 08:00 yesterday's list applies) to WARM_DAYS_AHEAD after it.
 const WARM_DAYS_BEFORE = 1;
 const WARM_DAYS_AHEAD = 3;
+// A file the page fetched this recently (by the server's Date header) is not fetched again by
+// the warm-up: opening the app would otherwise ask for every file twice (decision D31).
+const WARM_FRESH_MS = 10 * 60_000;
 const PERIODIC_SYNC_TAG = 'refresh-data';
 
 const PRECACHED = new Set(PRECACHE_URLS);
@@ -158,6 +161,15 @@ function offlineDataUrls(meta, now, city = homeCity) {
   return urls;
 }
 
+/** The cached copy of `url` if the server sent it less than WARM_FRESH_MS before `now`. */
+async function freshCopy(cache, url, now) {
+  const cached = await cache.match(url, { ignoreVary: true });
+  const sent = Date.parse(cached?.headers.get('date') ?? '');
+  if (!cached || Number.isNaN(sent)) return null;
+  const age = now.getTime() - sent;
+  return age >= 0 && age < WARM_FRESH_MS ? cached : null;
+}
+
 let warming = null;
 
 /**
@@ -169,6 +181,8 @@ function warmUp(now) {
   warming = (async () => {
     const cache = await caches.open(DATA_CACHE);
     const fetchInto = async (url) => {
+      const fresh = await freshCopy(cache, url, now);
+      if (fresh) return fresh;
       const response = await fetch(url);
       // A 404 or an error never replaces a good copy.
       if (response.ok) await replaceInCache(cache, url, response.clone());

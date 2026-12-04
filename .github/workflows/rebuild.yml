@@ -7,6 +7,8 @@ name: Rebuild after midnight
 #
 # The owner creates a Deploy Hook for the production branch in the Vercel project (Settings, Git)
 # and stores its URL as the repository secret VERCEL_DEPLOY_HOOK. Without it this does nothing.
+# A Vercel Cron Job starts it at 00:05 (apps/web/api/cron.ts, decision D31); GitHub's own
+# schedule, often hours late, stays as the fallback. A second rebuild changes nothing.
 on:
   schedule:
     - cron: '5 0 * * *'

@@ -241,6 +241,28 @@ describe('warm-up', () => {
     expect(cachedPaths(worker)).toEqual(before);
   });
 
+  it('does not fetch again what the server sent less than ten minutes before', async () => {
+    const sentAt = Date.parse('2026-10-05T09:00:00Z');
+    const routes = dataRoutes();
+    for (const [path, route] of Object.entries(routes)) {
+      routes[path] = () => {
+        const response = route();
+        response.headers.set('Date', new Date(sentAt).toUTCString());
+        return response;
+      };
+    }
+    const worker = startWorker(routes);
+    await worker.fire('message', { data: { type: 'warm-up', now: sentAt } });
+    const first = worker.fetched.length;
+    expect(first).toBe(7);
+
+    await worker.fire('message', { data: { type: 'warm-up', now: sentAt + 9 * 60_000 } });
+    expect(worker.fetched).toHaveLength(first);
+
+    await worker.fire('message', { data: { type: 'warm-up', now: sentAt + 10 * 60_000 } });
+    expect(worker.fetched).toHaveLength(first * 2);
+  });
+
   it('never replaces a good copy with an error', async () => {
     const routes = dataRoutes();
     const worker = startWorker(routes);

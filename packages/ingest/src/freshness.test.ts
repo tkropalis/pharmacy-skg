@@ -1,5 +1,13 @@
-import { describe, expect, it } from 'vitest';
-import { issueBody, STALE_AFTER_HOURS, staleAreas, type AreaMeta } from './freshness.ts';
+import { describe, expect, it, vi } from 'vitest';
+import {
+  deployLag,
+  issueBody,
+  LIVE_USER_AGENT,
+  readLiveMeta,
+  STALE_AFTER_HOURS,
+  staleAreas,
+  type AreaMeta,
+} from './freshness.ts';
 
 const now = new Date('2026-11-02T07:00:00.000Z');
 const hoursAgo = (hours: number) => new Date(now.getTime() - hours * 3_600_000).toISOString();
@@ -89,5 +97,64 @@ describe('issueBody', () => {
     expect(issueBody(staleAreas(list, later), 33, url)).toBe(
       issueBody(staleAreas(list, now), 33, url),
     );
+  });
+});
+
+describe('the live check', () => {
+  const area = (name: string, checkedAt: string | undefined): AreaMeta => ({
+    area: name,
+    checkedAt,
+  });
+
+  it('reads checkedAt from the live meta.json, with its own User-Agent', async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(Response.json({ checkedAt: '2026-12-04T09:30:47.273Z' }));
+    expect(await readLiveMeta('https://example.test', 'thessaloniki', fetchMock)).toEqual({
+      ok: true,
+      checkedAt: '2026-12-04T09:30:47.273Z',
+    });
+    const [url, init] = fetchMock.mock.calls[0] ?? [];
+    expect(String(url)).toBe('https://example.test/data/thessaloniki/meta.json');
+    expect(new Headers(init?.headers).get('user-agent')).toBe(LIVE_USER_AGENT);
+  });
+
+  it('reports a refusal or no answer instead of throwing', async () => {
+    const challenged = vi.fn<typeof fetch>().mockResolvedValue(new Response('', { status: 429 }));
+    expect(await readLiveMeta('https://example.test', 'x', challenged)).toEqual({
+      ok: false,
+      status: 429,
+    });
+    const down = vi.fn<typeof fetch>().mockRejectedValue(new Error('ECONNRESET'));
+    expect(await readLiveMeta('https://example.test', 'x', down)).toEqual({
+      ok: false,
+      status: 'unreachable',
+    });
+  });
+
+  it('finds areas whose live copy is more than six hours behind the repository', () => {
+    const repo = [
+      area('behind', '2026-12-03T18:30:00.000Z'),
+      area('current', '2026-12-03T18:30:00.000Z'),
+      area('close', '2026-12-03T18:30:00.000Z'),
+      area('unanswered', '2026-12-03T18:30:00.000Z'),
+      area('no-date-live', '2026-12-03T18:30:00.000Z'),
+    ];
+    const live = new Map<string, string | undefined>([
+      ['behind', '2026-11-20T22:46:00.000Z'],
+      ['current', '2026-12-03T18:30:00.000Z'],
+      ['close', '2026-12-03T13:00:00.000Z'],
+      ['no-date-live', undefined],
+    ]);
+    expect(deployLag(repo, live)).toEqual(['behind', 'no-date-live']);
+  });
+
+  it('says in the issue when the site is behind, with or without stale areas', () => {
+    const url = 'https://github.com/o/r/actions/workflows/update-data.yml';
+    const onlyLag = issueBody([], 33, url, ['corfu']);
+    expect(onlyLag).toContain('more than 6 hours behind the repository for `corfu`');
+    const stale = staleAreas([area('x', '2026-01-01T00:00:00.000Z')], new Date('2026-01-10'));
+    expect(issueBody(stale, 33, url, ['corfu'])).toContain('`corfu`: the data was committed');
+    expect(issueBody(stale, 33, url)).not.toContain('behind the repository');
   });
 });

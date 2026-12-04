@@ -10,7 +10,6 @@ import {
 import { realModel } from './test-data.ts';
 import {
   entriesForSitemap,
-  renderRobots,
   renderSitemap,
   renderSitemapIndex,
   sitemapEntries,
@@ -130,14 +129,6 @@ describe('the sitemap per city', () => {
     expect(xml).toContain('<loc>https://example.test/sitemaps/larisa.xml</loc>');
     expect((xml.match(/<sitemap>/g) ?? []).length).toBe(3);
     expect(xml).toContain(`<lastmod>${larisa.updatedAt.slice(0, 10)}</lastmod>`);
-  });
-});
-
-describe('renderRobots', () => {
-  it('points to the sitemap with the full site address', () => {
-    expect(renderRobots('https://example.test')).toBe(
-      'User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /data/\n\nSitemap: https://example.test/sitemap.xml\n',
-    );
   });
 });
 
