@@ -82,6 +82,15 @@ describe('precacheEntries', () => {
     expect(kept).toEqual(['plirofories/index.html']);
   });
 
+  it('leaves out the data-status page, which changes with every data update', () => {
+    const kept = precacheEntries([
+      file('katastasi-dedomenon/index.html'),
+      file('en/data-status/index.html'),
+      file('sxetika/index.html'),
+    ]).map((f) => f.path);
+    expect(kept).toEqual(['sxetika/index.html']);
+  });
+
   it('covers both locales when both are built', () => {
     const urls = precacheEntries([file('index.html'), file('en/index.html')]).map((f) =>
       urlForFile(f.path),

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { DEFAULT_CITY_ID } from '../src/config.ts';
-import { localePrefix, PARAM_ROUTES } from '../src/i18n/routes.ts';
+import { localePrefix, PARAM_ROUTES, ROUTES } from '../src/i18n/routes.ts';
 import { CITIES, LOCALES } from '@pharmacy-skg/core';
 
 export interface PrecacheFile {
@@ -36,6 +36,16 @@ const DATA_INDEXES = (['duty', 'area'] as const).flatMap((route) =>
 );
 
 /**
+ * The data-status page shows when each area was last checked, which changes with every data
+ * update; precached, it made a new service worker version, and a "new version" notice for
+ * everyone, twice a day (decision D31). It is fetched when visited, like the indexes above.
+ */
+const DATA_STATUS = LOCALES.map((locale) => {
+  const directory = `${localePrefix(locale)}/${ROUTES.status[locale]}`.replace(/^\//, '');
+  return new RegExp(`^${directory}/index\\.html$`);
+});
+
+/**
  * The map: the MapLibre chunk, its worker files and its stylesheet (about 0.45 MB gzipped).
  * Most visits never open the map, so the service worker caches these cache-first on first use
  * instead (sw/sw.js, anything under /_astro/ that is not precached).
@@ -58,6 +68,7 @@ const EXCLUDED = [
   /\.map$/,
   ...LAZY_MAP,
   ...DATA_INDEXES,
+  ...DATA_STATUS,
   ...PARAM_PAGES,
 ];
 
