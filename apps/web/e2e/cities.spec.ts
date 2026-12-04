@@ -102,7 +102,25 @@ test.describe("a city's page for today", () => {
       await expect(page.locator('.seo-group').first()).toBeVisible();
       await expect(page.locator('.seo-breadcrumb a')).toHaveAttribute('href', '/efimeries/');
     });
+
+    test('names the town people search where the area is named after something else', async ({
+      page,
+    }) => {
+      await page.goto('/efimeries/magnesia/');
+      await expect(page).toHaveTitle(/^Εφημερεύοντα φαρμακεία σήμερα, Βόλος, Μαγνησία · /);
+      await expect(page.locator('h1')).toContainText('Εφημερεύοντα φαρμακεία, Βόλος, Μαγνησία,');
+    });
   });
+});
+
+test("/llms.txt links each area's page for today under the town people search", async ({
+  request,
+}) => {
+  const response = await request.get('/llms.txt');
+  expect(response.headers()['content-type']).toContain('text/plain');
+  const body = await response.text();
+  expect(body).toContain('/efimeries/larisa/');
+  expect(body).toContain('[Βόλος, Μαγνησία / Volos, Magnesia]');
 });
 
 test.describe('favourites in another city', () => {
