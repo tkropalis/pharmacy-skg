@@ -108,7 +108,10 @@ const dutyOnly = page.regularHours === null;
     <h2 id="status-heading" class="sr-only">
       {seo.statusHeading}
     </h2>
-    <!-- Worked out in the browser (scripts/seo/pharmacy-page.ts); empty without JavaScript. -->
+    <!--
+      Worked out in the browser (scripts/seo/pharmacy-page.ts); empty without JavaScript. Live
+      text is data-nosnippet here and below, so a search result never quotes an old status.
+    -->
     <div
       class="seo-now"
       role="status"
@@ -116,6 +119,7 @@ const dutyOnly = page.regularHours === null;
       data-pharmacy-status
       data-pharmacy-id={page.id}
       data-city={model.cityId}
+      data-nosnippet
     ></div>
   </section>
 
@@ -155,7 +159,7 @@ const dutyOnly = page.regularHours === null;
               <a class="name" href={near.path}>
                 {near.name}
               </a>
-              <span class="state" data-state></span>
+              <span class="state" data-state data-nosnippet></span>
               <span class="sub">
                 {near.distanceText !== null && `${near.distanceText} · `}
                 {near.place}
@@ -189,7 +193,9 @@ const dutyOnly = page.regularHours === null;
   <section aria-labelledby="hours-heading">
     <h2 id="hours-heading">{seo.hoursHeading}</h2>
     <!-- The coming days, from the engine, replace the general hours below. -->
-    <ol class="seo-week" data-week hidden></ol>
+    <div data-nosnippet>
+      <ol class="seo-week" data-week hidden></ol>
+    </div>
     <div data-hours-static>
       <h3>{seo.regularLabel}</h3>
       {page.regularHours === null ? (
