@@ -93,3 +93,24 @@ test.describe('at night, when only duty pharmacies are open', () => {
     expect(await page.locator('ol.rows > li.row').count()).toBeGreaterThan(3);
   });
 });
+
+test.describe('by day, before any duty has started', () => {
+  // A Thursday with no day duty: at 11:00 none is on duty, the night lists start at 14:00.
+  test.use({ now: '2026-10-01T11:00:00+03:00', autoLocate: false });
+
+  test('the duty filter lists the duty pharmacies of the day by the hour they start', async ({
+    page,
+  }) => {
+    await page.addInitScript(() => localStorage.setItem('pharmacy-skg:filter', 'duty'));
+    await page.goto('/');
+    await expect(page.getByText(text.list.noDuty)).toBeVisible();
+    await expect(page.locator('section.next h2')).toHaveText([
+      text.list.dutyFrom.replace('{time}', '14:00'),
+    ]);
+    // Each row reads as it is now: open on its regular hours, not yet on duty.
+    const rows = page.locator('section.next ol.rows > li.row');
+    expect(await rows.count()).toBeGreaterThan(5);
+    const status = (await rows.first().locator('.row-status strong').innerText()).trim();
+    expect(status).not.toBe(text.status.short.duty);
+  });
+});

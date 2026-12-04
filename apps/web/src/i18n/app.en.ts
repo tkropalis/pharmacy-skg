@@ -101,6 +101,8 @@ export const appEn: Dictionary['app'] = {
     /** When nothing is open: the pharmacies that open first (on duty next, in a city with duties only). */
     openNext: 'Opening next',
     dutyNext: 'On duty next',
+    dutyFrom: 'On duty from {time}',
+    dutyFromAllNight: 'On duty from {time}, all night',
     updated: 'List updated: {summary}',
   },
 

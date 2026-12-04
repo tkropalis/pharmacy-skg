@@ -22,6 +22,7 @@ import {
   pharmacyStatus,
   publishedDuties,
   publishedGroups,
+  upcomingDuties,
 } from './open.ts';
 import type { CityData, OpenInterval, PharmacyStatus } from './open.ts';
 import { localToInstant, zonedParts } from './zoned.ts';
@@ -1700,5 +1701,46 @@ describe('nextStatusChange', () => {
     // Many boundaries (every opening and closing), but nowhere near one a minute.
     expect(steps).toBeGreaterThan(10);
     expect(steps).toBeLessThan(1000);
+  });
+});
+
+describe('upcomingDuties', () => {
+  // A Tuesday: "a" has the city's night duty with its midday hours, "b" the all-night one only.
+  const data = city(
+    [pharmacy('a'), pharmacy('b'), pharmacy('c')],
+    [
+      day(TUESDAY, {
+        metro: [
+          section('overnight', win('21:00', '00:00'), ['a'], { extraHours: [midday] }),
+          section('after-midnight', win('21:00', '08:00'), ['a', 'b']),
+        ],
+      }),
+    ],
+  );
+  const upcoming = (time: string) =>
+    upcomingDuties(data, at(TUESDAY, time)).map((u) => [
+      u.pharmacy.id,
+      local(u.start),
+      local(u.end),
+    ]);
+
+  it('lists the duties of the day that have not started, earliest first, with their whole window', () => {
+    expect(upcoming('11:40')).toEqual([
+      ['a', '2026-10-06 14:00', '2026-10-06 17:00'],
+      ['b', '2026-10-06 21:00', '2026-10-07 08:00'],
+    ]);
+  });
+
+  it('leaves out a pharmacy on duty now, and the one between its windows starts again at 21:00', () => {
+    expect(upcoming('15:00')).toEqual([['b', '2026-10-06 21:00', '2026-10-07 08:00']]);
+    expect(upcoming('18:00')).toEqual([
+      ['a', '2026-10-06 21:00', '2026-10-07 08:00'],
+      ['b', '2026-10-06 21:00', '2026-10-07 08:00'],
+    ]);
+  });
+
+  it('is empty once every duty has started, and never reaches into tomorrow', () => {
+    expect(upcoming('21:30')).toEqual([]);
+    expect(upcomingDuties(data, at('2026-10-07', '10:00'))).toEqual([]);
   });
 });

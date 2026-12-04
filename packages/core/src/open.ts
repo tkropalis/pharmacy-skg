@@ -821,3 +821,44 @@ export function publishedDuties(
   }
   return out;
 }
+
+/** A pharmacy whose duty starts later today, with the window of that duty. */
+export interface UpcomingDuty {
+  readonly pharmacy: Pharmacy;
+  readonly start: Date;
+  readonly end: Date;
+}
+
+function isDutyReason(reason: OpenReason): boolean {
+  return reason.kind === 'duty' || reason.kind === 'duty-extra';
+}
+
+/**
+ * The pharmacies not on duty at `at` whose next duty starts later the same day (before midnight
+ * in the city's time zone), earliest first. Windows that touch are one duty: 21:00 to 08:00.
+ */
+export function upcomingDuties(data: CityData, at: Date): UpcomingDuty[] {
+  const index = indexOf(data);
+  const timeZone = data.city.timeZone;
+  const t = at.getTime();
+  const today = dateOf(t, timeZone);
+  const midnight = localToInstant(addDays(today, 1), '00:00', timeZone).getTime();
+  const out: UpcomingDuty[] = [];
+  for (const pharmacy of data.pharmacies) {
+    if (!index.duties.has(pharmacy.id)) continue;
+    const raw: Raw[] = [];
+    // From yesterday: a duty listed then can still be running.
+    rawForDate(data, index, pharmacy, addDays(today, -1), raw);
+    rawForDate(data, index, pharmacy, today, raw);
+    const duty = raw.filter((part) => isDutyReason(part.reason)).sort((a, b) => a.start - b.start);
+    if (duty.some((part) => part.start <= t && t < part.end)) continue;
+    const next = duty.find((part) => part.start > t && part.start < midnight);
+    if (!next) continue;
+    let end = next.end;
+    for (const part of duty) {
+      if (part.start <= end && part.end > end) end = part.end;
+    }
+    out.push({ pharmacy, start: new Date(next.start), end: new Date(end) });
+  }
+  return out.sort((a, b) => a.start.getTime() - b.start.getTime());
+}
