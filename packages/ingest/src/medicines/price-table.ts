@@ -20,7 +20,7 @@ export interface PriceRow {
 }
 
 export interface PriceTableWarning {
-  readonly code: 'price-row-skipped';
+  readonly code: 'price-row-skipped' | 'price-table-skipped';
   readonly message: string;
 }
 
@@ -72,11 +72,24 @@ export function parsePrice(text: string): number | null {
   return Math.round(value * 100) / 100;
 }
 
+function isCodeOnlyHeader(row: readonly string[]): boolean {
+  const columns = new Set(row.map(columnFor));
+  return columns.has('code') && columns.has('name') && columns.has('price');
+}
+
 /** Reads every priced row. Rows without a barcode (blank lines, notes) are ignored. */
 export function parsePriceTable(sheet: Sheet): { rows: PriceRow[]; warnings: PriceTableWarning[] } {
   const headerIndex = sheet.findIndex((row) => row.some((cell) => key(cell) === 'BARCODE'));
   const header = sheet[headerIndex];
-  if (!header) throw new Error('No header row with a "Barcode" column');
+  if (!header) {
+    // Some tables (the OZIA medical cannabis bulletin, Dec 2026) list products by ministry code
+    // only: with no barcode there is nothing to key a price on, so the table is skipped.
+    if (sheet.some(isCodeOnlyHeader)) {
+      const message = 'no "Barcode" column, products listed by code only';
+      return { rows: [], warnings: [{ code: 'price-table-skipped', message }] };
+    }
+    throw new Error('No header row with a "Barcode" column');
+  }
   const columns = new Map<Column, number>();
   header.forEach((cell, i) => {
     const column = columnFor(cell);
