@@ -84,6 +84,16 @@ describe('parsePriceTable (real bulletins)', () => {
     expect(cannabis.rows.every((r) => r.atc === '')).toBe(true);
   });
 
+  it('skips a table that lists products by code only, with a warning', async () => {
+    const { rows, warnings } = await table('15015_cannabis-ozia-code-only.xlsx');
+    expect(rows).toEqual([]);
+    expect(warnings).toEqual([{ code: 'price-table-skipped', message: expect.any(String) }]);
+  });
+
+  it('still fails on a sheet it cannot read', () => {
+    expect(() => parsePriceTable([['Σημείωση'], ['κείμενο']])).toThrow(/Barcode/);
+  });
+
   it('reads the quarterly table of new medicines', async () => {
     const { rows, warnings } = await table('14805_new-q2-2026.xlsx');
     // The published table prices one product at 0: it is left out, with a warning.

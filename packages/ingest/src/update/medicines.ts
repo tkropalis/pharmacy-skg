@@ -31,7 +31,7 @@ import {
   planTables,
   type Plan,
 } from '../medicines/plan.ts';
-import { parsePriceTable } from '../medicines/price-table.ts';
+import { parsePriceTable, type PriceTableWarning } from '../medicines/price-table.ts';
 import type { ShortageEntry } from '../medicines/shortages.ts';
 import { validateMedicines } from '../medicines/validate.ts';
 import { MedicinesSchema, SCHEMA_VERSION, type Medicines } from '../schema.ts';
@@ -281,17 +281,17 @@ export async function updateMedicines({
   }
 
   const tables: PriceTable[] = [];
-  const rowWarnings: string[] = [];
+  const tableWarnings: PriceTableWarning[] = [];
   for (const bulletin of bulletins) {
     const bytes = downloads.get(bulletin.fileUrl);
     if (!bytes) throw new Error(`${bulletin.fileUrl} was not downloaded`);
     const { rows, warnings } = parsePriceTable(readFirstSheet(bytes));
-    rowWarnings.push(...warnings.map((w) => `${bulletin.id}: ${w.message}`));
+    tableWarnings.push(...warnings.map((w) => ({ ...w, message: `${bulletin.id}: ${w.message}` })));
     tables.push({ bulletin, rows });
   }
   const shortages = await readShortages(shortageLink);
   const assembled = assembleMedicines(tables, shortages);
-  for (const message of rowWarnings) log(`warning [price-row-skipped] ${message}`);
+  for (const w of tableWarnings) log(`warning [${w.code}] ${w.message}`);
   for (const w of assembled.warnings) log(`warning [${w.code}] ${w.message}`);
   const file: Medicines = {
     schemaVersion: SCHEMA_VERSION,
