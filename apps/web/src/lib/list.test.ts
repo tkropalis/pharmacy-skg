@@ -260,22 +260,26 @@ describe('nextToOpen (real data)', () => {
   });
 });
 
-describe('upcomingDutyGroups (real data, Monday 11:00)', () => {
-  // By day the regular hours apply and no duty has started; the lists start at 21:00.
-  const morning = new Date('2026-10-05T08:00:00Z');
+describe('upcomingDutyGroups (real data, Thursday 11:00)', () => {
+  // A Thursday morning with no day duty: none is on duty, the night lists start at 14:00.
+  const morning = new Date('2026-10-01T08:00:00Z');
   const groups = upcomingDutyGroups(data, morning, aristotelous);
 
-  it('groups the duty pharmacies of the day pharmacies by start, the all-night ones apart', () => {
+  it('applies only when none is on duty', () => {
+    const rows = applyListFilter(buildRows(data, morning, aristotelous, false), 'duty');
+    expect(rows.dutyCount).toBe(0);
+  });
+
+  it('groups the duty pharmacies of the day by start, earliest first', () => {
     expect(groups.map((g) => [g.start.toISOString(), g.allNight])).toEqual([
-      ['2026-10-05T18:00:00.000Z', false],
-      ['2026-10-05T18:00:00.000Z', true],
+      ['2026-10-01T11:00:00.000Z', false],
     ]);
-    expect(groups.every((g) => g.rows.length > 0)).toBe(true);
+    expect(groups[0]?.rows.length).toBeGreaterThan(20);
   });
 
   it('shows each row as it is now, nearest first', () => {
     const rows = groups.flatMap((g) => g.rows);
-    expect(rows.every((r) => r.kind === 'open' || r.kind === 'closed')).toBe(true);
+    expect(rows.every((r) => !isDutyKind(r.kind))).toBe(true);
     const distances = (groups[0]?.rows ?? []).map((r) => r.distance ?? Infinity);
     expect(distances).toEqual([...distances].sort((a, b) => a - b));
   });

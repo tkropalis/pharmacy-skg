@@ -95,7 +95,8 @@ test.describe('at night, when only duty pharmacies are open', () => {
 });
 
 test.describe('by day, before any duty has started', () => {
-  test.use({ now: '2026-10-05T11:00:00+03:00', autoLocate: false });
+  // A Thursday with no day duty: at 11:00 none is on duty, the night lists start at 14:00.
+  test.use({ now: '2026-10-01T11:00:00+03:00', autoLocate: false });
 
   test('the duty filter lists the duty pharmacies of the day by the hour they start', async ({
     page,
@@ -103,10 +104,8 @@ test.describe('by day, before any duty has started', () => {
     await page.addInitScript(() => localStorage.setItem('pharmacy-skg:filter', 'duty'));
     await page.goto('/');
     await expect(page.getByText(text.list.noDuty)).toBeVisible();
-    // A Monday: the night lists start at 21:00, one to midnight and one to the morning.
     await expect(page.locator('section.next h2')).toHaveText([
-      text.list.dutyFrom.replace('{time}', '21:00'),
-      text.list.dutyFromAllNight.replace('{time}', '21:00'),
+      text.list.dutyFrom.replace('{time}', '14:00'),
     ]);
     // Each row reads as it is now: open on its regular hours, not yet on duty.
     const rows = page.locator('section.next ol.rows > li.row');
