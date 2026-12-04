@@ -20,9 +20,15 @@ import { coverage, distanceMetres, publishedDuties } from '../../lib/engine.ts';
 import { checkedAt, formatUpdatedShort } from '../../lib/freshness.ts';
 import { whenIdle } from '../../lib/idle.ts';
 import { groupList, groupNames, groupNear } from '../../lib/groups.ts';
-import { deviceZoneDiffers, fill, shortIsoDate } from '../../lib/format.ts';
-import { applyListFilter, buildRows, nextToOpen, rowFor } from '../../lib/list.ts';
-import type { ListFilter, Origin, Row } from '../../lib/list.ts';
+import { deviceZoneDiffers, fill, formatClock, shortIsoDate } from '../../lib/format.ts';
+import {
+  applyListFilter,
+  buildRows,
+  nextToOpen,
+  rowFor,
+  upcomingDutyGroups,
+} from '../../lib/list.ts';
+import type { ListFilter, Origin, Row, UpcomingDutyGroup } from '../../lib/list.ts';
 import {
   FIRST_FIX_OPTIONS,
   WATCH_MOVE_METRES,
@@ -119,6 +125,16 @@ interface HomeAppProps {
   readonly locale: Locale;
   readonly text: Dictionary['app'];
   readonly title: string;
+}
+
+/** "Εφημερεύουν από 14:00", or "…, όλη τη νύχτα" for a duty that runs to the morning. */
+function laterHeading(text: Dictionary['app'], group: UpcomingDutyGroup): string {
+  const template = group.allNight ? text.list.dutyFromAllNight : text.list.dutyFrom;
+  return fill(template, { time: formatClock(group.start) });
+}
+
+function laterHeadingId(group: UpcomingDutyGroup): string {
+  return `later-${group.start.getTime()}-${group.allNight ? 'night' : 'day'}`;
 }
 
 /** How many are open, or on duty: "1032 ανοιχτά", "14 εφημερεύουν". */
@@ -441,7 +457,17 @@ export default function HomeApp({
         : [],
     [data, dutyLoading, result, statusAt, originPoint],
   );
-  const listRows = result.rows.length > 0 ? result.rows : nextRows;
+  // None on duty yet: the day's duty pharmacies that start later, by start time (decisions.md).
+  const laterGroups = useMemo(
+    () =>
+      data !== null && !dutyLoading && result.rows.length === 0 && result.active === 'duty'
+        ? upcomingDutyGroups(data, statusAt, originPoint)
+        : [],
+    [data, dutyLoading, result, statusAt, originPoint],
+  );
+  const laterRows = useMemo(() => laterGroups.flatMap((group) => group.rows), [laterGroups]);
+  const listRows =
+    result.rows.length > 0 ? result.rows : nextRows.length > 0 ? nextRows : laterRows;
 
   const missingGroups =
     covered !== null && covered.duties && !dutyLoading ? covered.groups.missing : [];
@@ -1285,6 +1311,29 @@ export default function HomeApp({
                       </ol>
                     </section>
                   )}
+                  {laterGroups.map((group) => {
+                    const id = laterHeadingId(group);
+                    return (
+                      <section key={id} className="next" aria-labelledby={id}>
+                        <h2 id={id} className="rows-heading">
+                          {laterHeading(text, group)}
+                        </h2>
+                        <ol className="rows" aria-labelledby={id}>
+                          {group.rows.map((row) => (
+                            <PharmacyRow
+                              key={row.pharmacy.id}
+                              row={row}
+                              selected={row.pharmacy.id === selectedId}
+                              expanded={row.pharmacy.id === expandedId}
+                              favourite={favourites.ids.includes(row.pharmacy.id)}
+                              onToggle={(id) => toggleRow(id, row)}
+                              {...rowProps}
+                            />
+                          ))}
+                        </ol>
+                      </section>
+                    );
+                  })}
                 </>
               ) : (
                 <>

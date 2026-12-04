@@ -1,5 +1,6 @@
 import type { CityData, NearbyPharmacy, Pharmacy, PharmacyStatus } from '@pharmacy-skg/core';
-import { distanceMetres, openPharmacies, pharmacyStatus } from './engine.ts';
+import { zonedParts } from '@pharmacy-skg/core';
+import { distanceMetres, openPharmacies, pharmacyStatus, upcomingDuties } from './engine.ts';
 
 /**
  * The four looks a pharmacy can have on the map and in the list. Regular and extended hours are
@@ -128,6 +129,48 @@ function rowOf(
 ): NearbyPharmacy {
   const { status, dutiesPublished } = pharmacyStatus(data, pharmacy.id, at);
   return { pharmacy, status, distance: distanceTo(origin, pharmacy), dutiesPublished };
+}
+
+export interface UpcomingDutyGroup {
+  /** When the group's duty starts; one group per start time and length. */
+  readonly start: Date;
+  /** The duty runs into the next morning ("όλη τη νύχτα"), not just to midnight. */
+  readonly allNight: boolean;
+  readonly rows: Row[];
+}
+
+/**
+ * When none is on duty at `at`, the day's duty pharmacies still to start, grouped by their start
+ * time, earliest first; nearest first within a group when there is an origin, else by name.
+ */
+export function upcomingDutyGroups(
+  data: CityData,
+  at: Date,
+  origin: Origin | null,
+): UpcomingDutyGroup[] {
+  const timeZone = data.city.timeZone;
+  const groups = new Map<string, { start: Date; allNight: boolean; rows: Row[] }>();
+  for (const { pharmacy, start, end } of upcomingDuties(data, at)) {
+    const ends = zonedParts(end, timeZone);
+    const allNight = ends.date > zonedParts(start, timeZone).date && ends.minutes >= 5 * 60;
+    const key = `${start.getTime()}|${allNight}`;
+    const group = groups.get(key) ?? { start, allNight, rows: [] };
+    group.rows.push(toRow(rowOf(data, pharmacy, at, origin)));
+    groups.set(key, group);
+  }
+  const byPlace = (a: Row, b: Row) => {
+    if (origin && a.distance !== b.distance) {
+      if (a.distance === null) return 1;
+      if (b.distance === null) return -1;
+      return a.distance - b.distance;
+    }
+    return greek.compare(a.pharmacy.name, b.pharmacy.name);
+  };
+  return [...groups.values()]
+    .map((group) => ({ ...group, rows: group.rows.sort(byPlace) }))
+    .sort(
+      (a, b) => a.start.getTime() - b.start.getTime() || Number(a.allNight) - Number(b.allNight),
+    );
 }
 
 /**

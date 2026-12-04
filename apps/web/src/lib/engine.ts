@@ -6,5 +6,6 @@ export {
   openPharmacies,
   pharmacyStatus,
   publishedDuties,
+  upcomingDuties,
 } from '@pharmacy-skg/core';
 export type { Coverage } from '@pharmacy-skg/core';

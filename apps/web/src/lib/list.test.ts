@@ -12,6 +12,7 @@ import {
   pinKindOf,
   rankClosingSoonLast,
   rowFor,
+  upcomingDutyGroups,
 } from './list.ts';
 import { pinCollection } from './map-data.ts';
 
@@ -256,5 +257,30 @@ describe('nextToOpen (real data)', () => {
 
   it('never lists a pharmacy that is open', () => {
     expect(rows.every((row) => row.kind === 'closed')).toBe(true);
+  });
+});
+
+describe('upcomingDutyGroups (real data, Monday 11:00)', () => {
+  // By day the regular hours apply and no duty has started; the lists start at 21:00.
+  const morning = new Date('2026-10-05T08:00:00Z');
+  const groups = upcomingDutyGroups(data, morning, aristotelous);
+
+  it('groups the duty pharmacies of the day pharmacies by start, the all-night ones apart', () => {
+    expect(groups.map((g) => [g.start.toISOString(), g.allNight])).toEqual([
+      ['2026-10-05T18:00:00.000Z', false],
+      ['2026-10-05T18:00:00.000Z', true],
+    ]);
+    expect(groups.every((g) => g.rows.length > 0)).toBe(true);
+  });
+
+  it('shows each row as it is now, nearest first', () => {
+    const rows = groups.flatMap((g) => g.rows);
+    expect(rows.every((r) => r.kind === 'open' || r.kind === 'closed')).toBe(true);
+    const distances = (groups[0]?.rows ?? []).map((r) => r.distance ?? Infinity);
+    expect(distances).toEqual([...distances].sort((a, b) => a - b));
+  });
+
+  it('is empty at night, when the duties have started', () => {
+    expect(upcomingDutyGroups(data, night, aristotelous)).toEqual([]);
   });
 });

@@ -112,6 +112,9 @@ export const appEl = {
     /** When nothing is open: the pharmacies that open first (on duty next, in a city with duties only). */
     openNext: 'Ανοίγουν πρώτα',
     dutyNext: 'Εφημερεύουν μετά',
+    /** None on duty yet: the day's duty pharmacies by the hour their duty starts. */
+    dutyFrom: 'Εφημερεύουν από {time}',
+    dutyFromAllNight: 'Εφημερεύουν από {time}, όλη τη νύχτα',
     updated: 'Η λίστα ενημερώθηκε: {summary}',
   },
 
