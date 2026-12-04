@@ -89,7 +89,7 @@ const missing = new Intl.ListFormat(locale === 'en' ? 'en-GB' : 'el-GR', {
   )}
 
   <p class="seo-day-cta" data-today-only hidden>
-    <a class="button" href={page.mapPath}>
+    <a class="button" href={page.mapPath} data-event="open-app" data-event-from="duty-page">
       <Fragment set:html={faSvg(faLocationArrow)} />
       {seo.nearestNow}
     </a>
@@ -131,9 +131,13 @@ const missing = new Intl.ListFormat(locale === 'en' ? 'en-GB' : 'el-GR', {
           {section.notes.map((note) => (
             <p class="seo-meta">{note}</p>
           ))}
-          <ul class="seo-near seo-duty-rows">
+          <ul class="seo-near seo-duty-rows" data-event-from="duty-page">
             {section.entries.map((entry) => (
-              <li data-lat={entry.location?.lat} data-lon={entry.location?.lon}>
+              <li
+                data-pharmacy-id={entry.pharmacyId}
+                data-lat={entry.location?.lat}
+                data-lon={entry.location?.lon}
+              >
                 <div class="seo-near-text">
                   {entry.pagePath !== null ? (
                     <a class="name" href={entry.pagePath}>

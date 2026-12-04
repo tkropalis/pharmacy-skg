@@ -98,9 +98,9 @@ const seo = d.seo.area;
 
       <section aria-labelledby="list-heading">
         <h2 id="list-heading">{seo.listHeading}</h2>
-        <ul class="seo-list">
+        <ul class="seo-list" data-event-from="area-page">
           {page.pharmacies.map((pharmacy) => (
-            <li>
+            <li data-pharmacy-id={pharmacy.id}>
               <span class="name">
                 <a href={pharmacy.path}>{pharmacy.name}</a>
               </span>

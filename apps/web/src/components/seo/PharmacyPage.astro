@@ -119,7 +119,7 @@ const dutyOnly = page.regularHours === null;
     ></div>
   </section>
 
-  <ul class="seo-actions">
+  <ul class="seo-actions" data-pharmacy-id={id} data-event-from="pharmacy-page">
     {page.callText !== null && page.phoneHref !== null && (
       <li>
         <a class="button" href={page.phoneHref} data-call>
@@ -148,7 +148,7 @@ const dutyOnly = page.regularHours === null;
       <h2 id="near-heading" data-near-heading>
         {seo.nearHeading}
       </h2>
-      <ul class="seo-near" data-near-list>
+      <ul class="seo-near" data-near-list data-event-from="nearby">
         {page.nearby.map((near) => (
           <li data-pharmacy-id={near.id}>
             <div class="seo-near-text">
@@ -174,7 +174,13 @@ const dutyOnly = page.regularHours === null;
 
   <!-- The way into the app: green when this pharmacy is closed, quiet while Call leads. -->
   <p class="seo-app">
-    <a class="button secondary" href={page.mapPath} data-app-link>
+    <a
+      class="button secondary"
+      href={page.mapPath}
+      data-app-link
+      data-event="open-app"
+      data-event-from="pharmacy-page"
+    >
       <Fragment set:html={faSvg(faMapLocationDot)} />
       {dutyOnly ? seo.nearDutyCta : seo.nearCta}
     </a>

@@ -15,6 +15,7 @@ import { fill, formatDistance } from '../../lib/format.ts';
 import type { Row } from '../../lib/list.ts';
 import { displayName, placeLine } from '../../lib/names.ts';
 import { pinSvg } from '../../lib/pins.ts';
+import { track } from '../../lib/analytics.ts';
 import { sharePharmacy } from '../../lib/share.ts';
 import { describeStatus } from '../../lib/status-label.ts';
 import { MAPS_KEY, readItem, writeItem } from '../../lib/storage.ts';
@@ -93,6 +94,7 @@ function PharmacyRowView({
   return (
     <li
       id={`row-${pharmacy.id}`}
+      data-pharmacy-id={pharmacy.id}
       className={lead ? 'row lead' : 'row'}
       data-kind={view.kind}
       data-open={expanded ? 'true' : undefined}
@@ -214,6 +216,7 @@ function PharmacyRowView({
               className="row-action"
               aria-label={fill(text.row.shareLabel, { name })}
               onClick={() => {
+                track('share', { pharmacy: pharmacy.id });
                 void sharePharmacy(locale, text.row, name, pharmacy.address, pharmacy.id).then(
                   (message) => message !== null && onMessage(message),
                 );
