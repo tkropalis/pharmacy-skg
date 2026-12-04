@@ -7,9 +7,50 @@
       "name": "Πειραιάς",
       "source": {
         "url": "https://piraeus.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:21:16.766Z"
+        "uploadedAt": "2026-12-04T09:06:05.086Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:00",
+          "hours": {
+            "from": "08:00",
+            "to": "20:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2105446457",
+              "name": "ΑΓΓΕΛΟΠΟΥΛΟΥ ΕΛΕΝΗ & ΣΙΑ Ε.Ε.",
+              "address": "ΗΠΕΙΡΟΥ 160",
+              "locality": "Κορυδαλλός",
+              "phone": "2105446457"
+            },
+            {
+              "pharmacyId": "2104220225",
+              "name": "ΒΡΑΔΗΣ ΣΤΑΥΡΟΣ & ΣΙΑ Ε.Ε.",
+              "address": "ΗΡΩΩΝ ΠΟΛΥΤΕΧΝΕΙΟΥ 30",
+              "locality": "Πειραιάς",
+              "phone": "2104220225"
+            },
+            {
+              "pharmacyId": "2104181225",
+              "name": "ΟΙΚΟΝΟΜΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ & ΣΙΑ ΟΕ",
+              "address": "ΖΑΝΝΗ 9",
+              "locality": "Πειραιάς",
+              "phone": "2104181225"
+            },
+            {
+              "pharmacyId": "2104414458",
+              "name": "ΤΑΣΙΟΠΟΥΛΟΥ ΝΑΤΑΛΙΑ",
+              "address": "ΕΛΕΥΘΕΡΙΑΣ 25",
+              "locality": "Πέραμα",
+              "phone": "2104414458"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 23:00",
@@ -259,22 +300,22 @@
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 17:00",
           "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "17:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2104653263",
-              "name": "ΦΩΤΙΟΥ Β. ΒΑΣΙΛΕΙΟΥ",
-              "address": "ΛΕΩΦ. ΣΑΛΑΜΙΝΟΣ 268 (Δίπλα στην EUROBANK)",
+              "pharmacyId": "2104650118",
+              "name": "ΓΚΙΟΚΑ ΕΛΕΝΗ",
+              "address": "Λ.ΦΑΝΕΡΩΜΕΝΗΣ 53",
               "locality": "Σαλαμίνα",
-              "phone": "2104653263"
+              "phone": "2104650118"
             }
           ]
         },
@@ -319,63 +360,22 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:00",
+          "kind": "overnight",
+          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "20:00",
-            "toNextDay": false
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2105446457",
-              "name": "ΑΓΓΕΛΟΠΟΥΛΟΥ ΕΛΕΝΗ & ΣΙΑ Ε.Ε.",
-              "address": "ΗΠΕΙΡΟΥ 160",
-              "locality": "Κορυδαλλός",
-              "phone": "2105446457"
-            },
-            {
-              "pharmacyId": "2104220225",
-              "name": "ΒΡΑΔΗΣ ΣΤΑΥΡΟΣ & ΣΙΑ Ε.Ε.",
-              "address": "ΗΡΩΩΝ ΠΟΛΥΤΕΧΝΕΙΟΥ 30",
-              "locality": "Πειραιάς",
-              "phone": "2104220225"
-            },
-            {
-              "pharmacyId": "2104181225",
-              "name": "ΟΙΚΟΝΟΜΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ & ΣΙΑ ΟΕ",
-              "address": "ΖΑΝΝΗ 9",
-              "locality": "Πειραιάς",
-              "phone": "2104181225"
-            },
-            {
-              "pharmacyId": "2104414458",
-              "name": "ΤΑΣΙΟΠΟΥΛΟΥ ΝΑΤΑΛΙΑ",
-              "address": "ΕΛΕΥΘΕΡΙΑΣ 25",
-              "locality": "Πέραμα",
-              "phone": "2104414458"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 17:00",
-          "hours": {
-            "from": "08:00",
-            "to": "17:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2104650118",
-              "name": "ΓΚΙΟΚΑ ΕΛΕΝΗ",
-              "address": "Λ.ΦΑΝΕΡΩΜΕΝΗΣ 53",
+              "pharmacyId": "2104653263",
+              "name": "ΦΩΤΙΟΥ Β. ΒΑΣΙΛΕΙΟΥ",
+              "address": "ΛΕΩΦ. ΣΑΛΑΜΙΝΟΣ 268 (Δίπλα στην EUROBANK)",
               "locality": "Σαλαμίνα",
-              "phone": "2104650118"
+              "phone": "2104653263"
             }
           ]
         }

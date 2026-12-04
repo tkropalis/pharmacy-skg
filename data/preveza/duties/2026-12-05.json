@@ -7,9 +7,30 @@
       "name": "Πρέβεζα",
       "source": {
         "url": "https://preveza.efhmeries.gr/",
-        "uploadedAt": "2026-11-29T13:31:22.736Z"
+        "uploadedAt": "2026-12-04T09:06:23.459Z"
       },
       "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "6972254900",
+              "name": "ΓΕΩΡΓΙΟΥ ΧΡΗΣΤΟΣ",
+              "address": "ΑΧΕΡΟΝΤΟΣ 26",
+              "locality": "ΚΑΝΑΛΛΑΚΙ",
+              "phone": "6972254900"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",

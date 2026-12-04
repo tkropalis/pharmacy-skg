@@ -7,56 +7,9 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:19:53.103Z"
+        "uploadedAt": "2026-12-04T09:04:44.960Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331021741",
-              "name": "ΠΑΠΑΔΟΠΟΥΛΟΥ ΒΑΣΙΛΙΚΗ ΤΟΥ ΓΕΩΡΓΙΟΥ",
-              "address": "ΒΕΡΜΙΟΥ 10",
-              "locality": "Βέροια",
-              "phone": "2331021741"
-            },
-            {
-              "pharmacyId": "2331060064",
-              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
-              "address": "ΕΛΗΑΣ 4",
-              "locality": "Βέροια",
-              "phone": "2331060064"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "19:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "19:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331067420",
-              "name": "ΠΑΠΑΡΗ Χ. ΟΛΥΜΠΙΑ - ΥΠΟΚ/ΜΑ",
-              "address": "ΜΑΛΑΚΟΥΣΗ 4 - Πλ. Αγ. Αντωνίου",
-              "locality": "Βέροια",
-              "phone": "2331067420"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -123,6 +76,53 @@
               "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 81- ΜΑΚΡΟΧΩΡΙ",
               "locality": "Μακροχώρι",
               "phone": "2331042914"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331021741",
+              "name": "ΠΑΠΑΔΟΠΟΥΛΟΥ ΒΑΣΙΛΙΚΗ ΤΟΥ ΓΕΩΡΓΙΟΥ",
+              "address": "ΒΕΡΜΙΟΥ 10",
+              "locality": "Βέροια",
+              "phone": "2331021741"
+            },
+            {
+              "pharmacyId": "2331060064",
+              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
+              "address": "ΕΛΗΑΣ 4",
+              "locality": "Βέροια",
+              "phone": "2331060064"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "19:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "19:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331067420",
+              "name": "ΠΑΠΑΡΗ Χ. ΟΛΥΜΠΙΑ - ΥΠΟΚ/ΜΑ",
+              "address": "ΜΑΛΑΚΟΥΣΗ 4 - Πλ. Αγ. Αντωνίου",
+              "locality": "Βέροια",
+              "phone": "2331067420"
             }
           ]
         },

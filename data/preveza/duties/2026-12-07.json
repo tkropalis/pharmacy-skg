@@ -7,7 +7,7 @@
       "name": "Πρέβεζα",
       "source": {
         "url": "https://preveza.efhmeries.gr/",
-        "uploadedAt": "2026-12-01T06:59:50.264Z"
+        "uploadedAt": "2026-12-04T09:06:23.459Z"
       },
       "sections": [
         {
@@ -27,6 +27,27 @@
               "address": "ΣΠΗΛΙΑΔΟΥ 13 (ΔΙΠΛΑ ΣΤΗΝ ΔΕΗ)",
               "locality": "Πρέβεζα",
               "phone": "2682026007"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2684023094",
+              "name": "ΣΤΥΛΟΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΜΠΟΥΜΠΟΥΛΙΝΑΣ 3",
+              "locality": "ΚΑΝΑΛΛΑΚΙ",
+              "phone": "2684023094"
             }
           ]
         }

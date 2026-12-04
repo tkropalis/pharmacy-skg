@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:19:40.407Z"
+        "uploadedAt": "2026-12-04T09:04:32.588Z"
       },
       "sections": [
         {
@@ -34,6 +34,41 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 85",
               "locality": "Διδυμότειχο",
               "phone": "2553024434"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2554022013",
+              "name": "ΜΠΑΜΙΔΟΥ ΚΟΡΤΕΣΣΑ ΤΟΥ ΠΑΝΑΓΙΩΤΗ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 211",
+              "locality": "Σουφλί",
+              "phone": "2554022013"
+            },
+            {
+              "pharmacyId": "2555022273",
+              "name": "ΜΠΟΥΡΟΥΛΙΤΗ ΑΝΑΣΤΑΣΙΑ",
+              "address": "ΔΗΜΟΚΡΙΤΟΥ 17",
+              "locality": "Φέρες",
+              "phone": "2555022273"
+            },
+            {
+              "pharmacyId": "2554042020",
+              "name": "ΠΑΠΑΜΙΧΑΗΛ ΠΑΣΧΑΛΗΣ",
+              "address": "ΝΙΚΗΣ 33",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042020"
             }
           ]
         },
@@ -74,41 +109,6 @@
               "address": "14ης Μαΐου 56 (παραπλεύρως ΕΦΚΑ)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551024442"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00-08:00*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2554022013",
-              "name": "ΜΠΑΜΙΔΟΥ ΚΟΡΤΕΣΣΑ ΤΟΥ ΠΑΝΑΓΙΩΤΗ",
-              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 211",
-              "locality": "Σουφλί",
-              "phone": "2554022013"
-            },
-            {
-              "pharmacyId": "2555022273",
-              "name": "ΜΠΟΥΡΟΥΛΙΤΗ ΑΝΑΣΤΑΣΙΑ",
-              "address": "ΔΗΜΟΚΡΙΤΟΥ 17",
-              "locality": "Φέρες",
-              "phone": "2555022273"
-            },
-            {
-              "pharmacyId": "2554042020",
-              "name": "ΠΑΠΑΜΙΧΑΗΛ ΠΑΣΧΑΛΗΣ",
-              "address": "ΝΙΚΗΣ 33",
-              "locality": "Τυχερό, Προβατώνας",
-              "phone": "2554042020"
             }
           ]
         }
