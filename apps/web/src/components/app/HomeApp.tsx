@@ -20,6 +20,7 @@ import { coverage, distanceMetres, publishedDuties } from '../../lib/engine.ts';
 import { checkedAt, formatUpdatedShort } from '../../lib/freshness.ts';
 import { whenIdle } from '../../lib/idle.ts';
 import { groupList, groupNames, groupNear } from '../../lib/groups.ts';
+import { track, trackOnce } from '../../lib/analytics.ts';
 import { deviceZoneDiffers, fill, formatClock, shortIsoDate } from '../../lib/format.ts';
 import {
   applyListFilter,
@@ -465,6 +466,18 @@ export default function HomeApp({
         : [],
     [data, dutyLoading, result, statusAt, originPoint],
   );
+  // Counted once per page view and city: where the app is used, and how often the list falls
+  // back to the next pharmacies to open or the day's duties still to start (decision D16).
+  const cityReady = ready !== null;
+  useEffect(() => {
+    if (cityReady) trackOnce(city.id, 'city-opened', { city: city.id });
+  }, [cityReady, city.id]);
+  const hasNext = nextRows.length > 0;
+  const hasLater = laterGroups.length > 0;
+  useEffect(() => {
+    if (hasNext) trackOnce(city.id, 'next-to-open-shown', { city: city.id });
+    if (hasLater) trackOnce(city.id, 'upcoming-duty-shown', { city: city.id });
+  }, [hasNext, hasLater, city.id]);
   const laterRows = useMemo(() => laterGroups.flatMap((group) => group.rows), [laterGroups]);
   const listRows =
     result.rows.length > 0 ? result.rows : nextRows.length > 0 ? nextRows : laterRows;
@@ -661,6 +674,8 @@ export default function HomeApp({
   }, [toast]);
 
   function setAreaOrigin(locality: Locality) {
+    // The city only: the area itself is where the person is, and stays on the device.
+    track('area-chosen', { city: locality.cityId ?? city.id });
     pendingAnnouncement.current = true;
     writeItem(AREA_KEY, locality.name);
     rememberArea(locality.name);
@@ -682,12 +697,14 @@ export default function HomeApp({
   function locate(auto: boolean, pick = false) {
     if (!('geolocation' in navigator)) {
       setGeo('unsupported');
+      track('locate', { result: 'unsupported' });
       return;
     }
     setGeo('locating');
     if (!auto) pinnedCity.current = null;
     navigator.geolocation.getCurrentPosition(
       (position) => {
+        track('locate', { result: 'found' });
         const point = { lat: position.coords.latitude, lon: position.coords.longitude };
         // Found by itself, elsewhere than the city this page is about: kept for the next visit,
         // but the list stays on the city and does not measure from so far away.
@@ -715,6 +732,7 @@ export default function HomeApp({
       (error) => {
         const denied = error.code === error.PERMISSION_DENIED;
         setGeo(denied ? 'denied' : 'unavailable');
+        track('locate', { result: denied ? 'denied' : 'unavailable' });
         // Refused: the remembered position is not used any more either.
         if (denied) {
           forgetPosition();
@@ -761,6 +779,7 @@ export default function HomeApp({
   }
 
   function changeFilter(filter: ListFilter) {
+    track('duty-filter', { to: filter === 'duty' ? 'duty' : 'all' });
     pendingAnnouncement.current = true;
     writeItem(FILTER_KEY, filter === 'duty' ? 'duty' : null);
     setDutyFilter(filter);
@@ -851,6 +870,7 @@ export default function HomeApp({
 
   function toggleFavourite(id: string, name: string) {
     const added = favourites.toggle(id, city.id);
+    track('favourite', { action: added ? 'add' : 'remove', pharmacy: id });
     announce(fill(added ? text.row.favouriteAdded : text.row.favouriteRemoved, { name }));
   }
 
@@ -1296,7 +1316,7 @@ export default function HomeApp({
                       <h2 id="next-heading" className="rows-heading">
                         {dutyOnly ? text.list.dutyNext : text.list.openNext}
                       </h2>
-                      <ol className="rows" aria-labelledby="next-heading">
+                      <ol className="rows" aria-labelledby="next-heading" data-event-from="list">
                         {nextRows.map((row) => (
                           <PharmacyRow
                             key={row.pharmacy.id}
@@ -1318,7 +1338,7 @@ export default function HomeApp({
                         <h2 id={id} className="rows-heading">
                           {laterHeading(text, group)}
                         </h2>
-                        <ol className="rows" aria-labelledby={id}>
+                        <ol className="rows" aria-labelledby={id} data-event-from="list">
                           {group.rows.map((row) => (
                             <PharmacyRow
                               key={row.pharmacy.id}
@@ -1338,7 +1358,12 @@ export default function HomeApp({
               ) : (
                 <>
                   <h2 className="sr-only">{text.list.label}</h2>
-                  <ol className="rows" aria-label={text.list.label} ref={listRef}>
+                  <ol
+                    className="rows"
+                    aria-label={text.list.label}
+                    ref={listRef}
+                    data-event-from="list"
+                  >
                     {shownRows.map((row) => (
                       <PharmacyRow
                         key={row.pharmacy.id}
@@ -1387,7 +1412,7 @@ export default function HomeApp({
                   </div>
                 </div>
               ) : favouriteRows.length === 0 ? null : (
-                <ol className="rows" aria-label={text.tabs.favourites}>
+                <ol className="rows" aria-label={text.tabs.favourites} data-event-from="favourites">
                   {favouriteRows.map(({ id, row, duties }) =>
                     row === null ? (
                       <li key={id} className="row">
@@ -1459,7 +1484,11 @@ export default function HomeApp({
                   <h2 id="frequent-heading" className="rows-heading">
                     {text.favourites.frequent}
                   </h2>
-                  <ol className="rows" aria-labelledby="frequent-heading">
+                  <ol
+                    className="rows"
+                    aria-labelledby="frequent-heading"
+                    data-event-from="favourites"
+                  >
                     {frequentRows.map((row) => (
                       <PharmacyRow
                         key={row.pharmacy.id}

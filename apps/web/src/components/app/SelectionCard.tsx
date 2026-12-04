@@ -54,7 +54,12 @@ export function SelectionCard({
   }, [pharmacy.id]);
 
   return (
-    <div className="peek" data-kind={view.kind}>
+    <div
+      className="peek"
+      data-kind={view.kind}
+      data-pharmacy-id={pharmacy.id}
+      data-event-from="card"
+    >
       <div className="peek-head">
         <div className="peek-text">
           <h2 className="peek-name" ref={titleRef} tabIndex={-1}>

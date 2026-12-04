@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { Locale } from '@pharmacy-skg/core';
 import type { Dictionary } from '../../i18n/index.ts';
 import { localizedPath } from '../../i18n/routes.ts';
+import { track } from '../../lib/analytics.ts';
 import { fill } from '../../lib/format.ts';
 import { closedReportMessage, reportFormSearch, sendReport } from '../../lib/report.ts';
 
@@ -50,6 +51,10 @@ export function ClosedReport({
       },
       locale,
     );
+    track('closed-report', {
+      result: result.kind === 'sent' ? 'sent' : 'failed',
+      pharmacy: pharmacyId,
+    });
     if (result.kind === 'sent') {
       setState('sent');
       onMessage(t.sent);

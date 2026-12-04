@@ -1,3 +1,4 @@
+import { setupLinkEvents, trackOnce } from '../lib/analytics.ts';
 import { loadMeta } from '../lib/data.ts';
 import { clearPharmacyLink } from '../lib/deep-link.ts';
 import { homeCity } from '../lib/home-city.ts';
@@ -23,7 +24,9 @@ function applyFreshness(updatedAt: string): void {
     time.dateTime = updatedAt;
     time.textContent = formatUpdatedAt(updatedAt, locale);
   }
-  document.documentElement.toggleAttribute('data-stale', isStale(updatedAt, new Date()));
+  const stale = isStale(updatedAt, new Date());
+  document.documentElement.toggleAttribute('data-stale', stale);
+  if (stale) trackOnce('banner', 'stale-data-shown', { city: homeCity().id });
 }
 
 async function refreshFreshness(): Promise<void> {
@@ -48,6 +51,7 @@ function markStatusRows(): void {
 }
 
 markConnection();
+setupLinkEvents();
 setupInstall();
 void refreshFreshness();
 markStatusRows();

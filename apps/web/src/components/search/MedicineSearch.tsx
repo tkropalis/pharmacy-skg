@@ -2,12 +2,16 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import type { IndexedMedicine, Locale } from '@pharmacy-skg/core';
 import type { searchEl } from '../../i18n/search.el.ts';
+import { track } from '../../lib/analytics.ts';
 import { fill, formatPrice, longIsoDate } from '../../lib/format.ts';
 import { loadMedicines } from '../../lib/medicine-index.ts';
 import type { LoadedMedicines } from '../../lib/medicine-index.ts';
 import { prepareSearch, searchMedicines, splitName } from '../../lib/medicine-search.ts';
 import { Icon } from '../app/icons.tsx';
 import './search.css';
+
+/** How long a search must stay unchanged before it is counted. */
+const SEARCH_SETTLED_MS = 1500;
 
 export type SearchText = typeof searchEl;
 
@@ -74,6 +78,16 @@ export function MedicineSearch({ locale, text, onClosed }: Props) {
   const data = load.status === 'ready' ? load.data : null;
   const entries = useMemo(() => (data ? prepareSearch(data.medicines) : []), [data]);
   const result = useMemo(() => searchMedicines(entries, deferredQuery), [entries, deferredQuery]);
+  // Counted once the typing stops: whether a search found anything, never what was typed.
+  const settled = data !== null && deferredQuery.trim().length >= 3;
+  const found = result.results.length > 0;
+  useEffect(() => {
+    if (!settled) return;
+    const timer = setTimeout(() => {
+      track('medicine-search', { results: found ? 'some' : 'none' });
+    }, SEARCH_SETTLED_MS);
+    return () => clearTimeout(timer);
+  }, [settled, found, deferredQuery]);
   const forms = useMemo(() => new Set(Object.keys(text.forms)), [text]);
 
   useEffect(() => setVisible(PAGE_SIZE), [deferredQuery]);
@@ -212,6 +226,7 @@ export function MedicineSearch({ locale, text, onClosed }: Props) {
                       locale={locale}
                       text={text}
                       onSelect={() => {
+                        track('medicine-opened', {});
                         lastSelected.current = medicine.barcode;
                         setSelected(medicine);
                       }}

@@ -5,6 +5,8 @@
  * browser's own install dialog. Elsewhere (Safari, Firefox, an app already installed) the
  * attribute is never set and the buttons stay hidden (global.css).
  */
+import { track } from './analytics.ts';
+
 export const INSTALLABLE_ATTRIBUTE = 'data-installable';
 
 interface BeforeInstallPromptEvent extends Event {
@@ -29,7 +31,10 @@ export function setupInstall(root: HTMLElement = document.documentElement): void
     deferred = event;
     root.setAttribute(INSTALLABLE_ATTRIBUTE, '');
   });
-  window.addEventListener('appinstalled', forget);
+  window.addEventListener('appinstalled', () => {
+    track('install', { result: 'installed' });
+    forget();
+  });
 
   document.addEventListener('click', (event) => {
     const target = event.target instanceof Element ? event.target : null;
@@ -37,6 +42,7 @@ export function setupInstall(root: HTMLElement = document.documentElement): void
     // The event can show its dialog only once; the browser sends a new one if it is declined.
     const prompt = deferred;
     forget();
+    track('install', { result: 'prompted' });
     void prompt.prompt().catch(() => {});
   });
 }
