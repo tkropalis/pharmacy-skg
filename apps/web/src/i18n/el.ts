@@ -238,6 +238,8 @@ export const el = {
 
     pharmacy: {
       title: 'Φαρμακείο {name}, {locality}: ωράριο και τηλέφωνο',
+      /** When another pharmacy in the locality has the same name. */
+      titleWithAddress: 'Φαρμακείο {name}, {address}, {locality}: ωράριο και τηλέφωνο',
       description:
         'Φαρμακείο {name}, {address}, {locality}. Αν είναι ανοιχτό τώρα, τηλέφωνο, ωράριο, χάρτης και επίσημες εφημερίες.',
       statusHeading: 'Τώρα',
@@ -306,7 +308,10 @@ export const el = {
       otherGroup: 'Άλλες περιοχές',
       countOne: '1 φαρμακείο',
       countMany: '{count} φαρμακεία',
-      pageTitle: 'Φαρμακεία {area}: ωράριο και εφημερίες',
+      /** Searched as "εφημερεύοντα φαρμακεία <place>"; a city's main towns use pageTitleMain. */
+      pageTitle: 'Εφημερεύοντα φαρμακεία {area}: ωράριο και τηλέφωνα',
+      /** The area of a city's main town: its duty query belongs to the city's page for today. */
+      pageTitleMain: 'Φαρμακεία {area}: ωράριο και εφημερίες',
       pageDescription:
         'Τα {count} φαρμακεία της περιοχής {area}: διεύθυνση, τηλέφωνο, ποια είναι ανοιχτά σήμερα και οι επίσημες εφημερίες.',
       pageDescriptionOne:

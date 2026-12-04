@@ -27,9 +27,21 @@ export interface SitemapEntry {
   readonly lastmod?: string | undefined;
 }
 
-/** The date of the latest data change among the cities, W3C style. */
+/**
+ * The newest change among a city's pages, W3C style: its last data change, or the day its page
+ * for today moved to (the day it shows, never after the build's date), whichever is later.
+ */
+function newestChange(model: SeoModel): string {
+  const updated = model.updatedAt.slice(0, 10);
+  const shown = todayDutyDate(model);
+  if (shown === null) return updated;
+  const day = shown > model.today ? model.today : shown;
+  return day > updated ? day : updated;
+}
+
+/** The newest change among the cities, W3C style. */
 function latestChange(models: readonly SeoModel[]): string {
-  return models.map((model) => model.updatedAt.slice(0, 10)).reduce((a, b) => (a > b ? a : b), '');
+  return models.map(newestChange).reduce((a, b) => (a > b ? a : b), '');
 }
 
 /** The pages that belong to no city: the home, about and privacy pages and the two indexes. */
@@ -47,13 +59,17 @@ export function pageEntries(models: readonly SeoModel[]): SitemapEntry[] {
 
 /**
  * One city's pages: its page for today, its dated duty pages, its areas and its pharmacies. A
- * page's lastmod is the city's last data change.
+ * page's lastmod is the city's last data change; the page for today also changes when the day it
+ * shows does, which is never after the build's own date.
  */
 export function cityEntries(model: SeoModel): SitemapEntry[] {
   const lastmod = model.updatedAt.slice(0, 10);
   const entries: SitemapEntry[] = [];
   if (todayDutyDate(model) !== null) {
-    entries.push({ alternates: alternatesFor((l) => dutyCityPath(l, model.cityId)), lastmod });
+    entries.push({
+      alternates: alternatesFor((l) => dutyCityPath(l, model.cityId)),
+      lastmod: newestChange(model),
+    });
   }
   for (const date of model.publishedDates) {
     entries.push({ alternates: alternatesFor((l) => dutyPath(l, model.cityId, date)), lastmod });
@@ -98,7 +114,7 @@ export interface SitemapRef {
 export function sitemapRefs(models: readonly SeoModel[]): SitemapRef[] {
   return [
     { name: PAGES_SITEMAP, lastmod: latestChange(models) },
-    ...models.map((model) => ({ name: model.cityId, lastmod: model.updatedAt.slice(0, 10) })),
+    ...models.map((model) => ({ name: model.cityId, lastmod: newestChange(model) })),
   ];
 }
 

@@ -35,6 +35,7 @@ import { breadcrumbJsonLd, jsonLdScript, pharmacyJsonLd, telHref } from './jsonl
 import { latinOrGreek, nearbyView, nearestPharmacies } from './nearby.ts';
 import type { NearbyView } from './nearby.ts';
 import type { AreaInfo, DutyListing, SeoModel } from './model.ts';
+import { isMainTown, searchPlace } from './towns.ts';
 import { romanize, romanizeLocality } from './translit.ts';
 
 export type Alternates = Record<Locale, string>;
@@ -95,6 +96,25 @@ const greek = new Intl.Collator('el');
 /** The city's name in the locale ("Λάρισα", "Larissa"). */
 function cityName(cityId: string, locale: Locale): string {
   return cityById(cityId)?.name[locale] ?? cityId;
+}
+
+const namesInUse = new WeakMap<SeoModel, ReadonlySet<string>>();
+
+/** Whether another pharmacy in the same locality has this one's name: its title adds the street. */
+function sharesName(model: SeoModel, pharmacy: Pharmacy): boolean {
+  let shared = namesInUse.get(model);
+  if (shared === undefined) {
+    const seen = new Set<string>();
+    const twice = new Set<string>();
+    for (const p of model.pharmacies) {
+      const key = `${p.name}\n${p.locality}`;
+      if (seen.has(key)) twice.add(key);
+      seen.add(key);
+    }
+    shared = twice;
+    namesInUse.set(model, shared);
+  }
+  return shared.has(`${pharmacy.name}\n${pharmacy.locality}`);
 }
 
 /** One step of a page's breadcrumb trail; the last is the page itself. */
@@ -258,7 +278,11 @@ export function pharmacyPageProps(
   return {
     meta: meta(
       locale,
-      fill(seo.pharmacy.title, { name, locality: localityLabel }),
+      fill(sharesName(model, pharmacy) ? seo.pharmacy.titleWithAddress : seo.pharmacy.title, {
+        name,
+        address,
+        locality: localityLabel,
+      }),
       fill(seo.pharmacy.description, { name, address, locality: localityLabel }),
       path,
     ),
@@ -451,7 +475,8 @@ export function dutyPageProps(model: SeoModel, locale: Locale, date: string): Du
   const seo = t(locale).seo;
   const dateLabel = formatLongDate(date, locale);
   const city = cityName(model.cityId, locale);
-  const title = fill(seo.duty.pageTitle, { city, date: dateLabel });
+  const place = searchPlace(model.cityId, locale);
+  const title = fill(seo.duty.pageTitle, { city: place, date: dateLabel });
   const path = (l: Locale) => dutyPath(l, model.cityId, date);
 
   const groups = day.groups.map((group): DutyGroupView => ({
@@ -481,7 +506,7 @@ export function dutyPageProps(model: SeoModel, locale: Locale, date: string): Du
       locale,
       title,
       fill(seo.duty.pageDescription, {
-        city,
+        city: place,
         date: dateLabel,
         source: model.dutySource[locale] ?? model.dutySource.el ?? '',
       }),
@@ -535,14 +560,14 @@ export function dutyTodayPageProps(model: SeoModel, locale: Locale): DutyPagePro
   const page = date === null ? null : dutyPageProps(model, locale, date);
   if (page === null) return null;
   const seo = t(locale).seo;
-  const city = cityName(model.cityId, locale);
+  const place = searchPlace(model.cityId, locale);
   return {
     ...page,
     meta: meta(
       locale,
-      fill(seo.duty.todayTitle, { city }),
+      fill(seo.duty.todayTitle, { city: place }),
       fill(seo.duty.todayDescription, {
-        city,
+        city: place,
         source: model.dutySource[locale] ?? model.dutySource.el ?? '',
       }),
       (l) => dutyCityPath(l, model.cityId),
@@ -660,6 +685,7 @@ export function areaPageProps(model: SeoModel, locale: Locale, slug: string): Ar
   const city = cityName(model.cityId, locale);
   const place = label === city ? label : `${label}, ${city}`;
   const path = (l: Locale) => areaPath(l, model.cityId, slug);
+  const main = label === city || isMainTown(model.cityId, area.locality);
 
   const dutyDays: AreaDutyDayView[] = [];
   for (const date of model.publishedDates) {
@@ -691,7 +717,7 @@ export function areaPageProps(model: SeoModel, locale: Locale, slug: string): Ar
   return {
     meta: meta(
       locale,
-      fill(seoArea.pageTitle, { area: place }),
+      fill(main ? seoArea.pageTitleMain : seoArea.pageTitle, { area: place }),
       area.pharmacies.length === 1
         ? fill(seoArea.pageDescriptionOne, { area: label })
         : fill(seoArea.pageDescription, { area: label, count: area.pharmacies.length }),

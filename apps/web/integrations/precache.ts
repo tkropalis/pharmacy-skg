@@ -64,6 +64,7 @@ const EXCLUDED = [
   /^sitemap\.xml$/,
   /^sitemaps\//,
   /^robots\.txt$/,
+  /^llms\.txt$/,
   /^og-image\.png$/,
   /\.map$/,
   ...LAZY_MAP,
