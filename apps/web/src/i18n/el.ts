@@ -232,6 +232,8 @@ export const el = {
   seo: {
     weekdaysShort: ['Δευ', 'Τρί', 'Τετ', 'Πέμ', 'Παρ', 'Σάβ', 'Κυρ'],
     footerDuty: 'Εφημερίες ανά μέρα',
+    /** In place of footerDuty on a city's pages: the link to its page for today. */
+    footerToday: 'Εφημερίες σήμερα, {city}',
     footerArea: 'Φαρμακεία ανά περιοχή',
     todayBadge: 'Σήμερα',
     breadcrumbLabel: 'Διαδρομή',

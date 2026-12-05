@@ -6,7 +6,7 @@ import Base from '../../layouts/Base.astro';
 import { cityDataUrl } from '../../lib/data.ts';
 import { breadcrumbJsonLd, jsonLdScript } from '../../lib/seo/jsonld.ts';
 import { loadSeoModel } from '../../lib/seo/site-data.ts';
-import { areaPageProps } from '../../lib/seo/views.ts';
+import { areaPageProps, cityTodayLink } from '../../lib/seo/views.ts';
 import HomePage from '../pages/HomePage.astro';
 import '../../styles/seo.css';
 
@@ -22,6 +22,7 @@ const page = areaPageProps(model, locale, slug);
 if (page === null) throw new Error(`No area with slug ${slug}`);
 const origin = (Astro.site ?? new URL(SITE_URL)).origin;
 
+const today = cityTodayLink(model, locale);
 const d = t(locale);
 const seo = d.seo.area;
 ---
@@ -70,6 +71,11 @@ const seo = d.seo.area;
 
       <section aria-labelledby="duty-heading">
         <h2 id="duty-heading">{seo.dutyHeading}</h2>
+        {today !== null && (
+          <p>
+            <a href={today.href}>{today.label}</a>
+          </p>
+        )}
         {page.dutyDays.length === 0 ? (
           <p>{seo.dutyNone}</p>
         ) : (
