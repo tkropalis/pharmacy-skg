@@ -7,29 +7,9 @@
       "name": "Πέλλα",
       "source": {
         "url": "https://pella.efhmeries.gr/",
-        "uploadedAt": "2026-12-05T13:29:33.084Z"
+        "uploadedAt": "2026-12-05T22:46:06.905Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2382029108",
-              "name": "ΑΘΑΝΑΣΙΑΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "ΠΛΑΣΤΗΡΑ 29",
-              "locality": "Γιαννιτσά",
-              "phone": "2382029108"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
@@ -89,6 +69,26 @@
               "address": "ΒΑΣ. ΠΑΥΛΟΥ 77",
               "locality": "Κρύα Βρύση",
               "phone": "2382062100"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382029108",
+              "name": "ΑΘΑΝΑΣΙΑΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΠΛΑΣΤΗΡΑ 29",
+              "locality": "Γιαννιτσά",
+              "phone": "2382029108"
             }
           ]
         }

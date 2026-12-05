@@ -7,29 +7,9 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-12-05T13:27:39.712Z"
+        "uploadedAt": "2026-12-05T22:44:15.202Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521031122",
-              "name": "ΠΑΠΑΔΗΜΑ ΑΙΚΑΤΕΡΙΝΗ",
-              "address": "ΦΙΛΙΠΠΟΥ 14",
-              "locality": "Δράμα",
-              "phone": "2521031122"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 162",
               "locality": "Δράμα",
               "phone": "2521030377"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521031122",
+              "name": "ΠΑΠΑΔΗΜΑ ΑΙΚΑΤΕΡΙΝΗ",
+              "address": "ΦΙΛΙΠΠΟΥ 14",
+              "locality": "Δράμα",
+              "phone": "2521031122"
             }
           ]
         },
