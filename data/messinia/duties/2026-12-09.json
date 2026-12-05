@@ -7,7 +7,7 @@
       "name": "Μεσσηνία",
       "source": {
         "url": "https://messinia.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:21:03.154Z"
+        "uploadedAt": "2026-12-05T13:29:14.395Z"
       },
       "sections": [
         {
@@ -102,26 +102,6 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2721085975",
-              "name": "ΚΟΥΡΑΜΠΑ ΓΕΩΡΓΙΑ",
-              "address": "ΚΑΝΑΡΗ 13",
-              "locality": "Καλαμάτα",
-              "phone": "2721085975"
-            }
-          ]
-        },
-        {
           "kind": "on-duty",
           "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
@@ -172,6 +152,26 @@
               "address": "ΑΣΠΡΟΧΩΜΑ",
               "locality": "Καλαμάτα",
               "phone": "2721069775"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721085975",
+              "name": "ΚΟΥΡΑΜΠΑ ΓΕΩΡΓΙΑ",
+              "address": "ΚΑΝΑΡΗ 13",
+              "locality": "Καλαμάτα",
+              "phone": "2721085975"
             }
           ]
         }

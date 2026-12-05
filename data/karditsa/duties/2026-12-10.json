@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-04T23:20:09.491Z"
+        "uploadedAt": "2026-12-05T13:28:36.760Z"
       },
       "sections": [
-        {
-          "kind": "overnight",
-          "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441076190",
-              "name": "ΤΣΙΝΟΠΟΥΛΟΥ ΣΤΥΛΙΑΝΗ",
-              "address": "ΠΛΑΣΤΗΡΑ 12",
-              "locality": "Καρδίτσα",
-              "phone": "2441076190"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -47,6 +27,26 @@
               "address": "ΒΑΣΙΑΡΔΑΝΗ & Β.ΤΖΕΛΛΑ",
               "locality": "Καρδίτσα",
               "phone": "2441029452"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441076190",
+              "name": "ΤΣΙΝΟΠΟΥΛΟΥ ΣΤΥΛΙΑΝΗ",
+              "address": "ΠΛΑΣΤΗΡΑ 12",
+              "locality": "Καρδίτσα",
+              "phone": "2441076190"
             }
           ]
         }

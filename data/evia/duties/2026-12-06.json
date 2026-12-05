@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-04T23:19:19.500Z"
+        "uploadedAt": "2026-12-05T13:27:46.996Z"
       },
       "sections": [
         {
@@ -34,6 +34,54 @@
               "address": "ΕΘ. ΑΝΤΙΣΤΑΣΕΩΣ 146",
               "locality": "Αρτάκη",
               "phone": "2221042721"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221062843",
+              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
+              "address": "ΝΕΟΦΥΤΟΥ 48Β",
+              "locality": "Χαλκίδα",
+              "phone": "2221062843"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2229060906",
+              "name": "Σ.Φ. ΚΕΧΡΗΣ - ΚΟΥΚΗ Ο.Ε.",
+              "address": "ΑΡΧΑΙΟΥ ΘΕΑΤΡΟΥ 76",
+              "locality": "Ερέτρια",
+              "phone": "2229060906"
+            },
+            {
+              "pharmacyId": "2224022217",
+              "name": "Σ.Φ. ΠΛΑΤΥΜΕΣΗΣ ΣΠΥΡΟΣ & ΖΩΗ",
+              "address": "Ι. ΚΟΤΣΙΚΑ 9",
+              "locality": "Κάρυστος",
+              "phone": "2224022217"
             }
           ]
         },
@@ -74,54 +122,6 @@
               "address": "ΔΟΥΝΑ 8-10 ΕΝΑΝΤΙ ΔΙΚΑΣΤΗΡΙΩΝ",
               "locality": "Χαλκίδα",
               "phone": "2221024646"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2229060906",
-              "name": "Σ.Φ. ΚΕΧΡΗΣ - ΚΟΥΚΗ Ο.Ε.",
-              "address": "ΑΡΧΑΙΟΥ ΘΕΑΤΡΟΥ 76",
-              "locality": "Ερέτρια",
-              "phone": "2229060906"
-            },
-            {
-              "pharmacyId": "2224022217",
-              "name": "Σ.Φ. ΠΛΑΤΥΜΕΣΗΣ ΣΠΥΡΟΣ & ΖΩΗ",
-              "address": "Ι. ΚΟΤΣΙΚΑ 9",
-              "locality": "Κάρυστος",
-              "phone": "2224022217"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221062843",
-              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
-              "address": "ΝΕΟΦΥΤΟΥ 48Β",
-              "locality": "Χαλκίδα",
-              "phone": "2221062843"
             }
           ]
         },

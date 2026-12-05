@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "groups": [
+    {
+      "id": "axioupoli",
+      "name": "Αξιούπολη",
+      "source": {
+        "url": "https://www.fskilkis.gr/efimeries/65-axioupoli/193-efimereuonta-famakeia-axioupolis-dekemvriou",
+        "uploadedAt": "2026-12-05T13:27:08.837Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "Εφημερεύοντα φαρμακεία",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2343032585",
+              "name": "ΤΟΠΟΥΖΙΔΟΥ ΝΑΤΑΛΙΑ",
+              "address": "Μ. ΑΛΕΞΑΝΔΡΟΥ 1",
+              "locality": "Αξιούπολη",
+              "phone": "2343032585"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goumenissa",
+      "name": "Γουμένισσα",
+      "source": {
+        "url": "https://www.fskilkis.gr/efimeries/66-goumenissa/95-efimereuonta-famakeia-goumenissas-dekemvriou",
+        "uploadedAt": "2026-12-05T13:27:08.837Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "Εφημερεύοντα φαρμακεία",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2343042700",
+              "name": "ΝΟΥΛΑ ΔΕΣΠΟΙΝΑ",
+              "address": "ΕΛΕΥΘΕΡΙΟΥ ΒΕΝΙΖΕΛΟΥ 19",
+              "locality": "Γουμένισσα",
+              "phone": "2343042700"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kilkis",
+      "name": "Κιλκίς",
+      "source": {
+        "url": "https://www.fskilkis.gr/efimeries/63-kilkis/110-efimereuonta-famakeia-kilkis-dekemvriou",
+        "uploadedAt": "2026-12-05T13:27:08.837Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "Από 08:00 έως 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2341024837",
+              "name": "Σ.Φ.ΝΙΚΟΠΟΛΙΤΙΔΗΣ ΣΑΒΒΑΣ - ΝΙΚΟΠΟΛΙΤΙΔΟΥ ΤΑΜΑΡΑ ΟΕ",
+              "address": "ΘΕΣΣΑΛΟΝΙΚΗΣ 23",
+              "locality": "Κιλκίς",
+              "phone": "2341024837"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "Από 17:30 έως 08:00 της επομένης",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2341029949",
+              "name": "Σ.Φ. ΓΕΩΡΓΙΑΔΟΥ ΚΥΡ. - ΚΑΤΣΙΑΝΟΣ ΚΩΝ. Ο.Ε.",
+              "address": "21 ΙΟΥΝΙΟΥ 62",
+              "locality": "Κιλκίς",
+              "phone": "2341029949"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polykastro",
+      "name": "Πολύκαστρο",
+      "source": {
+        "url": "https://www.fskilkis.gr/efimeries/64-polykastro/104-efimereuonta-famakeia-polykastrou-dekemvriou",
+        "uploadedAt": "2026-12-05T13:27:08.837Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "Εφημερεύοντα φαρμακεία",
+          "hours": null,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2343022452",
+              "name": "ΧΑΤΖΗΞΕΝΙΤΙΔΗΣ ΑΛΕΞΑΝΔΡΟΣ",
+              "address": "Μ. ΑΛΕΞΑΝΔΡΟΥ 75",
+              "locality": "Πολύκαστρο",
+              "phone": "2343022452"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
