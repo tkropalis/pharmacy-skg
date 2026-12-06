@@ -7,29 +7,9 @@
       "name": "Καβάλα",
       "source": {
         "url": "https://kavala.efhmeries.gr/",
-        "uploadedAt": "2026-12-05T22:45:05.418Z"
+        "uploadedAt": "2026-12-06T13:38:47.087Z"
       },
       "sections": [
-        {
-          "kind": "overnight",
-          "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2510221700",
-              "name": "ΕΜΜΑΝΟΥΗΛΙΔΗΣ ΓΕΩΡΓΙΟΣ",
-              "address": "ΕΡΥΘΡΟΥ ΣΤΑΥΡΟΥ 11",
-              "locality": "Καβάλα",
-              "phone": "2510221700"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -54,6 +34,26 @@
               "address": "ΠΕΡΔΙΚΑ 4",
               "locality": "Καβάλα",
               "phone": "2510836542"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2510221700",
+              "name": "ΕΜΜΑΝΟΥΗΛΙΔΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΕΡΥΘΡΟΥ ΣΤΑΥΡΟΥ 11",
+              "locality": "Καβάλα",
+              "phone": "2510221700"
             }
           ]
         }

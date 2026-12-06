@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-05T22:44:22.395Z"
+        "uploadedAt": "2026-12-06T13:38:03.586Z"
       },
       "sections": [
         {
@@ -66,22 +66,22 @@
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "kind": "day",
+          "heading": "14:00 ΕΩΣ 21:00",
           "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "14:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2221077007",
-              "name": "ΜΠΑΪΜΠΑΚΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
-              "address": "ΧΑΪΝΑ 72",
+              "pharmacyId": "2221087414",
+              "name": "Σ.Φ. ΒΡΑΚΑ ΜΑΡΙΑ - ΒΑΡΟΥΧΑΚΗΣ ΑΝΤΩΝΙΟΣ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 30 & ΦΙΛΩΝΟΣ 7-ΕΝΑΝΤΙ ΑΡΧ. ΜΟΥΣΕΙΟΥ",
               "locality": "Χαλκίδα",
-              "phone": "2221077007"
+              "phone": "2221087414"
             }
           ]
         },
@@ -106,22 +106,22 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "14:00 ΕΩΣ 21:00",
+          "kind": "overnight",
+          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "14:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2221087414",
-              "name": "Σ.Φ. ΒΡΑΚΑ ΜΑΡΙΑ - ΒΑΡΟΥΧΑΚΗΣ ΑΝΤΩΝΙΟΣ",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 30 & ΦΙΛΩΝΟΣ 7-ΕΝΑΝΤΙ ΑΡΧ. ΜΟΥΣΕΙΟΥ",
+              "pharmacyId": "2221077007",
+              "name": "ΜΠΑΪΜΠΑΚΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+              "address": "ΧΑΪΝΑ 72",
               "locality": "Χαλκίδα",
-              "phone": "2221087414"
+              "phone": "2221077007"
             }
           ]
         }

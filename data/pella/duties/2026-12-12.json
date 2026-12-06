@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "groups": [
+    {
+      "id": "pella",
+      "name": "Πέλλα",
+      "source": {
+        "url": "https://pella.efhmeries.gr/",
+        "uploadedAt": "2026-12-06T13:39:49.550Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2381082057",
+              "name": "ΒΕΧΤΣΑΛΗΣ ΣΩΤΗΡΙΟΣ",
+              "address": "Μ. ΑΛΕΞΑΝΔΡΟΥ 29",
+              "locality": "Σκύδρα",
+              "phone": "2381082057"
+            },
+            {
+              "pharmacyId": "2382028229",
+              "name": "ΛΑΠΙΧΟΥ ΚΑΛΛΙΟΠΗ",
+              "address": "ΠΛΑΤΕΙΑ ΓΚΟΝΟΥ ΓΙΩΤΑ 2",
+              "locality": "Γιαννιτσά",
+              "phone": "2382028229"
+            },
+            {
+              "pharmacyId": "2381023324",
+              "name": "ΜΟΥΧΑΛΕΜΠΗΣ ΝΙΚΟΛΑΟΣ",
+              "address": "ΔΗΜΟΚΡΑΤΙΑΣ 25",
+              "locality": "Έδεσσα",
+              "phone": "2381023324"
+            },
+            {
+              "pharmacyId": "2384022908",
+              "name": "Σ.Φ. ΚΟΤΙΔΟΥ ΕΥΑ - ΠΛΑΤΗΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΜΙΑΟΥΛΗ 21",
+              "locality": "Αριδαία",
+              "phone": "2384022908"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382061028",
+              "name": "Σ.Φ. ΧΡΥΣΑΓΗΣ ΧΑΡΑΛ. - ΕΜΜΑΝΟΥΗΛΙΔΗΣ ΚΩΝ/ΝΟΣ",
+              "address": "ΒΑΣ. ΠΑΥΛΟΥ 75",
+              "locality": "Κρύα Βρύση",
+              "phone": "2382061028"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382081100",
+              "name": "ΣΟΥΜΠΑΣΗΣ ΔΗΜΗΤΡΗΣ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ & ΤΑΓΜ. ΓΕΩΡΓΟΥΛΗ",
+              "locality": "Γιαννιτσά",
+              "phone": "2382081100"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
