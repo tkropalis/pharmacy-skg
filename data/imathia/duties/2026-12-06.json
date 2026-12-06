@@ -7,26 +7,26 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T13:38:22.192Z"
+        "uploadedAt": "2026-12-06T22:50:40.081Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331026757",
-              "name": "ΠΑΜΠΟΥΚΙΔΟΥ Ι. ΕΛΕΝΗ",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 45",
+              "pharmacyId": "2331060064",
+              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
+              "address": "ΕΛΗΑΣ 4",
               "locality": "Βέροια",
-              "phone": "2331026757"
+              "phone": "2331060064"
             }
           ]
         },
@@ -121,9 +121,9 @@
         },
         {
           "kind": "day",
-          "heading": "19:00 ΕΩΣ 21:00",
+          "heading": "14:30 ΕΩΣ 21:00",
           "hours": {
-            "from": "19:00",
+            "from": "14:30",
             "to": "21:00",
             "toNextDay": false
           },
@@ -131,21 +131,21 @@
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331060064",
-              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
-              "address": "ΕΛΗΑΣ 4",
+              "pharmacyId": "2331026757",
+              "name": "ΠΑΜΠΟΥΚΙΔΟΥ Ι. ΕΛΕΝΗ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 45",
               "locality": "Βέροια",
-              "phone": "2331060064"
+              "phone": "2331026757"
             }
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "kind": "day",
+          "heading": "19:00 ΕΩΣ 21:00",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "19:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
