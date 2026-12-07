@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Dictionary } from '../../i18n/index.ts';
-import { track } from '../../lib/analytics.ts';
+import { track, trackOnce } from '../../lib/analytics.ts';
 import { COMMENT_MAX, loadState, recordDone, saveState, sendFeedback } from '../../lib/feedback.ts';
 import type { FeedbackAnswer, FeedbackTrigger } from '../../lib/feedback.ts';
 import { Icon } from '../app/icons.tsx';
@@ -42,6 +42,11 @@ export function FeedbackBar({ text, from, onClosed }: FeedbackBarProps) {
   const sending = useRef(false);
   const box = useRef<HTMLDivElement>(null);
   const title = useRef<HTMLParagraphElement>(null);
+
+  // Counted once a page view, so the report can tell shown from answered, closed and ignored.
+  useEffect(() => {
+    trackOnce('bar', 'feedback-shown', { from });
+  }, [from]);
 
   // The room the bar takes, measured, so nothing under it is covered while it grows.
   useLayoutEffect(() => {
@@ -92,6 +97,7 @@ export function FeedbackBar({ text, from, onClosed }: FeedbackBarProps) {
 
   function dismiss() {
     if (answer === null) markDone();
+    track('feedback-closed', { stage: answer === null ? 'ask' : 'comment' });
     close();
   }
 

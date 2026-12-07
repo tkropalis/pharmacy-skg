@@ -36,6 +36,10 @@ export interface Events {
     readonly answer: 'up' | 'down';
     readonly from: 'timer' | 'call' | 'directions';
   };
+  /** The "Did this help?" bar appeared, and what brought it up. */
+  'feedback-shown': { readonly from: 'timer' | 'call' | 'directions' };
+  /** The bar's X: before a thumb ('ask') or after one, leaving the comment ('comment'). */
+  'feedback-closed': { readonly stage: 'ask' | 'comment' };
 }
 
 export type EventName = keyof Events;
