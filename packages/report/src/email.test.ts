@@ -26,13 +26,13 @@ describe('readEmailConfig', () => {
 });
 
 describe('sendEmail', () => {
-  it('posts the documented shape and returns the id', async () => {
+  it('posts the subject, html and text and returns the id', async () => {
     const seen: { url: string; init: RequestInit }[] = [];
     const fetchMock = (async (url: string, init: RequestInit) => {
       seen.push({ url, init });
       return Response.json({ id: 'abc123' });
     }) as unknown as typeof fetch;
-    expect(await sendEmail(config, 'Subject', 'Body', fetchMock)).toBe('abc123');
+    expect(await sendEmail(config, 'Subject', 'Body', '<p>Body</p>', fetchMock)).toBe('abc123');
     expect(seen[0]?.url).toBe('https://api.resend.com/emails');
     expect(seen[0]?.init.method).toBe('POST');
     expect(seen[0]?.init.headers).toMatchObject({
@@ -43,6 +43,7 @@ describe('sendEmail', () => {
       from: config.from,
       to: [config.to],
       subject: 'Subject',
+      html: '<p>Body</p>',
       text: 'Body',
     });
   });
@@ -51,20 +52,31 @@ describe('sendEmail', () => {
     const fetchMock = (async () => {
       throw new Error('network');
     }) as unknown as typeof fetch;
-    await expect(sendEmail(config, ' ', 'Body', fetchMock)).rejects.toThrow('subject is empty');
-    await expect(sendEmail(config, 'Subject', '\n', fetchMock)).rejects.toThrow('body is empty');
+    await expect(sendEmail(config, ' ', 'Body', '<p>B</p>', fetchMock)).rejects.toThrow(
+      'subject is empty',
+    );
+    await expect(sendEmail(config, 'Subject', '\n', '<p>B</p>', fetchMock)).rejects.toThrow(
+      'body is empty',
+    );
+    await expect(sendEmail(config, 'Subject', 'Body', ' ', fetchMock)).rejects.toThrow(
+      'HTML body is empty',
+    );
   });
 
   it('reports the status and message on failure, never the key', async () => {
     const fetchMock = (async () =>
       Response.json({ message: 'The domain is not verified' }, { status: 403 })) as typeof fetch;
-    const error = (await sendEmail(config, 'S', 'B', fetchMock).catch((e: Error) => e)) as Error;
+    const error = (await sendEmail(config, 'S', 'B', '<p>B</p>', fetchMock).catch(
+      (e: Error) => e,
+    )) as Error;
     expect(error.message).toBe('resend answered 403: The domain is not verified');
     expect(error.message).not.toContain('re_secret');
   });
 
   it('copes with a non-JSON error body', async () => {
     const fetchMock = (async () => new Response('bad gateway', { status: 502 })) as typeof fetch;
-    await expect(sendEmail(config, 'S', 'B', fetchMock)).rejects.toThrow('resend answered 502');
+    await expect(sendEmail(config, 'S', 'B', '<p>B</p>', fetchMock)).rejects.toThrow(
+      'resend answered 502',
+    );
   });
 });

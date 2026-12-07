@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "visitors": 35,
+  "pageviews": 61,
+  "googleReferrals": 1,
+  "alerts": [
+    "Google referrals were 1, under half the 7-day average of 4.3.",
+    "The sitemap https://farmakeiotwra.gr/sitemap-index.xml was last downloaded 9 days ago."
+  ],
+  "actions": ["Resubmitted https://farmakeiotwra.gr/sitemap-index.xml"],
+  "sections": [
+    {
+      "title": "Visitors",
+      "note": "Sunday 6 December, Athens time",
+      "rows": [
+        {
+          "label": "Visitors",
+          "value": "35",
+          "compare": "7-day avg 25.7"
+        },
+        {
+          "label": "Pageviews",
+          "value": "61",
+          "compare": "7-day avg 44.1"
+        },
+        {
+          "label": "From Google",
+          "value": "1",
+          "compare": "7-day avg 4.3"
+        }
+      ],
+      "table": {
+        "columns": ["Referrer", "Visitors"],
+        "rows": [
+          ["Direct", "24"],
+          ["facebook.com", "6"],
+          ["google.gr", "1"],
+          ["bing.com", "1"]
+        ]
+      }
+    },
+    {
+      "title": "Page types",
+      "table": {
+        "columns": ["Page", "Visitors"],
+        "rows": [
+          ["/", "21"],
+          ["/efimeries/[city]/", "9"],
+          ["/farmakeio/[id]/", "4"],
+          ["/en/", "1"]
+        ]
+      }
+    },
+    {
+      "title": "Countries",
+      "table": {
+        "columns": ["Country", "Visitors"],
+        "rows": [
+          ["Greece", "31"],
+          ["Germany", "2"],
+          ["Cyprus", "2"]
+        ]
+      }
+    },
+    {
+      "title": "What people did",
+      "table": {
+        "columns": ["Event", "Count", "Visitors"],
+        "rows": [
+          ["city-opened", "29", "22"],
+          ["call", "7", "5"],
+          ["directions", "5", "4"],
+          ["locate", "12", "10"],
+          ["medicine-search", "3", "2"]
+        ]
+      }
+    },
+    {
+      "title": "Directions by app",
+      "table": {
+        "columns": ["App", "Count"],
+        "rows": [
+          ["google", "3"],
+          ["apple", "2"]
+        ]
+      }
+    },
+    {
+      "title": "Calls by place",
+      "table": {
+        "columns": ["Place", "Count"],
+        "rows": [
+          ["list", "4"],
+          ["pharmacy-page", "2"],
+          ["card", "1"]
+        ]
+      }
+    },
+    {
+      "title": "Search Console",
+      "note": "Search Console data for 4 Dec, Google's newest final day",
+      "rows": [
+        {
+          "label": "Clicks",
+          "value": "3",
+          "compare": "7-day avg 4.1"
+        },
+        {
+          "label": "Impressions",
+          "value": "212",
+          "compare": "7-day avg 198.6"
+        },
+        {
+          "label": "CTR",
+          "value": "1.4%",
+          "compare": "7-day avg 2.1%"
+        },
+        {
+          "label": "Position",
+          "value": "9.8",
+          "compare": "7-day avg 10.4"
+        }
+      ]
+    },
+    {
+      "title": "Top queries, 28 days",
+      "table": {
+        "columns": ["Query", "Clicks", "Impressions", "Position"],
+        "rows": [
+          ["εφημερευοντα φαρμακεια θεσσαλονικη", "11", "640", "7.2"],
+          ["φαρμακεια ανοιχτα τωρα", "4", "388", "11.5"],
+          ["εφημερίες φαρμακείων ιωάννινα", "2", "191", "8.9"],
+          ["διανυκτερευοντα φαρμακεια καλαμαρια", "1", "77", "6.1"],
+          ["on duty pharmacy thessaloniki", "0", "54", "14.3"]
+        ]
+      }
+    },
+    {
+      "title": "Top pages, 28 days",
+      "table": {
+        "columns": ["Page", "Clicks", "Impressions", "Position"],
+        "rows": [
+          ["/", "9", "373", "9.1"],
+          ["/efimeries/thessaloniki/", "6", "297", "7.8"],
+          ["/efimeries/ioannina/", "0", "191", "12.4"],
+          ["/efimeries/attiki/", "1", "142", "15.0"],
+          ["/en/duty/thessaloniki/", "0", "48", "18.6"]
+        ]
+      }
+    },
+    {
+      "title": "Sitemaps",
+      "table": {
+        "columns": ["Sitemap", "Downloaded", "Errors"],
+        "rows": [["/sitemap-index.xml", "27 Nov", "0"]]
+      }
+    },
+    {
+      "title": "Inspections",
+      "table": {
+        "columns": ["URL", "Verdict", "Coverage"],
+        "rows": [
+          ["/", "PASS", "Submitted and indexed"],
+          ["/efimeries/thessaloniki/", "PASS", "Submitted and indexed"],
+          ["/efimeries/attiki/", "NEUTRAL", "Discovered, currently not indexed"],
+          ["/en/duty/thessaloniki/", "PASS", "Submitted and indexed"],
+          ["/en/duty/attiki/", "PASS", "Submitted and indexed"]
+        ]
+      }
+    }
+  ]
+}

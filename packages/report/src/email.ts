@@ -21,19 +21,21 @@ export function readEmailConfig(env: Readonly<Record<string, string | undefined>
   };
 }
 
-/** Sends one plain-text email through Resend and returns its id. Never includes the key in errors. */
+/** Sends one email (HTML with a plain-text fallback) through Resend and returns its id. Never includes the key in errors. */
 export async function sendEmail(
   config: EmailConfig,
   subject: string,
   text: string,
+  html: string,
   fetchImpl: typeof fetch = fetch,
 ): Promise<string> {
   if (subject.trim() === '') throw new Error('the subject is empty');
   if (text.trim() === '') throw new Error('the body is empty');
+  if (html.trim() === '') throw new Error('the HTML body is empty');
   const response = await fetchImpl(RESEND_URL, {
     method: 'POST',
     headers: { Authorization: `Bearer ${config.apiKey}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from: config.from, to: [config.to], subject, text }),
+    body: JSON.stringify({ from: config.from, to: [config.to], subject, html, text }),
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   const data: unknown = await response.json().catch(() => null);

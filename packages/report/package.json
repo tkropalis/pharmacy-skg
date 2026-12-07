@@ -9,7 +9,8 @@
   "scripts": {
     "typecheck": "tsc -p .",
     "search-console": "node src/cli/search-console.ts",
-    "send-email": "node src/cli/send-email.ts"
+    "send-email": "node src/cli/send-email.ts",
+    "preview": "node src/cli/preview.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
