@@ -13,7 +13,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-11",
       "location": {
         "lat": 35.5040092,
         "lon": 24.0087278,
@@ -97,7 +97,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 35.5321677,
         "lon": 24.0760752,
@@ -181,7 +181,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.5125777,
         "lon": 24.0191311,
@@ -202,7 +202,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-10",
       "location": {
         "lat": 35.512957,
         "lon": 23.967459,
@@ -223,7 +223,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 35.5072902,
         "lon": 23.9855775,
@@ -244,7 +244,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
       "location": {
         "lat": 35.5078029,
         "lon": 23.9790945,
@@ -265,7 +265,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.497636,
         "lon": 23.963017,
@@ -286,7 +286,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 35.5158169,
         "lon": 23.9251309,
@@ -307,7 +307,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-11",
       "location": {
         "lat": 35.5598308,
         "lon": 24.0942292,
@@ -370,7 +370,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 35.5142321,
         "lon": 24.0219848,
@@ -433,7 +433,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 35.5068073,
         "lon": 23.9880296,
@@ -496,11 +496,32 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 35.5309311,
         "lon": 24.0752562,
         "ref": "https://chania.efhmeries.gr/Home/Details/13522",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2821050160",
+      "name": "ΒΟΥΡΑΚΗ ΜΑΡΙΑ/VΟURΑΚΙ MARIA",
+      "address": "ΧΑΛΕΠΑΣ 36 , ΠΛΑΤΕΙΑ ΕΥΑΓΓΕΛΙΣΤΡΙΑΣ/ΧΑLΕΡΑS 36",
+      "locality": "Χανιά",
+      "postcode": null,
+      "phone": "2821050160",
+      "groupId": "chania",
+      "sources": [
+        "iteq-chania"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "location": {
+        "lat": 35.5194269,
+        "lon": 24.0424066,
+        "ref": "https://chania.efhmeries.gr/Home/Details/13827",
         "source": "list",
         "precision": "exact"
       }
@@ -559,7 +580,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 35.5132578,
         "lon": 24.0221144,
@@ -664,7 +685,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-11",
       "location": {
         "lat": 35.5162027,
         "lon": 24.0211462,
@@ -727,7 +748,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-10",
       "location": {
         "lat": 35.5144822,
         "lon": 24.0255975,
@@ -769,7 +790,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 35.5103648,
         "lon": 24.031863,
@@ -832,7 +853,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-10",
       "location": {
         "lat": 35.5138298,
         "lon": 24.0180367,
@@ -853,7 +874,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.5155989,
         "lon": 24.1076107,
@@ -874,7 +895,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 35.5108564,
         "lon": 24.1453609,
@@ -958,7 +979,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 35.4991698,
         "lon": 24.0296004,
@@ -979,7 +1000,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 35.5134669,
         "lon": 24.0230911,
@@ -1000,7 +1021,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 35.5042062,
         "lon": 24.0170812,
@@ -1105,7 +1126,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 35.4744319,
         "lon": 23.9384154,
@@ -1126,7 +1147,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.4886997,
         "lon": 24.0670729,
@@ -1273,7 +1294,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 35.4876131,
         "lon": 24.061287,
@@ -1399,7 +1420,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 35.5137109,
         "lon": 24.0195317,
@@ -1420,7 +1441,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.5040946,
         "lon": 24.020972,
@@ -1483,7 +1504,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.513382,
         "lon": 24.0161691,
@@ -1504,7 +1525,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-10",
       "location": {
         "lat": 35.5089801,
         "lon": 24.0269311,
@@ -1672,7 +1693,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-11",
       "location": {
         "lat": 35.5187719,
         "lon": 24.0407425,
@@ -1756,7 +1777,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.4940194,
         "lon": 23.6540401,
@@ -1798,7 +1819,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.2294606,
         "lon": 23.6819128,

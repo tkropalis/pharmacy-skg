@@ -7,9 +7,29 @@
       "name": "Φθιώτιδα",
       "source": {
         "url": "https://fthiotida.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T22:52:38.637Z"
+        "uploadedAt": "2026-12-07T15:35:04.834Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:00",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231062004",
+              "name": "ΚΟΥΤΡΑΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "Ε.Ο. ΛΑΜΙΑΣ-ΚΑΡΠΕΝΗΣΙΟΥ",
+              "locality": "Λαμία",
+              "phone": "2231062004"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -103,26 +123,6 @@
               "address": "ΘΕΡΜΟΠΥΛΩΝ 2",
               "locality": "Μώλος",
               "phone": "2235051444"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00",
-          "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231062004",
-              "name": "ΚΟΥΤΡΑΣ ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "Ε.Ο. ΛΑΜΙΑΣ-ΚΑΡΠΕΝΗΣΙΟΥ",
-              "locality": "Λαμία",
-              "phone": "2231062004"
             }
           ]
         },

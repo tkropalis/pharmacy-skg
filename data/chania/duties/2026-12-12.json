@@ -7,9 +7,97 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T13:40:26.972Z"
+        "uploadedAt": "2026-12-07T15:35:11.051Z"
       },
       "sections": [
+        {
+          "kind": "saturday-extra",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821072156",
+              "name": "ΑΝΑΣΤΑΣΑΚΗΣ ΘΡΑΣΥΒΟΥΛΟΣ/ΑΝΑSΤΑSΑΚΙS THRASIVOULOS",
+              "address": "ΑΝΔΡΈΑ ΠΑΠΑΝΔΡΈΟΥ 47 Γ / ANDREA PAPANDREOU 47",
+              "locality": "Χανιά",
+              "phone": "2821072156"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821072156",
+              "name": "ΑΝΑΣΤΑΣΑΚΗΣ ΘΡΑΣΥΒΟΥΛΟΣ/ΑΝΑSΤΑSΑΚΙS THRASIVOULOS",
+              "address": "ΑΝΔΡΈΑ ΠΑΠΑΝΔΡΈΟΥ 47 Γ / ANDREA PAPANDREOU 47",
+              "locality": "Χανιά",
+              "phone": "2821072156"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821050160",
+              "name": "ΒΟΥΡΑΚΗ ΜΑΡΙΑ/VΟURΑΚΙ MARIA",
+              "address": "ΧΑΛΕΠΑΣ 36 , ΠΛΑΤΕΙΑ ΕΥΑΓΓΕΛΙΣΤΡΙΑΣ/ΧΑLΕΡΑS 36",
+              "locality": "Χανιά",
+              "phone": "2821050160"
+            },
+            {
+              "pharmacyId": "2821007000",
+              "name": "ΓΕΩΡΓΙΟΣ ΑΡΧΟΝΤΑΚΗΣ ΦΑΡΜΑΚΕΙΑ Ε.Ε.",
+              "address": "ΠΛ. ΕΛ ΒΕΝΙΖΕΛΟΥ ΚΑΙ ΑΓΙΟΥ ΝΟΥΦΡΙΟΥ 1",
+              "locality": "Ακρωτήρι",
+              "phone": "2821007000"
+            },
+            {
+              "pharmacyId": "2821070691",
+              "name": "ΚΥΠΡΑΙΟΥ ΜΑΡΙΑ/ΚΥΡRΑΙΟU MARY",
+              "address": "ΧΡΥΣΟΠΗΓΗΣ 16/CHRYSOPIGIS 16",
+              "locality": "Σούδα",
+              "phone": "2821070691"
+            },
+            {
+              "pharmacyId": "2821072442",
+              "name": "ΛΕΛΕΔΑΚΗ ΑΓΓΕΛΙΝΑ/LΕLΕDΑΚΙ AGGELIKI",
+              "address": "ΑΝ.ΓΟΓΟΝΗ 82/AN. GOGONI 82",
+              "locality": "Μουρνιές",
+              "phone": "2821072442"
+            },
+            {
+              "pharmacyId": "2821045481",
+              "name": "ΜΠΑΚΙΡΤΖΟΓΛΟΥ ΒΑΣΙΛΗΣ/ΒΑΚΙRΤΖΟGLΟU VASILIS",
+              "address": "ΜΑΚΡΥΣ ΤΟΙΧΟΣ 363/MAKRYS TOICHOS 363",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821045481"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",

@@ -7,40 +7,47 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-12-06T22:49:42.020Z"
+        "uploadedAt": "2026-12-07T15:32:09.931Z"
       },
       "sections": [
         {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 (ΤΗΣ ΠΡΟΗΓΟΥΜΕΝΗΣ) ΕΩΣ ΤΙΣ 8:00",
+          "kind": "day",
+          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2661020970",
-              "name": "ΚΟΣΚΙΝΑΣ ΝΙΚΟΣ",
-              "address": "ΙΟΥΛΙΑΣ ΑΝΔΡΕΑΔΗ 11 (ΠΛΑΤΥΤΕΡΑ)",
+              "pharmacyId": "2661031992",
+              "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
               "locality": "Κέρκυρα",
-              "phone": "2661020970"
+              "phone": "2661031992"
             },
             {
-              "pharmacyId": "2661075673",
-              "name": "ΤΡΙΒΥΖΑΣ ΝΙΚΟΛΑΟΣ (ΜΑΝΤΟΣ ΜΙΧΑΗΛ)",
-              "address": "ΜΩΡΑΪΤΙΚΑ",
-              "locality": "Μωραΐτικα",
-              "phone": "2661075673"
+              "pharmacyId": "2661039264",
+              "name": "ΠΚ (ΝΙΩΤΗΣ ΠΑΡΑΣΚΕΥΑΣ)",
+              "address": "ΚΑΝΑΛΙΑ",
+              "locality": "Κανάλια",
+              "phone": "2661039264"
             },
             {
-              "pharmacyId": "2663051013",
-              "name": "ΜΟΥΤΣΙΟΣ ΓΕΩΡΓΙΟΣ",
-              "address": "ΑΡΙΛΛΑΣ",
-              "locality": "Αρίλλας",
-              "phone": "2663051013"
+              "pharmacyId": "2662052368",
+              "name": "ΜΠΑΡΔΗ ΙΩΑΝΝΑ",
+              "address": "ΛΙΝΙΑ ΧΛΩΜΟΥ",
+              "locality": "Χλωμός",
+              "phone": "2662052368"
+            },
+            {
+              "pharmacyId": "2663064754",
+              "name": "ΚΑΤΣΩΡΑ ΑΦΡΟΔΙΤΗ",
+              "address": "ΑΧΑΡΑΒΗ",
+              "locality": "Αχαράβη",
+              "phone": "2663064754"
             },
             {
               "pharmacyId": "2662022540",

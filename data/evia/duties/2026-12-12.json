@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T22:50:21.344Z"
+        "uploadedAt": "2026-12-07T15:32:48.654Z"
       },
       "sections": [
         {
@@ -35,6 +35,46 @@
               "address": "ΛΕΩΦ.ΑΜΑΡ.ΑΡΤΕΜΙΔΟΣ 48 / ΟΙΚΙΑ: ΑΡΙΣΤΟΤΕΛΟΥΣ 1 - ΒΑΣΙΛΙΚΟ",
               "locality": "Ερέτρια",
               "phone": "2229063332"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221054954",
+              "name": "ΘΕΟΔΟΣΙΟΥ ΔΕΣΠΟΙΝΑ",
+              "address": "ΝΕΟΦΥΤΟΥ 27",
+              "locality": "Χαλκίδα",
+              "phone": "2221054954"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221054954",
+              "name": "ΘΕΟΔΟΣΙΟΥ ΔΕΣΠΟΙΝΑ",
+              "address": "ΝΕΟΦΥΤΟΥ 27",
+              "locality": "Χαλκίδα",
+              "phone": "2221054954"
             }
           ]
         },
@@ -106,6 +146,26 @@
           ]
         },
         {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221041413",
+              "name": "ΜΠΡΟΚΑΛΑΚΗΣ ΙΩΣΗΦ",
+              "address": "5ο ΧΛΜ. ΧΑΛΚΙΔΑΣ-Ν. ΑΡΤΑΚΗΣ",
+              "locality": "Χαλκίδα",
+              "phone": "2221041413"
+            }
+          ]
+        },
+        {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 14:00",
           "hours": {
@@ -136,66 +196,6 @@
               "address": "ΣΤΎΡΩΝ 5",
               "locality": "Χαλκίδα",
               "phone": "2221085106"
-            }
-          ]
-        },
-        {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221054954",
-              "name": "ΘΕΟΔΟΣΙΟΥ ΔΕΣΠΟΙΝΑ",
-              "address": "ΝΕΟΦΥΤΟΥ 27",
-              "locality": "Χαλκίδα",
-              "phone": "2221054954"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "17:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221054954",
-              "name": "ΘΕΟΔΟΣΙΟΥ ΔΕΣΠΟΙΝΑ",
-              "address": "ΝΕΟΦΥΤΟΥ 27",
-              "locality": "Χαλκίδα",
-              "phone": "2221054954"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221041413",
-              "name": "ΜΠΡΟΚΑΛΑΚΗΣ ΙΩΣΗΦ",
-              "address": "5ο ΧΛΜ. ΧΑΛΚΙΔΑΣ-Ν. ΑΡΤΑΚΗΣ",
-              "locality": "Χαλκίδα",
-              "phone": "2221041413"
             }
           ]
         }

@@ -7,9 +7,97 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:22:00.368Z"
+        "uploadedAt": "2026-12-07T15:35:11.051Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821041594",
+              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
+              "locality": "Χανιά",
+              "phone": "2821041594"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821041594",
+              "name": "Σ.Φ. Σ. ΣΩΜΑΚΗ - Ε. ΜΙΧΑΗΛΕΛΛΗ & ΣΙΑ Ο.Ε/SΟΜΑΚΙ ST.-MICHAILELLI E.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 8/EL. VENIZELOU 8",
+              "locality": "Χανιά",
+              "phone": "2821041594"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821058345",
+              "name": "ΑΛΙΓΙΖΑΚΗ ΜΑΡΙΑ/ΑLΙGΙΖΑΚΙ MARIA",
+              "address": "8ΗΣ ΔΕΚΕΜΒΡΙΟΥ 4/8TH DECEMBER 4",
+              "locality": "Χανιά",
+              "phone": "2821058345"
+            },
+            {
+              "pharmacyId": "2821089222",
+              "name": "ΔΗΜΗΤΡΟΥΛΑΚΗΣ ΠΑΝΑΓΙΩΤΗΣ/DΙΜΙΤRΟULΑΚΙS PANAGIOTIS",
+              "address": "ΠΛ. ΜΑΡΙΔΑΚΗ & ΕΛΛΗΣ/ΡL.ΜΑRΙDΑΚΙ & ELLIS",
+              "locality": "Σούδα",
+              "phone": "2821089222"
+            },
+            {
+              "pharmacyId": "2821031430",
+              "name": "ΚΥΡΙΑΚΑΚΗ ΕΛΕΝΗ/ΚΥRΙΑΚΑΚΙ HELEN",
+              "address": "ΜΑΚΡΥΣ ΤΟΙΧΟΣ (ΠΛΗΣΙΟΝ ΙΕΡΟΥ ΝΑΟΥ ΑΓΙΟΥ ΠΑΝΤΕΛΕΗΜΟΝΟΣ)/ΜΑΚRΥS TOICHOS",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821031430"
+            },
+            {
+              "pharmacyId": "2821072442",
+              "name": "ΛΕΛΕΔΑΚΗ ΑΓΓΕΛΙΝΑ/LΕLΕDΑΚΙ AGGELIKI",
+              "address": "ΑΝ.ΓΟΓΟΝΗ 82/AN. GOGONI 82",
+              "locality": "Μουρνιές",
+              "phone": "2821072442"
+            },
+            {
+              "pharmacyId": "2821049777",
+              "name": "ΤΣΕΡΕΤΟΠΟΥΛΟΥ Ε. - ΧΑΤΖΗΑΘΑΝΑΣΙΟΥ Σ.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 49 - ΚΟΥΝΟΥΠΙΔΙΑΝΑ/ΕL. VENIZELOU 90, KOUNOUPIDIANA",
+              "locality": "Ακρωτήρι",
+              "phone": "2821049777"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",

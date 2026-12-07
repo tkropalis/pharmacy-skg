@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T22:50:27.570Z"
+        "uploadedAt": "2026-12-07T15:32:54.732Z"
       },
       "sections": [
         {
@@ -34,6 +34,26 @@
               "address": "25ης ΜΑΪΟΥ 113",
               "locality": "Διδυμότειχο",
               "phone": "2553024243"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30-22:00",
+          "hours": {
+            "from": "14:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551083833",
+              "name": "ΠΑΡΗ ΔΟΜΝΑ",
+              "address": "Ποιμενίδη & Παλαμά γωνία",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551083833"
             }
           ]
         },
@@ -89,26 +109,6 @@
               "address": "ΝΙΚΗΣ 33",
               "locality": "Τυχερό, Προβατώνας",
               "phone": "2554042020"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:30-22:00",
-          "hours": {
-            "from": "14:30",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551083833",
-              "name": "ΠΑΡΗ ΔΟΜΝΑ",
-              "address": "Ποιμενίδη & Παλαμά γωνία",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551083833"
             }
           ]
         }
