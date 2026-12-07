@@ -79,7 +79,10 @@ test.describe('"Σας βοήθησε;" bar', () => {
     expect(body).toBeNull();
     await bar(page).getByRole('button', { name: text.feedback.send }).click();
 
-    await expect(bar(page).getByText(text.feedback.sent)).toBeVisible();
+    await expect(bar(page).getByRole('status')).toHaveText(text.feedback.sent);
+    await expect(
+      bar(page).locator('.feedback-question', { hasText: text.feedback.sent }),
+    ).toBeVisible();
     expect(body).toEqual({ answer: 'up', comment: 'Βρήκα αμέσως ανοιχτό φαρμακείο.', page: '/' });
     await page.clock.fastForward(3000);
     await expect(page.locator('.feedback-bar')).toHaveCount(0);
@@ -97,7 +100,10 @@ test.describe('"Σας βοήθησε;" bar', () => {
     await field.fill('Λείπει ένα φαρμακείο.');
     await bar(page).getByRole('button', { name: text.feedback.send }).click();
 
-    await expect(bar(page).getByText(text.feedback.failed)).toBeVisible();
+    await expect(bar(page).getByRole('status')).toHaveText(text.feedback.failed);
+    await expect(
+      bar(page).locator('.feedback-status', { hasText: text.feedback.failed }),
+    ).toBeVisible();
     await expect(field).toHaveValue('Λείπει ένα φαρμακείο.');
     await expect(bar(page).getByRole('button', { name: text.feedback.send })).toBeEnabled();
   });
