@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   escapeHtml,
+  feedbackIgnored,
   parseDailyReport,
   renderEmail,
   renderHtml,
@@ -32,8 +33,10 @@ const base: DailyReport = {
   todo: [],
   topPages: [{ label: 'Home', visitors: 11 }],
   topQueries: [{ query: 'φαρμακεια ανοιχτα τωρα', impressions: 388 }],
+  feedbackShown: 9,
   feedbackUp: 2,
   feedbackDown: 0,
+  feedbackClosed: 4,
   actions: [],
   failed: [],
 };
@@ -69,6 +72,8 @@ describe('parseDailyReport', () => {
       [{ topQueries: [{ query: 'q' }] }, 'topQueries[0].impressions must be a number'],
       [{ feedbackUp: undefined }, 'feedbackUp must be a number of 0 or more'],
       [{ feedbackDown: -1 }, 'feedbackDown must be a number of 0 or more'],
+      [{ feedbackShown: undefined }, 'feedbackShown must be a number of 0 or more'],
+      [{ feedbackClosed: -2 }, 'feedbackClosed must be a number of 0 or more'],
       [{ actions: 'none' }, 'actions must be an array'],
       [{ failed: [3] }, 'failed[0] must be a string'],
     ];
@@ -182,8 +187,16 @@ describe('renderHtml', () => {
     expect(html.indexOf('No action taken')).toBeGreaterThan(feedback);
     expect(html).toContain('word-break: break-word;">Helpful</td>');
     expect(html).toContain('word-break: break-word;">Not helpful</td>');
+    for (const label of ['Shown', 'Closed', 'Ignored']) {
+      expect(html).toContain(`word-break: break-word;">${label}</td>`);
+    }
     expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">2</);
     expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">0</);
+  });
+
+  it('counts as ignored what was shown but neither answered nor closed, never below 0', () => {
+    expect(feedbackIgnored(base)).toBe(3);
+    expect(feedbackIgnored({ ...base, feedbackShown: 1 })).toBe(0);
   });
 
   it('says No action taken when there was none', () => {
@@ -223,8 +236,11 @@ describe('renderText', () => {
         'φαρμακεια ανοιχτα τωρα  388',
         '',
         'Feedback',
+        'Shown        9',
         'Helpful      2',
         'Not helpful  0',
+        'Closed       4',
+        'Ignored      3',
         '',
         'No action taken',
         '',
