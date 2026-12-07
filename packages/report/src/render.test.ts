@@ -32,6 +32,8 @@ const base: DailyReport = {
   todo: [],
   topPages: [{ label: 'Home', visitors: 11 }],
   topQueries: [{ query: 'φαρμακεια ανοιχτα τωρα', impressions: 388 }],
+  feedbackUp: 2,
+  feedbackDown: 0,
   actions: [],
   failed: [],
 };
@@ -44,6 +46,8 @@ describe('parseDailyReport', () => {
     const report = parseDailyReport(fixture);
     expect(report.date).toBe('2026-12-06');
     expect(report.inspections).toHaveLength(5);
+    expect(report.feedbackUp).toBe(3);
+    expect(report.feedbackDown).toBe(1);
   });
 
   it('accepts null averages', () => {
@@ -63,6 +67,8 @@ describe('parseDailyReport', () => {
       [{ todo: ['x'.repeat(121)] }, 'todo[0] must be at most 120 characters'],
       [{ topPages: Array(4).fill({ label: 'Home', visitors: 1 }) }, 'topPages must have at most 3'],
       [{ topQueries: [{ query: 'q' }] }, 'topQueries[0].impressions must be a number'],
+      [{ feedbackUp: undefined }, 'feedbackUp must be a number of 0 or more'],
+      [{ feedbackDown: -1 }, 'feedbackDown must be a number of 0 or more'],
       [{ actions: 'none' }, 'actions must be an array'],
       [{ failed: [3] }, 'failed[0] must be a string'],
     ];
@@ -167,6 +173,19 @@ describe('renderHtml', () => {
     expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">388</);
   });
 
+  it('lists the feedback thumbs after Google search, in the same row style, zeros included', () => {
+    const html = renderHtml(base);
+    const google = html.indexOf('>Google search, 28 days</div>');
+    const feedback = html.indexOf('>Feedback</div>');
+    expect(google).toBeGreaterThan(-1);
+    expect(feedback).toBeGreaterThan(google);
+    expect(html.indexOf('No action taken')).toBeGreaterThan(feedback);
+    expect(html).toContain('word-break: break-word;">Helpful</td>');
+    expect(html).toContain('word-break: break-word;">Not helpful</td>');
+    expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">2</);
+    expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">0</);
+  });
+
   it('says No action taken when there was none', () => {
     expect(renderHtml(base)).toContain('No action taken');
   });
@@ -202,6 +221,10 @@ describe('renderText', () => {
         '',
         'Google search, 28 days',
         'φαρμακεια ανοιχτα τωρα  388',
+        '',
+        'Feedback',
+        'Helpful      2',
+        'Not helpful  0',
         '',
         'No action taken',
         '',
