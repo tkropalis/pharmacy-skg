@@ -26,9 +26,9 @@ function covered(): boolean {
 }
 
 /**
- * The "Did this help?" bar (decision D33), on every page. Counts visits on the device, then on
- * a later visit shows the bar after 45 seconds on the page or right after a Call or Directions
- * tap, whichever is first; never over a dialog or offline. The bar's code loads only then.
+ * The "Did this help?" bar (decision D33), on every page. On any visit, the first included, shows
+ * the bar after 45 seconds on the page or right after a Call or Directions tap, whichever is
+ * first; never over a dialog or offline. The bar's code loads only then.
  */
 export function setupFeedback(): void {
   const locale: Locale = document.documentElement.lang === 'en' ? 'en' : 'el';

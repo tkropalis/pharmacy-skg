@@ -49,9 +49,9 @@ describe('visits', () => {
 });
 
 describe('when the bar may appear', () => {
-  it('never on the first visit', () => {
+  it('on the first visit too', () => {
     const first = recordLoad(EMPTY_STATE, MON);
-    expect(mayAsk(first, MON + 60 * 60_000)).toBe(false);
+    expect(mayAsk(first, MON + 60_000)).toBe(true);
   });
 
   it('on a later visit, when it was never answered or closed', () => {

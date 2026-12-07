@@ -71,9 +71,8 @@ export function recordDone(state: FeedbackState, now: number): FeedbackState {
   return { ...state, doneAt: now, lastActive: now };
 }
 
-/** Never on the first visit; again 30 days after the last answer or close. */
+/** On any visit, first included; again 30 days after the last answer or close. */
 export function mayAsk(state: FeedbackState, now: number): boolean {
-  if (state.visits < 2) return false;
   return state.doneAt === null || now - state.doneAt >= REPEAT_AFTER_MS;
 }
 

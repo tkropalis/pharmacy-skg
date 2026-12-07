@@ -47,11 +47,12 @@ test.describe('"Σας βοήθησε;" bar', () => {
     });
   });
 
-  test('never shows on the first visit', async ({ page }) => {
+  test('shows on the first visit after 45 seconds', async ({ page }) => {
     await page.goto('/');
-    await tapDirections(page);
-    await page.clock.fastForward(60_000);
+    await waitForRows(page);
     await expect(page.locator('.feedback-bar')).toHaveCount(0);
+    await page.clock.fastForward(46_000);
+    await expect(bar(page)).toBeVisible();
   });
 
   test('shows after Directions on a later visit; a thumb, then a comment is sent', async ({
