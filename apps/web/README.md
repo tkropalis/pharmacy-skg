@@ -141,13 +141,14 @@ The owner creates and manages the Vercel project (decision D14).
 2. **Framework preset:** Astro (also set in `vercel.json`). Leave the build and install commands at their defaults; Vercel runs `pnpm install` at the workspace root and `astro build`.
 3. **Environment variables** (Production and Preview):
 
-   | Variable               | Value                                                                                                                                                                                                                                      |
-   | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-   | `GITHUB_TOKEN`         | A **fine-grained** personal access token for this repository only, with **Issues: read and write** and nothing else. Without it `/api/report` answers 503 and the form links to GitHub instead.                                            |
-   | `PUBLIC_SITE_URL`      | The public origin, `https://farmakeiotwra.gr` (no trailing slash). Used for canonical, hreflang, Open Graph and sitemap URLs. Defaults to `SITE_URL` in `src/config.ts`, the same domain.                                                  |
-   | `GITHUB_REPO`          | Optional, `owner/name` the reports go to. Defaults to `tkropalis/pharmacy-skg`.                                                                                                                                                            |
-   | `CRON_SECRET`          | Production only. A random string of at least 16 characters. Vercel sends it with every cron request; `/api/cron` refuses any request without it.                                                                                           |
-   | `GITHUB_ACTIONS_TOKEN` | Production only. A **fine-grained** token for this repository only, with **Actions: read and write**. `/api/cron` uses it to start Update data and the rebuild on time (decision D31); without it GitHub's own, often late, schedule runs. |
+   | Variable                                                 | Value                                                                                                                                                                                                                                          |
+   | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+   | `GITHUB_TOKEN`                                           | A **fine-grained** personal access token for this repository only, with **Issues: read and write** and nothing else. Without it `/api/report` answers 503 and the form links to GitHub instead.                                                |
+   | `PUBLIC_SITE_URL`                                        | The public origin, `https://farmakeiotwra.gr` (no trailing slash). Used for canonical, hreflang, Open Graph and sitemap URLs. Defaults to `SITE_URL` in `src/config.ts`, the same domain.                                                      |
+   | `GITHUB_REPO`                                            | Optional, `owner/name` the reports go to. Defaults to `tkropalis/pharmacy-skg`.                                                                                                                                                                |
+   | `CRON_SECRET`                                            | Production only. A random string of at least 16 characters. Vercel sends it with every cron request; `/api/cron` refuses any request without it.                                                                                               |
+   | `GITHUB_ACTIONS_TOKEN`                                   | Production only. A **fine-grained** token for this repository only, with **Actions: read and write**. `/api/cron` uses it to start Update data and the rebuild on time (decision D31); without it GitHub's own, often late, schedule runs.     |
+   | `RESEND_API_KEY`, `REPORT_EMAIL_TO`, `REPORT_EMAIL_FROM` | Production only, the same three as the daily report (decision D32). `/api/feedback` emails a visitor's comment to the owner with them (decision D33); without them it answers 503 and the bar says it was not sent. Never written in the repo. |
 
 4. **Web Analytics:** enable it under the project's Analytics tab. `@vercel/analytics` is added to every page in builds made on Vercel (`VERCEL=1`), never locally, in CI or in the e2e build.
 5. After the first deploy, send a test report from `/anafora/` and check that an issue labelled `report` appears.
@@ -158,7 +159,7 @@ The site rebuilds on every push, so a data commit from the scheduled workflow re
 7. **Firewall** (decision D30), set in the dashboard, in this order:
    1. **Bypass** for verified search engines and AI assistants (bot name: googlebot, google-inspectiontool, bingbot, applebot, duckduckbot, oai-searchbot, chatgpt-user, perplexitybot, perplexity-user, claude-searchbot, claude-user, amazonbot), so rate limits never slow them down.
    2. **Deny** SEO crawlers (user agent matching `AhrefsBot|AhrefsSiteAudit|SemrushBot|SERankingBacklinksBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot`) and the two automation fingerprints of 20 Nov 2026 (JA4 `t13d1516h2_8daaf6152771_d8a2da3f94cd` and `t13d1011h2_61a7ad8aa9b6_3fcd1a44f3e3`).
-   3. **Rate limit** `/api/report`: 5 requests per 10 minutes per IP, then 429.
+   3. **Rate limit** `/api/report` and `/api/feedback` (the same rule, both paths): 5 requests per 10 minutes per IP, then 429.
    4. **Rate limit** everything: 600 requests per minute per IP, then 429. Opening the app takes about 16.
    5. **Bypass** link previews (user agent matching `WhatsApp|Viber|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|LinkedInBot|Discordbot|SkypeUriPreview|redditbot|Pinterestbot`) and the stale-data check (user agent starting `pharmacy-skg-freshness`, path `/data/`), which Bot Protection would otherwise challenge with a 429.
    6. Managed rules: Bot Protection on Challenge; AI Bots with AI Crawlers on Deny and AI Assistants on Log.
@@ -205,3 +206,9 @@ The worker is not registered in `astro dev`; use `build` and `preview` to try it
 - The content type must be `application/json`, optionally with a charset. Other sites are refused with `Sec-Fetch-Site`.
 - **Rate limit.** The function keeps a best-effort limit in memory: 5 reports per 10 minutes for each first `X-Forwarded-For` address, answered with 429. Each function instance has its own counter, so this only slows down a careless loop. The real limit is the Firewall rule in Deploying, step 7.
 - **Trailing slash.** `vercel.json` has `trailingSlash: true`, which can redirect `/api/report` to `/api/report/`. The form therefore posts to `/api/report/` (`REPORT_ENDPOINT` in `src/lib/report.ts`) and `vercel.json` rewrites that to the function. Check on the first deploy that a test report arrives (step 5 above); if Vercel serves the function only at the slash-less path, delete the rewrite and set `REPORT_ENDPOINT` to `/api/report`.
+
+## Visitor feedback (`api/feedback.ts`)
+
+- The "Did this help?" bar (decision D33) counts a thumb as the `feedback` event; an optional comment is posted to `/api/feedback/` (`FEEDBACK_ENDPOINT` in `src/lib/feedback.ts`, rewritten to the function like the report) and emailed to the owner through Resend. It is never published and never logged.
+- Body: `answer` (`up` or `down`), `comment` (1 to 1000 characters, trimmed), `page` (the pathname, up to 200 characters). JSON only, at most 8 KB, other sites refused with `Sec-Fetch-Site`.
+- **Rate limit.** The same best-effort limit in memory as the reports (5 per 10 minutes per first `X-Forwarded-For` address); the real limit is the Firewall rule in Deploying, step 7, which must cover `/api/feedback` too.
