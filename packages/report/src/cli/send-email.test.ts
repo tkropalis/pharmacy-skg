@@ -22,9 +22,9 @@ describe('send-email', () => {
       return Response.json({ id: 'id-1' });
     }) as unknown as typeof fetch;
     expect(await runSendEmail(stdin(fixture), env, fetchMock)).toBe('id-1');
-    expect(bodies[0]?.subject).toBe('farmakeiotwra.gr, 6 Dec: 35 visitors, 1 from Google');
-    expect(bodies[0]?.html).toContain('Worth a look');
-    expect(bodies[0]?.text).toContain('Top queries, 28 days');
+    expect(bodies[0]?.subject).toBe('Farmakeiotwra - Daily Usage Report (06/12/26)');
+    expect(bodies[0]?.html).toContain('Reached a pharmacy');
+    expect(bodies[0]?.text).toContain('Google search, 28 days');
   });
 
   it('refuses text that is not JSON, and a bad report, before calling the network', async () => {

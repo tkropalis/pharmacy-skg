@@ -7,6 +7,7 @@ import {
   renderHtml,
   renderText,
   subjectOf,
+  toneAgainst,
   type DailyReport,
 } from './render.ts';
 
@@ -17,180 +18,203 @@ const fixture: unknown = JSON.parse(
 const base: DailyReport = {
   date: '2026-12-06',
   visitors: 35,
+  visitorsAvg7: 2.6,
   pageviews: 61,
-  googleReferrals: 4,
-  alerts: [],
-  actions: [],
-  sections: [
-    {
-      title: 'Visitors',
-      rows: [{ label: 'Visitors', value: '35', compare: '7-day avg 25.7' }],
-    },
+  directions: 6,
+  calls: 4,
+  openApp: 1,
+  googleReferrals: 1,
+  googleReferralsAvg7: 0.1,
+  inspections: [
+    { path: '/', indexed: true },
+    { path: '/efimeries/attiki/', indexed: false },
   ],
+  todo: [],
+  topPages: [{ label: 'Home', visitors: 11 }],
+  topQueries: [{ query: 'φαρμακεια ανοιχτα τωρα', impressions: 388 }],
+  actions: [],
+  failed: [],
 };
+
+const AMBER = '#e7b75a';
+const GREEN = '#43c584';
 
 describe('parseDailyReport', () => {
   it('accepts the fixture', () => {
     const report = parseDailyReport(fixture);
     expect(report.date).toBe('2026-12-06');
-    expect(report.sections.length).toBeGreaterThan(5);
+    expect(report.inspections).toHaveLength(5);
+  });
+
+  it('accepts null averages', () => {
+    const report = parseDailyReport({ ...base, visitorsAvg7: null, googleReferralsAvg7: null });
+    expect(report.visitorsAvg7).toBeNull();
   });
 
   it('names the first bad field', () => {
+    const cases: Array<[Record<string, unknown>, string]> = [
+      [{ date: '6 Dec' }, 'date must be a date as YYYY-MM-DD'],
+      [{ date: '2026-13-45' }, 'date must be a date'],
+      [{ visitors: '35' }, 'visitors must be a number of 0 or more'],
+      [{ visitorsAvg7: undefined }, 'visitorsAvg7 must be a number of 0 or more, or null'],
+      [{ calls: -1 }, 'calls must be a number'],
+      [{ inspections: [{ path: '/', indexed: 'yes' }] }, 'inspections[0].indexed must be true'],
+      [{ inspections: Array(6).fill({ path: '/', indexed: true }) }, 'inspections must have at'],
+      [{ todo: ['x'.repeat(121)] }, 'todo[0] must be at most 120 characters'],
+      [{ topPages: Array(4).fill({ label: 'Home', visitors: 1 }) }, 'topPages must have at most 3'],
+      [{ topQueries: [{ query: 'q' }] }, 'topQueries[0].impressions must be a number'],
+      [{ actions: 'none' }, 'actions must be an array'],
+      [{ failed: [3] }, 'failed[0] must be a string'],
+    ];
     expect(() => parseDailyReport(null)).toThrow('report must be an object');
-    expect(() => parseDailyReport({ ...base, date: '6 Dec' })).toThrow(
-      'date must be a date as YYYY-MM-DD',
-    );
-    expect(() => parseDailyReport({ ...base, date: '2026-02-30' })).toThrow('date must be a date');
-    expect(() => parseDailyReport({ ...base, date: '2026-13-45' })).toThrow('date must be a date');
-    expect(() => parseDailyReport({ ...base, visitors: '35' })).toThrow(
-      'visitors must be a number of 0 or more',
-    );
-    expect(() => parseDailyReport({ ...base, googleReferrals: -1 })).toThrow('googleReferrals');
-    expect(() => parseDailyReport({ ...base, alerts: 'none' })).toThrow('alerts must be an array');
-    expect(() => parseDailyReport({ ...base, actions: [3] })).toThrow(
-      'actions[0] must be a string',
-    );
-    expect(() =>
-      parseDailyReport({ ...base, sections: [{ title: 'A', rows: [{ label: 'x' }] }] }),
-    ).toThrow('sections[0].rows[0].value must be a string');
-    expect(() =>
-      parseDailyReport({
-        ...base,
-        sections: [{ title: 'A', table: { columns: ['a', 'b'], rows: [['1']] } }],
-      }),
-    ).toThrow('sections[0].table.rows[0] must have 2 cells');
-    expect(() =>
-      parseDailyReport({
-        ...base,
-        sections: [{ title: 'A', table: { columns: ['a'], rows: [], align: ['middle'] } }],
-      }),
-    ).toThrow('sections[0].table.align[0] must be left or right');
-    expect(() => parseDailyReport({ ...base, sections: [{ title: 'Empty' }] })).toThrow(
-      'sections[0] needs rows, a table or failed',
-    );
+    for (const [change, message] of cases) {
+      expect(() => parseDailyReport({ ...base, ...change })).toThrow(message);
+    }
   });
 });
 
 describe('subjectOf', () => {
-  it('reads day, short month and the counts', () => {
-    expect(subjectOf(base)).toBe('farmakeiotwra.gr, 6 Dec: 35 visitors, 4 from Google');
-    expect(subjectOf({ ...base, date: '2027-01-01', visitors: 1, googleReferrals: 1 })).toBe(
-      'farmakeiotwra.gr, 1 Jan: 1 visitor, 1 from Google',
+  it('is fixed, with the date as DD/MM/YY', () => {
+    expect(subjectOf(base)).toBe('Farmakeiotwra - Daily Usage Report (06/12/26)');
+    expect(subjectOf({ ...base, date: '2027-01-01' })).toBe(
+      'Farmakeiotwra - Daily Usage Report (01/01/27)',
     );
-    expect(subjectOf({ ...base, googleReferrals: 0 })).toContain('0 from Google');
   });
 
-  it('never carries a marker, even with alerts', () => {
-    const subject = subjectOf({ ...base, alerts: ['Google referrals dropped.'] });
-    expect(subject).toBe('farmakeiotwra.gr, 6 Dec: 35 visitors, 4 from Google');
-    expect(subject).not.toMatch(/alert/i);
+  it('never changes with to-dos or failures', () => {
+    const subject = subjectOf({ ...base, todo: ['Fix it'], failed: ['Vercel: timeout'] });
+    expect(subject).toBe('Farmakeiotwra - Daily Usage Report (06/12/26)');
+  });
+});
+
+describe('toneAgainst', () => {
+  it('is good at or above the average, check under half, muted between', () => {
+    expect(toneAgainst(3, 3)).toBe('good');
+    expect(toneAgainst(1, 3)).toBe('check');
+    expect(toneAgainst(2, 3)).toBe('muted');
   });
 });
 
 describe('renderHtml', () => {
-  it('is UTF-8 with light and dark schemes', () => {
+  it('is dark first, UTF-8 and at most 480px wide', () => {
     const html = renderHtml(base);
     expect(html).toContain('<meta charset="utf-8">');
-    expect(html).toContain('<meta name="color-scheme" content="light dark">');
-    expect(html).toContain('Sunday 6 December 2026');
+    expect(html).toContain('<meta name="color-scheme" content="dark">');
+    expect(html).toContain('<body bgcolor="#0e1512"');
+    expect(html).toContain('max-width: 480px');
+  });
+
+  it('shows the four tiles with their lines', () => {
+    const html = renderHtml(base);
+    for (const text of ['Visitors', 'Reached a pharmacy', 'From Google', 'Google indexed']) {
+      expect(html).toContain(`>${text}</div>`);
+    }
+    expect(html).toContain('>10</div>');
+    expect(html).toContain('6 directions, 4 calls');
+    expect(html).toContain('avg 2.6');
+    expect(html).toMatch(new RegExp(`color: ${AMBER};[^>]*>1/2</div>`));
+    const all = renderHtml({ ...base, inspections: [{ path: '/', indexed: true }] });
+    expect(all).toMatch(new RegExp(`color: ${GREEN};[^>]*>1/1</div>`));
+  });
+
+  it('leaves out the average line when it is null', () => {
+    const html = renderHtml({ ...base, visitorsAvg7: null, googleReferralsAvg7: null });
+    expect(html).not.toContain('avg ');
+  });
+
+  it('shows the to-do and failed boxes only when they have lines', () => {
+    const empty = renderHtml(base);
+    expect(empty).not.toContain('#2a2414');
+    const html = renderHtml({
+      ...base,
+      todo: ['Request indexing in Search Console: /efimeries/attiki/'],
+      failed: ['Search Console: oauth2 answered 400'],
+    });
+    expect(html).toContain('bgcolor="#2a2414"');
+    expect(html).toContain('Request indexing in Search Console: <span>/efimeries/attiki/</span>');
+    expect(html).toContain('Search Console: oauth2 answered 400');
   });
 
   it('escapes every string', () => {
     const html = renderHtml({
       ...base,
-      alerts: ['<script>alert("x")</script> & more'],
-      sections: [
-        {
-          title: 'Top "queries"',
-          table: { columns: ['Query', 'Clicks'], rows: [['φαρμακεια <b>', '2']] },
-        },
-      ],
+      todo: ['<script>alert("x")</script> & more'],
+      topQueries: [{ query: 'φαρμακεια <b>', impressions: 2 }],
     });
     expect(html).not.toContain('<script>');
     expect(html).not.toContain('<b>');
     expect(html).toContain('&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt; &amp; more');
-    expect(html).toContain('Top &quot;queries&quot;');
     expect(html).toContain('φαρμακεια &lt;b&gt;');
     expect(escapeHtml('a&b<c>"d"')).toBe('a&amp;b&lt;c&gt;&quot;d&quot;');
   });
 
-  it('shows the alerts block only when alerts fired', () => {
-    expect(renderHtml(base)).not.toContain('Worth a look');
-    const html = renderHtml({ ...base, alerts: ['Visitors were under half the average.'] });
-    expect(html).toContain('Worth a look');
-    expect(html.indexOf('Worth a look')).toBeLessThan(html.lastIndexOf('>Visitors</div>'));
-    expect(html).toContain('Visitors were under half the average.');
-  });
-
-  it('says None when no action was taken, and links a pull request', () => {
-    expect(renderHtml(base)).toMatch(/Action taken[\s\S]*None/);
-    const html = renderHtml({ ...base, actions: ['Opened https://github.com/o/r/pull/9'] });
-    expect(html).toContain('href="https://github.com/o/r/pull/9"');
-  });
-
-  it('shows a failed source instead of its rows', () => {
+  it('gives clients no bare domain to autolink and no anchor but a pull request', () => {
     const html = renderHtml({
       ...base,
-      sections: [
-        {
-          title: 'Search Console',
-          rows: [{ label: 'Clicks', value: '3' }],
-          failed: 'oauth2 answered 400: invalid_grant',
-        },
-      ],
+      actions: ['Resubmitted https://farmakeiotwra.gr/sitemap-index.xml'],
     });
-    expect(html).toContain('Not read: oauth2 answered 400: invalid_grant');
-    expect(html).not.toContain('>Clicks<');
+    expect(html).not.toContain('farmakeiotwra.gr');
+    expect(html).not.toContain('https://');
+    expect(html).not.toContain('<a ');
+    const pr = renderHtml({ ...base, actions: ['Opened https://github.com/o/r/pull/9'] });
+    expect(pr).toContain('<a href="https://github.com/o/r/pull/9"');
+    expect(pr).toContain('>PR #9</a>');
   });
 
-  it('right-aligns number columns', () => {
-    const html = renderHtml({
-      ...base,
-      sections: [{ title: 'T', table: { columns: ['Page', 'Visitors'], rows: [['/', '21']] } }],
-    });
-    expect(html).toContain('<th class="muted" align="left"');
-    expect(html).toContain('<th class="muted" align="right"');
+  it('keeps numbers on one line and lets names wrap', () => {
+    const html = renderHtml(base);
+    expect(html).toContain('word-break: break-word;">φαρμακεια ανοιχτα τωρα</td>');
+    expect(html).toMatch(/width: 48px;[^>]*white-space: nowrap; text-align: right;">388</);
+  });
+
+  it('says No action taken when there was none', () => {
+    expect(renderHtml(base)).toContain('No action taken');
   });
 });
 
 describe('renderText', () => {
-  it('lays out sections, aligned rows and table lines', () => {
+  it('follows the same order', () => {
     const text = renderText({
       ...base,
-      alerts: ['Clicks dropped.'],
-      sections: [
-        {
-          title: 'Search Console',
-          note: 'Data for 4 Dec',
-          rows: [
-            { label: 'Clicks', value: '3', compare: '7-day avg 4.1' },
-            { label: 'Impressions', value: '212' },
-          ],
-        },
-        { title: 'Top pages', table: { columns: ['Page', 'Clicks'], rows: [['/', '9']] } },
-        { title: 'Vercel', failed: 'timeout' },
+      todo: ['Request indexing: /efimeries/attiki/'],
+      failed: ['Vercel: timeout'],
+      topPages: [
+        { label: 'Dated duty pages', visitors: 14 },
+        { label: 'Home', visitors: 9 },
       ],
     });
-    expect(text).toContain('Worth a look\nClicks dropped.\n\nSearch Console');
-    expect(text).toContain(
-      'Search Console\nData for 4 Dec\nClicks         3  (7-day avg 4.1)\nImpressions  212\n\n',
+    expect(text).toBe(
+      [
+        'farmakeiotwra  06/12/26',
+        '',
+        'Visitors 35 (avg 2.6)',
+        'Reached a pharmacy 10 (6 directions, 4 calls)',
+        'From Google 1 (avg 0.1)',
+        'Google indexed 1/2 (key pages)',
+        '',
+        'Request indexing: /efimeries/attiki/',
+        '',
+        'Vercel: timeout',
+        '',
+        'Top pages',
+        'Dated duty pages  14',
+        'Home               9',
+        '',
+        'Google search, 28 days',
+        'φαρμακεια ανοιχτα τωρα  388',
+        '',
+        'No action taken',
+        '',
+      ].join('\n'),
     );
-    expect(text).toContain('Top pages\nPage  Clicks\n/          9\n\n');
-    expect(text).toContain('Vercel\nNot read: timeout\n\nAction taken\nNone\n');
-    expect(text).not.toContain('<');
-  });
-
-  it('leaves the alerts out when none fired', () => {
-    expect(renderText(base)).not.toContain('Worth a look');
   });
 });
 
 describe('renderEmail', () => {
   it('renders all three parts from the fixture without em dashes', () => {
     const email = renderEmail(parseDailyReport(fixture));
-    expect(email.subject).toBe('farmakeiotwra.gr, 6 Dec: 35 visitors, 1 from Google');
-    for (const part of [email.subject, email.html, email.text])
-      expect(part).not.toContain(String.fromCharCode(0x2014));
+    expect(email.subject).toBe('Farmakeiotwra - Daily Usage Report (06/12/26)');
+    const dash = String.fromCharCode(0x2014);
+    for (const part of [email.subject, email.html, email.text]) expect(part).not.toContain(dash);
   });
 });

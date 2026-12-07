@@ -1,44 +1,47 @@
 /**
- * The daily report email (decision D32): the task writes one JSON document, this module checks
- * it and renders a fixed layout, as HTML for the mail client and plain text as the fallback.
+ * The daily report email (decision D32, layout B): the task writes one JSON document, this
+ * module checks it and renders a fixed dark layout as HTML, with plain text as the fallback.
  */
 
-export type Align = 'left' | 'right';
+export interface Inspection {
+  /** The inspected URL's path, such as "/efimeries/attiki/". */
+  path: string;
+  indexed: boolean;
+}
 
-export interface ReportRow {
+export interface PageCount {
+  /** A plain name for a kind of page, such as "Dated duty pages". */
   label: string;
-  value: string;
-  /** Muted text beside the value, such as "7-day avg 25.7". */
-  compare?: string;
+  visitors: number;
 }
 
-export interface ReportTable {
-  columns: string[];
-  rows: string[][];
-  align?: Align[];
-}
-
-export interface ReportSection {
-  title: string;
-  /** One line under the title. */
-  note?: string;
-  rows?: ReportRow[];
-  table?: ReportTable;
-  /** Set when the source failed: its error line, shown instead of rows and table. */
-  failed?: string;
+export interface QueryCount {
+  query: string;
+  impressions: number;
 }
 
 export interface DailyReport {
   /** YYYY-MM-DD, the Athens day reported. */
   date: string;
   visitors: number;
+  /** Null while fewer than 7 days of data exist. */
+  visitorsAvg7: number | null;
   pageviews: number;
+  directions: number;
+  calls: number;
+  openApp: number;
   googleReferrals: number;
-  /** One plain sentence each; empty when none fired. */
-  alerts: string[];
-  /** The sitemap resubmit or the pull request link; empty when none. */
+  googleReferralsAvg7: number | null;
+  inspections: Inspection[];
+  /** Each fired alert written as the thing to do. */
+  todo: string[];
+  topPages: PageCount[];
+  /** Search Console, last 28 days. */
+  topQueries: QueryCount[];
+  /** The sitemap resubmit or the pull request link. */
   actions: string[];
-  sections: ReportSection[];
+  /** "Search Console: <error line>" for each source that failed. */
+  failed: string[];
 }
 
 export interface RenderedEmail {
@@ -47,7 +50,9 @@ export interface RenderedEmail {
   text: string;
 }
 
-export const SITE_NAME = 'farmakeiotwra.gr';
+export const MAX_INSPECTIONS = 5;
+export const MAX_TOP = 3;
+export const MAX_TODO_LENGTH = 120;
 
 // Validation
 
@@ -57,23 +62,17 @@ function fail(path: string, problem: string): never {
   throw new Error(`${path} ${problem}`);
 }
 
-function isObject(value: unknown): value is Json {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
-}
-
 function objectAt(value: unknown, path: string): Json {
-  if (!isObject(value)) fail(path, 'must be an object');
-  return value;
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+    fail(path, 'must be an object');
+  }
+  return value as Json;
 }
 
 function stringAt(value: unknown, path: string): string {
   if (typeof value !== 'string') fail(path, 'must be a string');
   if (value.trim() === '') fail(path, 'must not be empty');
   return value;
-}
-
-function optionalStringAt(value: unknown, path: string): string | undefined {
-  return value === undefined ? undefined : stringAt(value, path);
 }
 
 function countAt(value: unknown, path: string): number {
@@ -83,13 +82,26 @@ function countAt(value: unknown, path: string): number {
   return value;
 }
 
-function arrayAt(value: unknown, path: string): unknown[] {
-  if (!Array.isArray(value)) fail(path, 'must be an array');
+function averageAt(value: unknown, path: string): number | null {
+  if (value === null) return null;
+  if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) {
+    fail(path, 'must be a number of 0 or more, or null');
+  }
   return value;
 }
 
-function stringsAt(value: unknown, path: string): string[] {
-  return arrayAt(value, path).map((item, i) => stringAt(item, `${path}[${i}]`));
+function listAt(value: unknown, path: string, max = Infinity): unknown[] {
+  if (!Array.isArray(value)) fail(path, 'must be an array');
+  if (value.length > max) fail(path, `must have at most ${max} items`);
+  return value;
+}
+
+function stringsAt(value: unknown, path: string, maxLength = Infinity): string[] {
+  return listAt(value, path).map((item, i) => {
+    const text = stringAt(item, `${path}[${i}]`);
+    if (text.length > maxLength) fail(`${path}[${i}]`, `must be at most ${maxLength} characters`);
+    return text;
+  });
 }
 
 function dateAt(value: unknown, path: string): string {
@@ -100,120 +112,110 @@ function dateAt(value: unknown, path: string): string {
   return text;
 }
 
-function rowAt(value: unknown, path: string): ReportRow {
-  const row = objectAt(value, path);
-  const compare = optionalStringAt(row.compare, `${path}.compare`);
-  return {
-    label: stringAt(row.label, `${path}.label`),
-    value: stringAt(row.value, `${path}.value`),
-    ...(compare === undefined ? {} : { compare }),
-  };
-}
-
-function tableAt(value: unknown, path: string): ReportTable {
-  const table = objectAt(value, path);
-  const columns = stringsAt(table.columns, `${path}.columns`);
-  if (columns.length === 0) fail(`${path}.columns`, 'must not be empty');
-  const rows = arrayAt(table.rows, `${path}.rows`).map((row, i) => {
-    const cellsPath = `${path}.rows[${i}]`;
-    const cells = arrayAt(row, cellsPath).map((cell, j) => {
-      if (typeof cell !== 'string') fail(`${cellsPath}[${j}]`, 'must be a string');
-      return cell;
-    });
-    if (cells.length !== columns.length) fail(cellsPath, `must have ${columns.length} cells`);
-    return cells;
-  });
-  if (table.align === undefined) return { columns, rows };
-  const align = arrayAt(table.align, `${path}.align`).map((item, i) => {
-    if (item !== 'left' && item !== 'right') fail(`${path}.align[${i}]`, 'must be left or right');
-    return item;
-  });
-  if (align.length !== columns.length) fail(`${path}.align`, `must have ${columns.length} items`);
-  return { columns, rows, align };
-}
-
-function sectionAt(value: unknown, path: string): ReportSection {
-  const section = objectAt(value, path);
-  const title = stringAt(section.title, `${path}.title`);
-  const note = optionalStringAt(section.note, `${path}.note`);
-  const failed = optionalStringAt(section.failed, `${path}.failed`);
-  const rows =
-    section.rows === undefined
-      ? undefined
-      : arrayAt(section.rows, `${path}.rows`).map((row, i) => rowAt(row, `${path}.rows[${i}]`));
-  const table = section.table === undefined ? undefined : tableAt(section.table, `${path}.table`);
-  if (failed === undefined && rows === undefined && table === undefined) {
-    fail(path, 'needs rows, a table or failed');
-  }
-  return {
-    title,
-    ...(note === undefined ? {} : { note }),
-    ...(rows === undefined ? {} : { rows }),
-    ...(table === undefined ? {} : { table }),
-    ...(failed === undefined ? {} : { failed }),
-  };
-}
-
 /** Checks a parsed JSON value against the report shape; throws naming the first bad field. */
 export function parseDailyReport(value: unknown): DailyReport {
   const report = objectAt(value, 'report');
   return {
     date: dateAt(report.date, 'date'),
     visitors: countAt(report.visitors, 'visitors'),
+    visitorsAvg7: averageAt(report.visitorsAvg7, 'visitorsAvg7'),
     pageviews: countAt(report.pageviews, 'pageviews'),
+    directions: countAt(report.directions, 'directions'),
+    calls: countAt(report.calls, 'calls'),
+    openApp: countAt(report.openApp, 'openApp'),
     googleReferrals: countAt(report.googleReferrals, 'googleReferrals'),
-    alerts: stringsAt(report.alerts, 'alerts'),
+    googleReferralsAvg7: averageAt(report.googleReferralsAvg7, 'googleReferralsAvg7'),
+    inspections: listAt(report.inspections, 'inspections', MAX_INSPECTIONS).map((item, i) => {
+      const path = `inspections[${i}]`;
+      const inspection = objectAt(item, path);
+      if (typeof inspection.indexed !== 'boolean') fail(`${path}.indexed`, 'must be true or false');
+      return { path: stringAt(inspection.path, `${path}.path`), indexed: inspection.indexed };
+    }),
+    todo: stringsAt(report.todo, 'todo', MAX_TODO_LENGTH),
+    topPages: listAt(report.topPages, 'topPages', MAX_TOP).map((item, i) => {
+      const page = objectAt(item, `topPages[${i}]`);
+      return {
+        label: stringAt(page.label, `topPages[${i}].label`),
+        visitors: countAt(page.visitors, `topPages[${i}].visitors`),
+      };
+    }),
+    topQueries: listAt(report.topQueries, 'topQueries', MAX_TOP).map((item, i) => {
+      const query = objectAt(item, `topQueries[${i}]`);
+      return {
+        query: stringAt(query.query, `topQueries[${i}].query`),
+        impressions: countAt(query.impressions, `topQueries[${i}].impressions`),
+      };
+    }),
     actions: stringsAt(report.actions, 'actions'),
-    sections: arrayAt(report.sections, 'sections').map((section, i) =>
-      sectionAt(section, `sections[${i}]`),
-    ),
+    failed: stringsAt(report.failed, 'failed'),
   };
 }
 
 // Words and numbers
 
-const MONTHS = [
-  'January',
-  'February',
-  'March',
-  'April',
-  'May',
-  'June',
-  'July',
-  'August',
-  'September',
-  'October',
-  'November',
-  'December',
-];
-const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-
-function partsOf(date: string): { day: number; month: number; year: number; weekday: number } {
-  const [year, month, day] = date.split('-').map(Number) as [number, number, number];
-  const weekday = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
-  return { day, month: month - 1, year, weekday };
-}
-
-/** "6 Dec", for the subject. */
+/** "06/12/26" from "2026-12-06". */
 export function shortDate(date: string): string {
-  const { day, month } = partsOf(date);
-  return `${day} ${(MONTHS[month] ?? '').slice(0, 3)}`;
+  const [year, month, day] = date.split('-');
+  return `${day}/${month}/${(year ?? '').slice(2)}`;
 }
 
-/** "Saturday 6 December 2026", for the header. */
-export function longDate(date: string): string {
-  const { day, month, year, weekday } = partsOf(date);
-  return `${WEEKDAYS[weekday]} ${day} ${MONTHS[month]} ${year}`;
-}
-
-const count = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 });
-const formatCount = (value: number) => count.format(value);
-
-/** The fixed subject: "farmakeiotwra.gr, 6 Dec: 35 visitors, 1 from Google". No markers. */
+/** The fixed subject: "Farmakeiotwra - Daily Usage Report (06/12/26)". */
 export function subjectOf(report: DailyReport): string {
-  const visitors = `${formatCount(report.visitors)} visitor${report.visitors === 1 ? '' : 's'}`;
-  const google = `${formatCount(report.googleReferrals)} from Google`;
-  return `${SITE_NAME}, ${shortDate(report.date)}: ${visitors}, ${google}`;
+  return `Farmakeiotwra - Daily Usage Report (${shortDate(report.date)})`;
+}
+
+const numberFormat = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 });
+const formatNumber = (value: number) => numberFormat.format(value);
+
+export type Tone = 'good' | 'check' | 'muted';
+
+/** Green at or above the average, amber under half of it, muted in between. */
+export function toneAgainst(value: number, average: number): Tone {
+  if (value >= average) return 'good';
+  if (value < average / 2) return 'check';
+  return 'muted';
+}
+
+interface Tile {
+  label: string;
+  figure: string;
+  figureTone?: Tone;
+  line?: string;
+  lineTone: Tone;
+}
+
+function tilesOf(report: DailyReport): Tile[] {
+  const indexed = report.inspections.filter((inspection) => inspection.indexed).length;
+  const total = report.inspections.length;
+  const against = (value: number, avg: number | null): Pick<Tile, 'line' | 'lineTone'> =>
+    avg === null
+      ? { lineTone: 'muted' }
+      : { line: `avg ${formatNumber(avg)}`, lineTone: toneAgainst(value, avg) };
+  return [
+    {
+      label: 'Visitors',
+      figure: formatNumber(report.visitors),
+      ...against(report.visitors, report.visitorsAvg7),
+    },
+    {
+      label: 'Reached a pharmacy',
+      figure: formatNumber(report.directions + report.calls),
+      line: `${formatNumber(report.directions)} directions, ${formatNumber(report.calls)} calls`,
+      lineTone: 'muted',
+    },
+    {
+      label: 'From Google',
+      figure: formatNumber(report.googleReferrals),
+      ...against(report.googleReferrals, report.googleReferralsAvg7),
+    },
+    {
+      label: 'Google indexed',
+      figure: `${indexed}/${total}`,
+      figureTone: indexed < total ? 'check' : 'good',
+      line: 'key pages',
+      lineTone: 'muted',
+    },
+  ];
 }
 
 // HTML
@@ -224,187 +226,158 @@ export function escapeHtml(text: string): string {
   return text.replace(/[&<>"]/g, (char) => ESCAPES[char] ?? char);
 }
 
-const INK = '#1c1c1c';
-const MUTED = '#6b6b6b';
-const RULE = '#e3e3e3';
-const TINT = '#f3f3f1';
-const PAPER = '#ffffff';
-const ACCENT = '#0a7d45';
+const PAGE = '#0e1512';
+const TILE = '#151d19';
+const RULE = '#26322c';
+const INK = '#e4ece7';
+const MUTED = '#a0b2a9';
+const GREEN = '#43c584';
+const AMBER = '#e7b75a';
+const TODO_BG = '#2a2414';
+const TODO_INK = '#f1d08f';
+const TONES: Record<Tone, string> = { good: GREEN, check: AMBER, muted: MUTED };
 const FONT =
   "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif";
 const NUMS = 'font-variant-numeric: tabular-nums;';
+const SMALL = `font-size: 11px; line-height: 15px; color: ${MUTED};`;
+const TABLE = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"';
 
-// Overrides for clients that honour prefers-color-scheme; the inline colours are the fallback.
-const DARK_CSS = `
-:root { color-scheme: light dark; supported-color-schemes: light dark; }
-@media (prefers-color-scheme: dark) {
-  .paper { background-color: #141414 !important; }
-  .ink { color: #ececec !important; }
-  .muted { color: #a3a3a3 !important; }
-  .rule { border-color: #2e2e2e !important; }
-  .tint { background-color: #222222 !important; }
-  .accent { color: #5cc795 !important; }
-}`;
+const PULL_REQUEST = /https:\/\/github\.com\/[^\s/]+\/[^\s/]+\/pull\/(\d+)/;
 
-const NUMERIC = /^[-+]?[\d.,\s%]+$/;
-
-/** A column is right-aligned when told so, or, without align, when every cell is a number. */
-function alignmentsOf(table: ReportTable): Align[] {
-  if (table.align) return table.align;
-  return table.columns.map((_, j) => {
-    const cells = table.rows.map((row) => row[j] ?? '').filter((cell) => cell.trim() !== '');
-    return cells.length > 0 && cells.every((cell) => NUMERIC.test(cell)) ? 'right' : 'left';
-  });
+/**
+ * Escapes free text and keeps mail clients from autolinking it: a scheme's slashes and a dot
+ * between letters sit in their own span, and every path is wrapped in a span.
+ */
+function plainHtml(text: string): string {
+  return escapeHtml(text)
+    .replace(/:\/\//g, ':<span>//</span>')
+    .replace(/([A-Za-z])\.([A-Za-z])/g, '$1<span>.</span>$2')
+    .replace(/(^|\s)(\/[^\s<]*)/g, '$1<span>$2</span>');
 }
 
-/** Escapes text and turns plain https links into anchors. */
-function linkify(text: string): string {
-  return text
-    .split(/(https?:\/\/[^\s<>"]+)/)
-    .map((part, i) =>
-      i % 2 === 1
-        ? `<a class="accent" href="${escapeHtml(part)}" style="color: ${ACCENT}; text-decoration: underline;">${escapeHtml(part)}</a>`
-        : escapeHtml(part),
-    )
-    .join('');
+/** An action: a pull request link becomes the one anchor in the email, the rest stays plain. */
+function actionHtml(action: string): string {
+  const match = PULL_REQUEST.exec(action);
+  if (!match) return plainHtml(action);
+  const before = action.slice(0, match.index);
+  const after = action.slice(match.index + match[0].length);
+  const link = `<a href="${escapeHtml(match[0])}" style="color: ${GREEN}; text-decoration: underline;">PR #${match[1]}</a>`;
+  return `${plainHtml(before)}${link}${plainHtml(after)}`;
 }
 
-function figureHtml(value: number, label: string): string {
-  return `<td valign="top" style="padding: 0 16px 0 0; width: 33%;">
-<div class="ink" style="font-size: 30px; line-height: 36px; font-weight: 600; color: ${INK}; ${NUMS}">${escapeHtml(formatCount(value))}</div>
-<div class="muted" style="font-size: 13px; line-height: 18px; color: ${MUTED};">${escapeHtml(label)}</div>
-</td>`;
-}
+const STYLE = `
+:root { color-scheme: dark; supported-color-schemes: dark; }
+body { margin: 0; padding: 0; background-color: ${PAGE}; }
+a[x-apple-data-detectors], .plain a { color: inherit !important; text-decoration: none !important; }`;
 
-function rowsHtml(rows: readonly ReportRow[]): string {
-  const body = rows
-    .map((row, i) => {
-      const border = i === 0 ? '' : `border-top: 1px solid ${RULE};`;
-      const compare = row.compare
-        ? `<div class="muted" style="font-size: 12px; line-height: 16px; color: ${MUTED}; ${NUMS}">${escapeHtml(row.compare)}</div>`
-        : '';
-      return `<tr>
-<td class="ink rule" valign="top" style="padding: 8px 12px 8px 0; ${border} font-size: 15px; line-height: 20px; color: ${INK};">${escapeHtml(row.label)}</td>
-<td class="ink rule" valign="top" align="right" style="padding: 8px 0; ${border} text-align: right; font-size: 15px; line-height: 20px; color: ${INK}; ${NUMS} white-space: nowrap;">${escapeHtml(row.value)}${compare}</td>
-</tr>`;
-    })
-    .join('\n');
-  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
-${body}
+function tileHtml(tile: Tile): string {
+  const figureColour = tile.figureTone ? TONES[tile.figureTone] : INK;
+  const line = tile.line
+    ? `<div style="font-size: 11px; line-height: 15px; color: ${TONES[tile.lineTone]}; ${NUMS}">${escapeHtml(tile.line)}</div>`
+    : '<div style="font-size: 11px; line-height: 15px;">&nbsp;</div>';
+  return `<table ${TABLE} bgcolor="${TILE}" style="background-color: ${TILE}; border-radius: 10px; border-collapse: separate;">
+<tr><td style="padding: 10px;">
+<div style="${SMALL}">${escapeHtml(tile.label)}</div>
+<div style="font-size: 24px; line-height: 30px; font-weight: 600; color: ${figureColour}; ${NUMS}">${escapeHtml(tile.figure)}</div>
+${line}
+</td></tr>
 </table>`;
 }
 
-function tableHtml(table: ReportTable): string {
-  const align = alignmentsOf(table);
-  const cellStyle = (j: number) =>
-    `text-align: ${align[j]}; padding: 7px ${j === table.columns.length - 1 ? 0 : 12}px 7px 0;`;
-  const head = table.columns
-    .map(
-      (column, j) =>
-        `<th class="muted" align="${align[j]}" style="${cellStyle(j)} font-size: 12px; line-height: 16px; font-weight: 500; color: ${MUTED};">${escapeHtml(column)}</th>`,
-    )
-    .join('');
-  const body = table.rows
-    .map(
-      (row) =>
-        `<tr>${row
-          .map(
-            (cell, j) =>
-              `<td class="ink rule" align="${align[j]}" valign="top" style="${cellStyle(j)} border-top: 1px solid ${RULE}; font-size: 14px; line-height: 20px; color: ${INK}; ${NUMS} word-break: break-word;">${escapeHtml(cell)}</td>`,
-          )
-          .join('')}</tr>`,
-    )
-    .join('\n');
-  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; margin-top: 8px;">
-<tr>${head}</tr>
-${body}
-</table>`;
-}
-
-function blockHtml(title: string, inner: string, note?: string): string {
-  const noteHtml = note
-    ? `<div class="muted" style="font-size: 13px; line-height: 18px; color: ${MUTED}; margin-top: 2px;">${escapeHtml(note)}</div>`
-    : '';
-  return `<tr><td class="rule" style="border-top: 1px solid ${RULE}; padding: 22px 0 24px 0;">
-<div class="ink" style="font-size: 16px; line-height: 22px; font-weight: 600; color: ${INK};">${escapeHtml(title)}</div>
-${noteHtml}
-<div style="margin-top: 10px;">${inner}</div>
-</td></tr>`;
-}
-
-function sectionHtml(section: ReportSection): string {
-  if (section.failed !== undefined) {
-    const inner = `<div class="ink" style="font-size: 15px; line-height: 21px; color: ${INK};">Not read: ${escapeHtml(section.failed)}</div>`;
-    return blockHtml(section.title, inner, section.note);
+function tilesHtml(tiles: readonly Tile[]): string {
+  const rows: string[] = [];
+  for (let i = 0; i < tiles.length; i += 2) {
+    const left = tiles[i];
+    const right = tiles[i + 1];
+    const bottom = i + 2 < tiles.length ? 8 : 0;
+    rows.push(`<tr>
+<td width="50%" valign="top" style="width: 50%; padding: 0 4px ${bottom}px 0;">${left ? tileHtml(left) : ''}</td>
+<td width="50%" valign="top" style="width: 50%; padding: 0 0 ${bottom}px 4px;">${right ? tileHtml(right) : ''}</td>
+</tr>`);
   }
-  const parts = [
-    section.rows && section.rows.length > 0 ? rowsHtml(section.rows) : '',
-    section.table ? tableHtml(section.table) : '',
-  ].filter(Boolean);
-  const inner =
-    parts.length > 0
-      ? parts.join('<div style="height: 14px; line-height: 14px;">&#8203;</div>')
-      : `<div class="muted" style="font-size: 15px; color: ${MUTED};">None</div>`;
-  return blockHtml(section.title, inner, section.note);
+  return `<table ${TABLE} style="border-collapse: collapse;">
+${rows.join('\n')}
+</table>`;
 }
 
-function linesHtml(lines: readonly string[], format: (line: string) => string): string {
-  return lines
+function boxHtml(lines: readonly string[], background: string, colour: string): string {
+  const body = lines
     .map(
       (line) =>
-        `<div class="ink" style="font-size: 15px; line-height: 21px; color: ${INK}; padding: 3px 0;">${format(line)}</div>`,
+        `<div class="plain" style="font-size: 14px; line-height: 20px; color: ${colour}; word-break: break-word;">${plainHtml(line)}</div>`,
     )
     .join('\n');
-}
-
-function alertsHtml(alerts: readonly string[]): string {
-  if (alerts.length === 0) return '';
-  return `<tr><td style="padding: 0 0 24px 0;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
-<tr><td class="tint" bgcolor="${TINT}" style="background-color: ${TINT}; border-radius: 6px; padding: 14px 16px;">
-<div class="ink" style="font-size: 15px; line-height: 21px; font-weight: 600; color: ${INK}; padding-bottom: 4px;">Worth a look</div>
-${linesHtml(alerts, escapeHtml)}
+  return `<tr><td style="padding: 8px 0 0 0;">
+<table ${TABLE} bgcolor="${background}" style="background-color: ${background}; border-radius: 10px; border-collapse: separate;">
+<tr><td style="padding: 10px 12px;">
+${body}
 </td></tr>
 </table>
 </td></tr>`;
 }
 
+type ListRow = readonly [name: string, value: number];
+
+function listHtml(label: string, rows: readonly ListRow[]): string {
+  const body =
+    rows.length === 0
+      ? `<tr><td style="padding: 6px 0; font-size: 14px; line-height: 20px; color: ${MUTED};">None</td></tr>`
+      : rows
+          .map(([name, value], i) => {
+            const border = i === 0 ? '' : `border-top: 1px solid ${RULE};`;
+            return `<tr>
+<td class="plain" width="100%" style="width: 100%; padding: 6px 12px 6px 0; ${border} font-size: 14px; line-height: 20px; color: ${INK}; word-break: break-word;">${plainHtml(name)}</td>
+<td align="right" style="width: 48px; min-width: 48px; padding: 6px 0; ${border} font-size: 14px; line-height: 20px; color: ${INK}; ${NUMS} white-space: nowrap; text-align: right;">${escapeHtml(formatNumber(value))}</td>
+</tr>`;
+          })
+          .join('\n');
+  return `<tr><td style="padding: 14px 0 0 0;">
+<div style="border-top: 1px solid ${RULE}; padding-top: 12px; ${SMALL}">${escapeHtml(label)}</div>
+<table ${TABLE} style="border-collapse: collapse; margin-top: 4px;">
+${body}
+</table>
+</td></tr>`;
+}
+
+const pageRows = (report: DailyReport): ListRow[] =>
+  report.topPages.map((page) => [page.label, page.visitors]);
+const queryRows = (report: DailyReport): ListRow[] =>
+  report.topQueries.map((query) => [query.query, query.impressions]);
+
 export function renderHtml(report: DailyReport): string {
-  const actions =
-    report.actions.length > 0
-      ? linesHtml(report.actions, linkify)
-      : `<div class="muted" style="font-size: 15px; line-height: 21px; color: ${MUTED};">None</div>`;
+  const footer =
+    report.actions.length > 0 ? report.actions.map(actionHtml).join('; ') : 'No action taken';
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="supported-color-schemes" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
 <title>${escapeHtml(subjectOf(report))}</title>
-<style>${DARK_CSS}
+<style>${STYLE}
 </style>
 </head>
-<body class="paper" style="margin: 0; padding: 0; background-color: ${PAPER}; -webkit-text-size-adjust: 100%;">
-<table role="presentation" class="paper" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${PAPER}" style="background-color: ${PAPER}; border-collapse: collapse;">
-<tr><td align="center" style="padding: 28px 20px 40px 20px;">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width: 100%; max-width: 600px; border-collapse: collapse; font-family: ${FONT};">
-<tr><td style="padding: 0 0 24px 0;">
-<div class="muted" style="font-size: 13px; line-height: 18px; color: ${MUTED};">${escapeHtml(SITE_NAME)}</div>
-<div class="ink" style="font-size: 20px; line-height: 26px; font-weight: 600; color: ${INK}; margin-top: 2px;">${escapeHtml(longDate(report.date))}</div>
-</td></tr>
-<tr><td style="padding: 0 0 28px 0;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
+<body bgcolor="${PAGE}" style="margin: 0; padding: 0; background-color: ${PAGE}; -webkit-text-size-adjust: 100%;">
+<table ${TABLE} bgcolor="${PAGE}" style="background-color: ${PAGE}; border-collapse: collapse;">
+<tr><td align="center" style="padding: 20px 16px 28px 16px;">
+<table ${TABLE} style="width: 100%; max-width: 480px; border-collapse: collapse; font-family: ${FONT};">
+<tr><td style="padding: 0 0 12px 0;">
+<table ${TABLE} style="border-collapse: collapse;">
 <tr>
-${figureHtml(report.visitors, 'Visitors')}
-${figureHtml(report.pageviews, 'Pageviews')}
-${figureHtml(report.googleReferrals, 'From Google')}
+<td style="font-size: 15px; line-height: 20px; font-weight: 600; color: ${GREEN};">farmakeiotwra</td>
+<td align="right" style="font-size: 13px; line-height: 20px; color: ${MUTED}; ${NUMS} white-space: nowrap; text-align: right;">${escapeHtml(shortDate(report.date))}</td>
 </tr>
 </table>
 </td></tr>
-${alertsHtml(report.alerts)}
-${report.sections.map(sectionHtml).join('\n')}
-${blockHtml('Action taken', actions)}
+<tr><td>${tilesHtml(tilesOf(report))}</td></tr>
+${report.todo.length > 0 ? boxHtml(report.todo, TODO_BG, TODO_INK) : ''}
+${report.failed.length > 0 ? boxHtml(report.failed, TILE, MUTED) : ''}
+${listHtml('Top pages', pageRows(report))}
+${listHtml('Google search, 28 days', queryRows(report))}
+<tr><td style="padding: 14px 0 0 0;">
+<div class="plain" style="border-top: 1px solid ${RULE}; padding-top: 12px; ${SMALL} word-break: break-word;">${footer}</div>
+</td></tr>
 </table>
 </td></tr>
 </table>
@@ -415,55 +388,29 @@ ${blockHtml('Action taken', actions)}
 
 // Plain text
 
-function rowsText(rows: readonly ReportRow[]): string[] {
-  const labelWidth = Math.max(...rows.map((row) => row.label.length));
-  const valueWidth = Math.max(...rows.map((row) => row.value.length));
-  return rows.map((row) => {
-    const line = `${row.label.padEnd(labelWidth)}  ${row.value.padStart(valueWidth)}`;
-    return row.compare ? `${line}  (${row.compare})` : line;
-  });
-}
-
-function tableText(table: ReportTable): string[] {
-  const align = alignmentsOf(table);
-  const lines = [table.columns, ...table.rows];
-  const widths = table.columns.map((_, j) =>
-    Math.max(...lines.map((row) => (row[j] ?? '').length)),
-  );
-  return lines.map((row) =>
-    row
-      .map((cell, j) => {
-        const last = j === row.length - 1;
-        if (align[j] === 'right') return cell.padStart(widths[j] ?? 0);
-        return last ? cell : cell.padEnd(widths[j] ?? 0);
-      })
-      .join('  ')
-      .trimEnd(),
-  );
-}
-
-function sectionText(section: ReportSection): string[] {
-  const lines = [section.title];
-  if (section.note) lines.push(section.note);
-  if (section.failed !== undefined) return [...lines, `Not read: ${section.failed}`];
-  const rows = section.rows && section.rows.length > 0 ? rowsText(section.rows) : [];
-  const table = section.table ? tableText(section.table) : [];
-  if (rows.length === 0 && table.length === 0) return [...lines, 'None'];
-  return [...lines, ...rows, ...(rows.length > 0 && table.length > 0 ? [''] : []), ...table];
+function listText(label: string, rows: readonly ListRow[]): string[] {
+  if (rows.length === 0) return [label, 'None'];
+  const values = rows.map(([, value]) => formatNumber(value));
+  const nameWidth = Math.max(...rows.map(([name]) => name.length));
+  const valueWidth = Math.max(...values.map((value) => value.length));
+  return [
+    label,
+    ...rows.map(
+      ([name], i) => `${name.padEnd(nameWidth)}  ${(values[i] ?? '').padStart(valueWidth)}`,
+    ),
+  ];
 }
 
 export function renderText(report: DailyReport): string {
-  const blocks: string[][] = [
-    [`${SITE_NAME}, ${longDate(report.date)}`],
-    [
-      `Visitors     ${formatCount(report.visitors)}`,
-      `Pageviews    ${formatCount(report.pageviews)}`,
-      `From Google  ${formatCount(report.googleReferrals)}`,
-    ],
-  ];
-  if (report.alerts.length > 0) blocks.push(['Worth a look', ...report.alerts]);
-  blocks.push(...report.sections.map(sectionText));
-  blocks.push(['Action taken', ...(report.actions.length > 0 ? report.actions : ['None'])]);
+  const tiles = tilesOf(report).map((tile) =>
+    tile.line ? `${tile.label} ${tile.figure} (${tile.line})` : `${tile.label} ${tile.figure}`,
+  );
+  const blocks: string[][] = [[`farmakeiotwra  ${shortDate(report.date)}`], tiles];
+  if (report.todo.length > 0) blocks.push(report.todo);
+  if (report.failed.length > 0) blocks.push(report.failed);
+  blocks.push(listText('Top pages', pageRows(report)));
+  blocks.push(listText('Google search, 28 days', queryRows(report)));
+  blocks.push([report.actions.length > 0 ? report.actions.join('; ') : 'No action taken']);
   return `${blocks.map((block) => block.join('\n')).join('\n\n')}\n`;
 }
 
