@@ -32,6 +32,7 @@ const dutyHref = dutyIndexPath(locale);
   or a city's lists for the day. scripts/home-app.tsx replaces it with the map and the list. It
   is mounted from a bundled module script, not an Astro island, because islands emit inline
   scripts that the site's Content-Security-Policy (vercel.json, script-src 'self') forbids.
+  data-nosnippet: what the app shows is true only now, so search results use the description.
 -->
 <div
   id="app"
@@ -43,6 +44,7 @@ const dutyHref = dutyIndexPath(locale);
   data-area={area}
   data-title={title ?? d.title}
   data-text={JSON.stringify(app)}
+  data-nosnippet
 >
   {Astro.slots.has('default') ? (
     <slot />

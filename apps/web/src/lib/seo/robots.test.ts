@@ -26,8 +26,8 @@ describe('renderRobots', () => {
   const text = renderRobots('https://example.test');
   const rules = groups(text);
 
-  it('lets every other crawler read the pages, but not the API or the data files', () => {
-    expect(rules.get('*')).toEqual(['Allow: /', 'Disallow: /api/', 'Disallow: /data/']);
+  it('lets every other crawler read the pages and the data they load, but not the API', () => {
+    expect(rules.get('*')).toEqual(['Allow: /', 'Disallow: /api/']);
   });
 
   it('asks AI training and SEO crawlers to stay away', () => {

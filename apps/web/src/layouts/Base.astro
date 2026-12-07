@@ -9,6 +9,7 @@ import { APP_NAME, APP_SHORT_NAME, SITE_URL, THEME_COLORS } from '../config.ts';
 import { manifestPath } from '../lib/manifest.ts';
 import { alternatePaths, t } from '../i18n/index.ts';
 import type { RouteKey } from '../i18n/index.ts';
+import type { PageLink } from '../lib/seo/views.ts';
 import '../styles/fonts.css';
 import '../styles/global.css';
 
@@ -28,9 +29,19 @@ interface Props {
    * does not scroll and there is no page footer (the sheet carries a compact one).
    */
   app?: boolean;
+  /** A city's page: the footer links to the city's page for today (SiteFooter). */
+  today?: PageLink | undefined;
 }
 
-const { locale, route, title, description, alternates: pageAlternates, app = false } = Astro.props;
+const {
+  locale,
+  route,
+  title,
+  description,
+  alternates: pageAlternates,
+  app = false,
+  today,
+} = Astro.props;
 const d = t(locale);
 
 const site = Astro.site ?? new URL(SITE_URL);
@@ -115,7 +126,7 @@ const analytics = import.meta.env.PROD && process.env.VERCEL === '1';
     <main id="main" tabindex="-1">
       <slot />
     </main>
-    {!app && <SiteFooter locale={locale} />}
+    {!app && <SiteFooter locale={locale} today={today} />}
     <script>
       import '../scripts/boot.ts';
     </script>

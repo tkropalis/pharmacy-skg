@@ -15,7 +15,7 @@ const d = t(locale);
   sets html[data-stale] before the first paint when the data is older than 36 hours, so the
   banner is evaluated on the client at runtime and never shifts the layout.
 -->
-<div class="stale-banner" role="status">
+<div class="stale-banner" role="status" data-nosnippet>
   <div class="container">
     <div class="callout">
       <p>

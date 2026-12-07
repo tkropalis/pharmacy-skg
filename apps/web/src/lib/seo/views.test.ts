@@ -4,6 +4,7 @@ import { t } from '../../i18n/index.ts';
 import { realModel } from './test-data.ts';
 import {
   areaIndexProps,
+  cityTodayLink,
   areaPageProps,
   dutyIndexProps,
   dutyPageProps,
@@ -347,6 +348,23 @@ describe('dutyTodayPageProps', () => {
     expect(el?.breadcrumbs.map((c) => c.path)).toEqual(['/efimeries/', '/efimeries/thessaloniki/']);
     expect(el?.prev?.path).toBe('/efimeries/thessaloniki/2026-10-04/');
     expect(el?.next?.path).toBe('/efimeries/thessaloniki/2026-10-06/');
+  });
+});
+
+describe('cityTodayLink', () => {
+  it('links a city’s pages to its page for today, by name, in the page’s language', () => {
+    expect(cityTodayLink(model, 'el')).toEqual({
+      href: '/efimeries/thessaloniki/',
+      label: 'Εφημερίες σήμερα, Θεσσαλονίκη',
+    });
+    expect(cityTodayLink(model, 'en')).toEqual({
+      href: '/en/duty/thessaloniki/',
+      label: 'Duty lists today, Thessaloniki',
+    });
+  });
+
+  it('has nothing to link where the city publishes no duty list', () => {
+    expect(cityTodayLink({ ...model, publishedDates: [] }, 'el')).toBeNull();
   });
 });
 

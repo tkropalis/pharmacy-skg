@@ -121,7 +121,7 @@ const missing = new Intl.ListFormat(locale === 'en' ? 'en-GB' : 'el-GR', {
           </div>
           <p class="seo-now" data-now hidden>
             <span class="seo-mark" aria-hidden="true" set:html={pinSvg('duty', { size: 16 })} />
-            {seo.onDutyNow}
+            <span data-nosnippet>{seo.onDutyNow}</span>
           </p>
           {section.extraHours.map((extra) => (
             <p class="seo-meta">

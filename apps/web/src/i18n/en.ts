@@ -219,6 +219,7 @@ export const en: Dictionary = {
   seo: {
     weekdaysShort: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
     footerDuty: 'Duty lists by day',
+    footerToday: 'Duty lists today, {city}',
     footerArea: 'Pharmacies by area',
     todayBadge: 'Today',
     breadcrumbLabel: 'Breadcrumb',
