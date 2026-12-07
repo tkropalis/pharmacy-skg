@@ -198,6 +198,18 @@ export const appEl = {
     checkConnection: 'Ελέγξτε τη σύνδεση.',
     form: 'Αναφορά λάθους',
   },
+  /** The "Did this help?" bar (FeedbackBar.tsx, decision D33). */
+  feedback: {
+    question: 'Σας βοήθησε;',
+    up: 'Ναι, βοήθησε',
+    down: 'Όχι',
+    close: 'Κλείσιμο',
+    thanks: 'Ευχαριστούμε',
+    placeholder: 'Θέλετε να προσθέσετε κάτι; (προαιρετικό)',
+    send: 'Αποστολή',
+    sent: 'Στάλθηκε. Ευχαριστούμε.',
+    failed: 'Δεν στάλθηκε. Δοκιμάστε ξανά.',
+  },
   favourites: {
     empty: 'Κανένα αγαπημένο ακόμη.',
     /** The pharmacies the person opens most (counted on the device only). */

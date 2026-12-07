@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "keys": ["εφημερεύοντα φαρμακεία θεσσαλονίκη"],
+      "clicks": 120,
+      "impressions": 4000,
+      "ctr": 0.03,
+      "position": 4.2
+    },
+    {
+      "keys": ["φαρμακεία ανοιχτά τώρα"],
+      "clicks": 10,
+      "impressions": 9000,
+      "ctr": 0.0011,
+      "position": 12.5
+    },
+    {
+      "keys": ["φαρμακείο διανυκτερεύον"],
+      "clicks": 30,
+      "impressions": 2500,
+      "ctr": 0.012,
+      "position": 7.1
+    }
+  ],
+  "responseAggregationType": "byProperty"
+}

@@ -295,7 +295,9 @@ html:not([data-offline]) .offline-note {
   flex: 1 1 auto;
 }
 
-.update-dismiss {
+/* A 44px icon-only button on a floating notice: the update notice's close, the feedback bar's. */
+.update-dismiss,
+.icon-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -313,7 +315,8 @@ html:not([data-offline]) .offline-note {
   cursor: pointer;
 }
 
-.update-dismiss:hover {
+.update-dismiss:hover,
+.icon-button:hover {
   background: var(--border);
 }
 

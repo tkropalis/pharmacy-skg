@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-03T18:19:34.098Z"
+        "uploadedAt": "2026-12-06T22:50:21.344Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "ΕΘ. ΑΝΤΙΣΤΑΣΕΩΣ 146",
               "locality": "Αρτάκη",
               "phone": "2221042721"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221062843",
-              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
-              "address": "ΝΕΟΦΥΤΟΥ 48Β",
-              "locality": "Χαλκίδα",
-              "phone": "2221062843"
             }
           ]
         },
@@ -122,6 +102,26 @@
               "address": "Ι. ΚΟΤΣΙΚΑ 9",
               "locality": "Κάρυστος",
               "phone": "2224022217"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221062843",
+              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
+              "address": "ΝΕΟΦΥΤΟΥ 48Β",
+              "locality": "Χαλκίδα",
+              "phone": "2221062843"
             }
           ]
         },

@@ -1,0 +1,125 @@
+/*
+ * The "Did this help?" bar (FeedbackBar.tsx, decision D33). Loaded with the bar's own chunk, so
+ * no page pays for it until the bar appears. It floats at the bottom of the screen like the
+ * update notice and takes the same layer; while it shows, html.has-feedback-bar keeps its room
+ * (--feedback-space, measured), so the home sheet and the pages end above it.
+ */
+
+.feedback-region {
+  position: fixed;
+  inset-inline: max(0.75rem, var(--safe-l)) max(0.75rem, var(--safe-r));
+  bottom: calc(0.75rem + var(--safe-b));
+  z-index: 60;
+  max-width: 28rem;
+  margin-inline: auto;
+}
+
+.feedback-bar {
+  padding: 0.25rem 0.25rem 0.25rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  animation: toast-in var(--dur-3) var(--ease-out-expo) both;
+}
+
+.feedback-row {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  min-height: 2.75rem;
+}
+
+.feedback-question {
+  flex: 1 1 auto;
+  margin: 0;
+  font-weight: 650;
+}
+
+.feedback-bar:focus,
+.feedback-question:focus {
+  outline: none;
+}
+
+/* Grows from nothing to its height (the row details' technique, app.css). */
+.feedback-more {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--dur-3) var(--ease-out-expo);
+}
+
+.feedback-more[data-open] {
+  grid-template-rows: 1fr;
+}
+
+.feedback-form {
+  display: grid;
+  gap: 0.5rem;
+  min-height: 0;
+  overflow: hidden;
+  /* Room for the field's focus outline, which overflow would clip; the field lines up with the title. */
+  margin-inline-start: -0.25rem;
+  padding: 0.25rem 0.75rem 0.75rem 0.25rem;
+}
+
+.feedback-field {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--muted);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--fg);
+  /* 1rem, so iOS does not zoom into the field. */
+  font: inherit;
+  font-size: 1rem;
+  resize: none;
+}
+
+.feedback-field::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.feedback-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feedback-status {
+  flex: 1 1 auto;
+  margin: 0;
+  color: var(--danger-fg);
+  font-size: 0.875rem;
+}
+
+/* Room for the bar: the pages end above it, the home sheet lifts and is never taller than what is left. */
+html.has-feedback-bar body {
+  padding-bottom: var(--feedback-space, 6rem);
+}
+
+html.has-feedback-bar body.app {
+  padding-bottom: 0;
+}
+
+html.has-feedback-bar .sheet {
+  bottom: var(--feedback-space, 6rem);
+  max-height: calc(100% - var(--feedback-space, 6rem));
+  padding-bottom: 0;
+}
+
+/* From 900px the home list is a side panel: the bar floats over the map instead. */
+@media (min-width: 900px) {
+  body.app .feedback-region {
+    inset-inline-start: calc(26rem + 0.75rem);
+  }
+
+  html.has-feedback-bar .sheet {
+    bottom: 0;
+    max-height: none;
+    padding-bottom: var(--safe-b);
+  }
+}

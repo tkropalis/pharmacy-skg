@@ -7,9 +7,29 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:37:31.731Z"
+        "uploadedAt": "2026-12-05T22:44:59.178Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651040370",
+              "name": "ΣΕΚΚΑ ΑΛΕΞΑΝΔΡΑ – ΣΕΒΑΣΤΗ",
+              "address": "ΚΕΝΑΝ ΜΕΣΣΑΡΕ & ΕΥΡΙΠΙΔΗ ΓΩΝΙΑ",
+              "locality": "Ιωάννινα",
+              "phone": "2651040370"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -48,26 +68,6 @@
               "address": "ΓΡΗΓΟΡΙΟΥ ΣΑΚΚΑ 9",
               "locality": "Ιωάννινα",
               "phone": "2651030640"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651040370",
-              "name": "ΣΕΚΚΑ ΑΛΕΞΑΝΔΡΑ – ΣΕΒΑΣΤΗ",
-              "address": "ΚΕΝΑΝ ΜΕΣΣΑΡΕ & ΕΥΡΙΠΙΔΗ ΓΩΝΙΑ",
-              "locality": "Ιωάννινα",
-              "phone": "2651040370"
             }
           ]
         }

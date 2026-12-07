@@ -14,6 +14,7 @@ pnpm format         # Prettier --write
 pnpm test           # Vitest (colocated *.test.ts), from the repository root
 pnpm e2e            # build with a fixed date, then the Playwright tests (apps/web/README.md)
 pnpm --filter @pharmacy-skg/web build && pnpm --filter @pharmacy-skg/web preview   # look at the real build
+NODE_USE_ENV_PROXY=1 pnpm --filter @pharmacy-skg/report run search-console   # Search Console report (docs/daily-report.md)
 ```
 
 ## Conventions
@@ -41,7 +42,7 @@ The owner reviews the app on an iPhone; every change is judged on a phone first.
 
 ## Rules
 
-- **Vercel:** the owner manages the Vercel project. The Vercel connector may read it (usage, logs, firewall traffic); change settings only when the owner asks (the owner, 4 Dec 2026). Never print or decrypt environment values.
+- **Vercel:** the owner manages the Vercel project. The Vercel connector may read it (usage, logs, firewall traffic); change settings only when the owner asks (the owner, 4 Dec 2026). The daily report ([docs/daily-report.md](docs/daily-report.md)) reads Web Analytics, custom events and runtime errors through it and never writes. Never print or decrypt environment values.
 - **Public repo:** never commit secrets or personal data.
 - **Duty dates:** publish only officially published dates. A reconstructed rotation stays internal (decision D11).
 - **Neutrality:** no ads, rankings, promotions or medical claims. Always show how fresh the data is; credit every source on the about page.
@@ -60,6 +61,7 @@ The owner reviews the app on an iPhone; every change is judged on a phone first.
   - `www.efimeria.gr` (Achaia's duty site, one request a run) and `farmakeu.static.otenet.gr` (Corfu's, two at most), decision D28. The owner approved efimeria.gr on 2 Nov 2026 with our own User-Agent only: never one that looks like an AI crawler's (its robots.txt names them), and stop if they object. Corfu's server leaves out its intermediate certificate; `sources/lets-encrypt.ts` supplies it. `diavgeia.gov.gr` (the Region's extended-hours tables for Corfu, two requests a run, through the open-data API only: its robots.txt disallows `/doc/` and `luminapi/api/`).
   - `www.moh.gov.gr` (price bulletins) and `www.eof.gr` (shortage list), decision D24
   - `tiles.openfreemap.org`; for Overture refreshes, `overturemaps-us-west-2.s3.amazonaws.com`
+  - `oauth2.googleapis.com`, `searchconsole.googleapis.com` and `api.resend.com` (the daily report, decision D32; env `GSC_CREDENTIALS`, `GSC_SITE`, `RESEND_API_KEY`, `REPORT_EMAIL_TO`, `REPORT_EMAIL_FROM`). The Vercel project's production env holds the three Resend ones too, for `api/feedback.ts` (visitor comments emailed to the owner, decision D33)
   - `fsth.gr` and its subdomains answer automated clients with a Cloudflare challenge. Don't try to get past it.
   - `overpass-api.de` drops connections from cloud containers; the `overpass.kumi.systems` mirror works.
 - **Proxy:** in a cloud session, run Node scripts that fetch with `NODE_USE_ENV_PROXY=1` so `fetch` uses the HTTPS proxy. CI doesn't need it.

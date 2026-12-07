@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-04T09:04:32.588Z"
+        "uploadedAt": "2026-12-06T22:50:27.570Z"
       },
       "sections": [
         {
@@ -34,6 +34,26 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 85",
               "locality": "Διδυμότειχο",
               "phone": "2553024434"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30-08:00",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551024442",
+              "name": "ΓΚΟΤΣΙΔΗΣ ΧΡΗΣΤΟΣ-ΣΤΑΥΡΟΣ",
+              "address": "14ης Μαΐου 56 (παραπλεύρως ΕΦΚΑ)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551024442"
             }
           ]
         },
@@ -89,26 +109,6 @@
               "address": "Λ. Δημοκρατίας 217",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551028164"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:30-08:00",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551024442",
-              "name": "ΓΚΟΤΣΙΔΗΣ ΧΡΗΣΤΟΣ-ΣΤΑΥΡΟΣ",
-              "address": "14ης Μαΐου 56 (παραπλεύρως ΕΦΚΑ)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551024442"
             }
           ]
         }

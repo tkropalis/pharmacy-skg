@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-11-30T15:37:44.048Z"
+        "uploadedAt": "2026-12-04T23:20:09.491Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441020922",
-              "name": "ΡΩΤΣΙΑΜΗ-ΣΙΟΥΡΤΟΥ ΓΕΩΡΓΙΑ",
-              "address": "ΣΤΑΜΟΥΛΗ 3",
-              "locality": "Καρδίτσα",
-              "phone": "2441020922"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "ΥΨΗΛΑΝΤΟΥ 78",
               "locality": "Καρδίτσα",
               "phone": "2441077100"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441020922",
+              "name": "ΡΩΤΣΙΑΜΗ-ΣΙΟΥΡΤΟΥ ΓΕΩΡΓΙΑ",
+              "address": "ΣΤΑΜΟΥΛΗ 3",
+              "locality": "Καρδίτσα",
+              "phone": "2441020922"
             }
           ]
         }
