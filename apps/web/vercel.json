@@ -5,6 +5,7 @@
   "git": { "deploymentEnabled": { "master": true, "**": false } },
   "rewrites": [
     { "source": "/api/report/", "destination": "/api/report" },
+    { "source": "/api/feedback/", "destination": "/api/feedback" },
     { "source": "/api/cron/", "destination": "/api/cron" }
   ],
   "crons": [

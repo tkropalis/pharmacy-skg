@@ -13,7 +13,12 @@ import {
   faTriangleExclamation,
   faXmark,
 } from '@fortawesome/free-solid-svg-icons';
-import { faClock, faStar as faStarRegular } from '@fortawesome/free-regular-svg-icons';
+import {
+  faClock,
+  faStar as faStarRegular,
+  faThumbsDown,
+  faThumbsUp,
+} from '@fortawesome/free-regular-svg-icons';
 import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 
 /**
@@ -37,6 +42,8 @@ const ICONS = {
   search: faMagnifyingGlass,
   back: faArrowLeft,
   warning: faTriangleExclamation,
+  thumbsUp: faThumbsUp,
+  thumbsDown: faThumbsDown,
 } as const satisfies Record<string, IconDefinition>;
 
 export type IconName = keyof typeof ICONS;

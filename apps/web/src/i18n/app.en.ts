@@ -180,6 +180,17 @@ export const appEn: Dictionary['app'] = {
     checkConnection: 'Check your connection.',
     form: 'Report a mistake',
   },
+  feedback: {
+    question: 'Did this help?',
+    up: 'Yes, it helped',
+    down: 'No',
+    close: 'Close',
+    thanks: 'Thanks',
+    placeholder: 'Anything to add? (optional)',
+    send: 'Send',
+    sent: 'Sent. Thank you.',
+    failed: 'Not sent. Try again.',
+  },
   favourites: {
     empty: 'No favourites yet.',
     frequent: 'You open often',

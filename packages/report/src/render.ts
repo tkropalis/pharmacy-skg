@@ -38,6 +38,9 @@ export interface DailyReport {
   topPages: PageCount[];
   /** Search Console, last 28 days. */
   topQueries: QueryCount[];
+  /** Thumbs on the "Did this help?" bar yesterday (decision D33); 0 when none. */
+  feedbackUp: number;
+  feedbackDown: number;
   /** The sitemap resubmit or the pull request link. */
   actions: string[];
   /** "Search Console: <error line>" for each source that failed. */
@@ -146,6 +149,8 @@ export function parseDailyReport(value: unknown): DailyReport {
         impressions: countAt(query.impressions, `topQueries[${i}].impressions`),
       };
     }),
+    feedbackUp: countAt(report.feedbackUp, 'feedbackUp'),
+    feedbackDown: countAt(report.feedbackDown, 'feedbackDown'),
     actions: stringsAt(report.actions, 'actions'),
     failed: stringsAt(report.failed, 'failed'),
   };
@@ -343,6 +348,10 @@ const pageRows = (report: DailyReport): ListRow[] =>
   report.topPages.map((page) => [page.label, page.visitors]);
 const queryRows = (report: DailyReport): ListRow[] =>
   report.topQueries.map((query) => [query.query, query.impressions]);
+const feedbackRows = (report: DailyReport): ListRow[] => [
+  ['Helpful', report.feedbackUp],
+  ['Not helpful', report.feedbackDown],
+];
 
 export function renderHtml(report: DailyReport): string {
   const footer =
@@ -375,6 +384,7 @@ ${report.todo.length > 0 ? boxHtml(report.todo, TODO_BG, TODO_INK) : ''}
 ${report.failed.length > 0 ? boxHtml(report.failed, TILE, MUTED) : ''}
 ${listHtml('Top pages', pageRows(report))}
 ${listHtml('Google search, 28 days', queryRows(report))}
+${listHtml('Feedback', feedbackRows(report))}
 <tr><td style="padding: 14px 0 0 0;">
 <div class="plain" style="border-top: 1px solid ${RULE}; padding-top: 12px; ${SMALL} word-break: break-word;">${footer}</div>
 </td></tr>
@@ -410,6 +420,7 @@ export function renderText(report: DailyReport): string {
   if (report.failed.length > 0) blocks.push(report.failed);
   blocks.push(listText('Top pages', pageRows(report)));
   blocks.push(listText('Google search, 28 days', queryRows(report)));
+  blocks.push(listText('Feedback', feedbackRows(report)));
   blocks.push([report.actions.length > 0 ? report.actions.join('; ') : 'No action taken']);
   return `${blocks.map((block) => block.join('\n')).join('\n\n')}\n`;
 }

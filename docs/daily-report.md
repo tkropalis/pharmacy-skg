@@ -70,6 +70,7 @@ The subject is always `Farmakeiotwra - Daily Usage Report (DD/MM/YY)`, the repor
   "todo": ["Request indexing in Search Console: /efimeries/attiki/"],
   "topPages": [{ "label": "Dated duty pages", "visitors": 14 }],
   "topQueries": [{ "query": "φαρμακεια ανοιχτα τωρα", "impressions": 388 }],
+  "feedbackUp": 3, "feedbackDown": 1,
   "actions": ["Resubmitted /sitemap-index.xml"],
   "failed": []
 }
@@ -86,6 +87,7 @@ How to fill each field:
 - **`topPages`**: at most 3, by visitors, with routes mapped to plain names: `/` is "Home", `/efimeries/[city]/[date]` "Dated duty pages", `/efimeries/[city]` and `/perioxi/*` "City pages", `/farmakeio/[id]` "Pharmacy pages", anything under `/en/` "English pages". Add up the routes that share a name.
 - **`topQueries`**: at most 3 from `topQueries28`, with their impressions.
 - **`todo`**: one entry per fired alert, written as the thing to do, at most about 90 characters (120 is refused). For example "Request indexing in Search Console: /efimeries/thessaloniki/, /efimeries/attiki/" or "Google clicks 0 on 5 Dec (avg 0.3)". Countries, sitemaps, runtime errors and the Search Console clicks and impressions have no block of their own; when their alert fires, it goes here.
+- **`feedbackUp`, `feedbackDown`**: the thumbs on the "Did this help?" bar (decision D33): one `aggregate_events` call with `by: ["eventData/answer"]`, filtered to `eventName eq 'feedback'`, for yesterday's Athens bounds. `feedbackUp` is the `up` row, `feedbackDown` the `down` row; 0 when a row is missing. Comments never reach analytics; they go to the owner by email.
 - **`actions`**: the sitemap resubmit or the pull request link; `[]` when none.
 - **`failed`**: one line per source that failed, as `Search Console: <error line>` or `Vercel: <error line>`; `[]` when none. Still send the email with what was read.
 
@@ -93,6 +95,6 @@ Lists longer than the limits above are refused. Use plain words, no explanations
 
 ### What the email shows
 
-The name and the date; four tiles (Visitors with its average, Reached a pharmacy as directions plus calls, From Google with its average, Google indexed as indexed out of 5); the to-do box and the failed box when they have lines; Top pages; Google search, 28 days; and one footer line with the actions or "No action taken".
+The name and the date; four tiles (Visitors with its average, Reached a pharmacy as directions plus calls, From Google with its average, Google indexed as indexed out of 5); the to-do box and the failed box when they have lines; Top pages; Google search, 28 days; Feedback (Helpful and Not helpful, yesterday's thumbs); and one footer line with the actions or "No action taken".
 
 The session's final message is at most five lines, in plain words with no em dashes: visitors, Google referrals, Search Console clicks and impressions against the baseline, the alerts that fired, the action taken.
