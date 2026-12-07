@@ -42,7 +42,7 @@ The owner reviews the app on an iPhone; every change is judged on a phone first.
 
 ## Rules
 
-- **Vercel:** don't use the Vercel connector or MCP. One exception: the daily report ([docs/daily-report.md](docs/daily-report.md)) reads Web Analytics, custom events and runtime errors through it, read-only, and never writes. The owner manages the Vercel project.
+- **Vercel:** the owner manages the Vercel project. The Vercel connector may read it (usage, logs, firewall traffic); change settings only when the owner asks (the owner, 4 Dec 2026). The daily report ([docs/daily-report.md](docs/daily-report.md)) reads Web Analytics, custom events and runtime errors through it and never writes. Never print or decrypt environment values.
 - **Public repo:** never commit secrets or personal data.
 - **Duty dates:** publish only officially published dates. A reconstructed rotation stays internal (decision D11).
 - **Neutrality:** no ads, rankings, promotions or medical claims. Always show how fresh the data is; credit every source on the about page.
