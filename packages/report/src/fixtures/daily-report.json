@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "visitors": 35,
+  "visitorsAvg7": 26.4,
+  "pageviews": 61,
+  "directions": 6,
+  "calls": 4,
+  "openApp": 2,
+  "googleReferrals": 1,
+  "googleReferralsAvg7": 4.3,
+  "inspections": [
+    { "path": "/", "indexed": true },
+    { "path": "/efimeries/thessaloniki/", "indexed": false },
+    { "path": "/efimeries/attiki/", "indexed": false },
+    { "path": "/en/duty/thessaloniki/", "indexed": true },
+    { "path": "/en/duty/attiki/", "indexed": true }
+  ],
+  "todo": [
+    "Request indexing in Search Console: /efimeries/thessaloniki/, /efimeries/attiki/",
+    "Google clicks 0 on 4 Dec (avg 0.3)"
+  ],
+  "topPages": [
+    { "label": "Dated duty pages", "visitors": 14 },
+    { "label": "Home", "visitors": 11 },
+    { "label": "Pharmacy pages", "visitors": 6 }
+  ],
+  "topQueries": [
+    { "query": "εφημερευοντα φαρμακεια θεσσαλονικη σημερα ανοιχτα τωρα", "impressions": 640 },
+    { "query": "φαρμακεια ανοιχτα τωρα", "impressions": 388 },
+    { "query": "εφημερίες φαρμακείων ιωάννινα", "impressions": 191 }
+  ],
+  "actions": ["Resubmitted /sitemap-index.xml"],
+  "failed": []
+}
