@@ -157,6 +157,12 @@ export const en: Dictionary = {
         heading: 'Mistake reports',
         paragraphs: ['They are published on GitHub. Do not include personal information.'],
       },
+      {
+        heading: 'Your feedback',
+        paragraphs: [
+          'We count anonymously whether you answered yes or no to “Did this help?”. Anything you write there is emailed only to the site’s owner, with the page you were on, and is not published.',
+        ],
+      },
     ],
     contact: 'Questions?',
   },

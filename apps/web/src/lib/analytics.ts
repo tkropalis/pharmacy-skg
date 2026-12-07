@@ -31,6 +31,11 @@ export interface Events {
   share: { readonly pharmacy: string };
   'medicine-search': { readonly results: 'some' | 'none' };
   'medicine-opened': Readonly<Record<string, never>>;
+  /** A thumb on the "Did this help?" bar, and what brought the bar up. Never the comment. */
+  feedback: {
+    readonly answer: 'up' | 'down';
+    readonly from: 'timer' | 'call' | 'directions';
+  };
 }
 
 export type EventName = keyof Events;
@@ -122,15 +127,20 @@ export function eventForLink(link: LinkContext): LinkEvent | null {
  */
 export function setupLinkEvents(root: Document = document): void {
   root.addEventListener('click', (event) => {
-    const target = event.target instanceof Element ? event.target : null;
-    const link = target?.closest<HTMLAnchorElement>('a[href]');
-    if (!link) return;
-    const found = eventForLink({
-      href: link.href,
-      pharmacy: link.closest<HTMLElement>('[data-pharmacy-id]')?.dataset['pharmacyId'],
-      from: link.closest<HTMLElement>('[data-event-from]')?.dataset['eventFrom'],
-      event: link.dataset['event'],
-    });
+    const found = linkEventOfClick(event);
     if (found) track(found.name, found.data);
+  });
+}
+
+/** The event a click on a page stands for, from the link it landed on (null for none). */
+export function linkEventOfClick(event: Event): LinkEvent | null {
+  const target = event.target instanceof Element ? event.target : null;
+  const link = target?.closest<HTMLAnchorElement>('a[href]');
+  if (!link) return null;
+  return eventForLink({
+    href: link.href,
+    pharmacy: link.closest<HTMLElement>('[data-pharmacy-id]')?.dataset['pharmacyId'],
+    from: link.closest<HTMLElement>('[data-event-from]')?.dataset['eventFrom'],
+    event: link.dataset['event'],
   });
 }
