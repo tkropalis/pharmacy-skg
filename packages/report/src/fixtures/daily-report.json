@@ -29,8 +29,10 @@
     { "query": "φαρμακεια ανοιχτα τωρα", "impressions": 388 },
     { "query": "εφημερίες φαρμακείων ιωάννινα", "impressions": 191 }
   ],
+  "feedbackShown": 12,
   "feedbackUp": 3,
   "feedbackDown": 1,
+  "feedbackClosed": 5,
   "actions": ["Resubmitted /sitemap-index.xml"],
   "failed": []
 }

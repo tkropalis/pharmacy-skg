@@ -39,8 +39,10 @@ export interface DailyReport {
   /** Search Console, last 28 days. */
   topQueries: QueryCount[];
   /** Thumbs on the "Did this help?" bar yesterday (decision D33); 0 when none. */
+  feedbackShown: number;
   feedbackUp: number;
   feedbackDown: number;
+  feedbackClosed: number;
   /** The sitemap resubmit or the pull request link. */
   actions: string[];
   /** "Search Console: <error line>" for each source that failed. */
@@ -149,8 +151,10 @@ export function parseDailyReport(value: unknown): DailyReport {
         impressions: countAt(query.impressions, `topQueries[${i}].impressions`),
       };
     }),
+    feedbackShown: countAt(report.feedbackShown, 'feedbackShown'),
     feedbackUp: countAt(report.feedbackUp, 'feedbackUp'),
     feedbackDown: countAt(report.feedbackDown, 'feedbackDown'),
+    feedbackClosed: countAt(report.feedbackClosed, 'feedbackClosed'),
     actions: stringsAt(report.actions, 'actions'),
     failed: stringsAt(report.failed, 'failed'),
   };
@@ -348,9 +352,19 @@ const pageRows = (report: DailyReport): ListRow[] =>
   report.topPages.map((page) => [page.label, page.visitors]);
 const queryRows = (report: DailyReport): ListRow[] =>
   report.topQueries.map((query) => [query.query, query.impressions]);
+/** Shown but neither answered nor closed: the person left or scrolled on. */
+export const feedbackIgnored = (report: DailyReport): number =>
+  Math.max(
+    0,
+    report.feedbackShown - report.feedbackUp - report.feedbackDown - report.feedbackClosed,
+  );
+
 const feedbackRows = (report: DailyReport): ListRow[] => [
+  ['Shown', report.feedbackShown],
   ['Helpful', report.feedbackUp],
   ['Not helpful', report.feedbackDown],
+  ['Closed', report.feedbackClosed],
+  ['Ignored', feedbackIgnored(report)],
 ];
 
 export function renderHtml(report: DailyReport): string {

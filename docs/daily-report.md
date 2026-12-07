@@ -70,7 +70,7 @@ The subject is always `Farmakeiotwra - Daily Usage Report (DD/MM/YY)`, the repor
   "todo": ["Request indexing in Search Console: /efimeries/attiki/"],
   "topPages": [{ "label": "Dated duty pages", "visitors": 14 }],
   "topQueries": [{ "query": "φαρμακεια ανοιχτα τωρα", "impressions": 388 }],
-  "feedbackUp": 3, "feedbackDown": 1,
+  "feedbackShown": 12, "feedbackUp": 3, "feedbackDown": 1, "feedbackClosed": 5,
   "actions": ["Resubmitted /sitemap-index.xml"],
   "failed": []
 }
@@ -88,6 +88,7 @@ How to fill each field:
 - **`topQueries`**: at most 3 from `topQueries28`, with their impressions.
 - **`todo`**: one entry per fired alert, written as the thing to do, at most about 90 characters (120 is refused). For example "Request indexing in Search Console: /efimeries/thessaloniki/, /efimeries/attiki/" or "Google clicks 0 on 5 Dec (avg 0.3)". Countries, sitemaps, runtime errors and the Search Console clicks and impressions have no block of their own; when their alert fires, it goes here.
 - **`feedbackUp`, `feedbackDown`**: the thumbs on the "Did this help?" bar (decision D33): one `aggregate_events` call with `by: ["eventData/answer"]`, filtered to `eventName eq 'feedback'`, for yesterday's Athens bounds. `feedbackUp` is the `up` row, `feedbackDown` the `down` row; 0 when a row is missing. Comments never reach analytics; they go to the owner by email.
+- **`feedbackShown`, `feedbackClosed`**: `feedbackShown` is the count of `feedback-shown` events for yesterday; `feedbackClosed` is the `ask` row of `aggregate_events` with `by: ["eventData/stage"]` filtered to `eventName eq 'feedback-closed'` (a close before any thumb; closing the comment after a thumb is not counted here). 0 when missing. The email works out Ignored itself (shown minus thumbs minus closed).
 - **`actions`**: the sitemap resubmit or the pull request link; `[]` when none.
 - **`failed`**: one line per source that failed, as `Search Console: <error line>` or `Vercel: <error line>`; `[]` when none. Still send the email with what was read.
 
