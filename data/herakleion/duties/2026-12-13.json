@@ -7,9 +7,76 @@
       "name": "Ηράκλειο",
       "source": {
         "url": "https://herakleion.efhmeries.gr/",
-        "uploadedAt": "2026-12-07T15:33:13.326Z"
+        "uploadedAt": "2026-12-08T05:07:28.248Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 22:00 ΕΩΣ 08:30 ΠΡΩΙ",
+          "hours": {
+            "from": "22:00",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2897033333",
+              "name": "Σ.Φ. ΡΟΥΣΑΚΗ ΜΑΡ. - ΚΑΛΛΙΤΣΑΚΗΣ Γ. Ο.Ε.",
+              "address": "25ΗΣ ΜΑΡΤΙΟΥ",
+              "locality": "Μάλια",
+              "phone": "2897033333"
+            },
+            {
+              "pharmacyId": "2810239094",
+              "name": "ΣΑΡΙΔΑΚΗΣ ΜΙΧΑΗΛ",
+              "address": "ΠΑΤΕΛΑΡΟΥ 25 & ΑΤΣΙΠΑΔΩΝ ΠΑΡ. ΣΜΠΩΚΟΥ EKO ΜΑΣΤΑΜΠΑΣ",
+              "locality": "Ηράκλειο",
+              "phone": "2810239094"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "8:30 ΕΩΣ 8:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2810371551",
+              "name": "ΚΟΥΒΙΔΗ ΒΑΣΙΛΙΚΗ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 157",
+              "locality": "Γάζι",
+              "phone": "2810371551"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "8:00 ΕΩΣ 8:00 (23:00-08:00 ΚΑΤΟΠΙΝ ΤΗΛΕΦΩΝΗΜΑΤΟΣ)",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2891023381",
+              "name": "ΜΕΤΑΞΑΚΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 133 & ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ",
+              "locality": "Αρκαλοχώρι",
+              "phone": "2891023381"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "ΑΠΟ 08:30 ΕΩΣ 23:00",
@@ -114,46 +181,6 @@
           ]
         },
         {
-          "kind": "on-duty",
-          "heading": "8:30 ΕΩΣ 8:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:30",
-            "to": "08:30",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2810371551",
-              "name": "ΚΟΥΒΙΔΗ ΒΑΣΙΛΙΚΗ",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 157",
-              "locality": "Γάζι",
-              "phone": "2810371551"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "8:00 ΕΩΣ 8:00 (23:00-08:00 ΚΑΤΟΠΙΝ ΤΗΛΕΦΩΝΗΜΑΤΟΣ)",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2891023381",
-              "name": "ΜΕΤΑΞΑΚΗΣ ΓΕΩΡΓΙΟΣ",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 133 & ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ",
-              "locality": "Αρκαλοχώρι",
-              "phone": "2891023381"
-            }
-          ]
-        },
-        {
           "kind": "day",
           "heading": "ΑΠΟ 09:00 ΕΩΣ 19:00",
           "hours": {
@@ -170,33 +197,6 @@
               "address": "ΜΟΧΟΣ",
               "locality": "Σταλίδα, Μόχος, Γωνιές, Ποταμιές",
               "phone": "2897061301"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 22:00 ΕΩΣ 08:30 ΠΡΩΙ",
-          "hours": {
-            "from": "22:00",
-            "to": "08:30",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2897033333",
-              "name": "Σ.Φ. ΡΟΥΣΑΚΗ ΜΑΡ. - ΚΑΛΛΙΤΣΑΚΗΣ Γ. Ο.Ε.",
-              "address": "25ΗΣ ΜΑΡΤΙΟΥ",
-              "locality": "Μάλια",
-              "phone": "2897033333"
-            },
-            {
-              "pharmacyId": "2810239094",
-              "name": "ΣΑΡΙΔΑΚΗΣ ΜΙΧΑΗΛ",
-              "address": "ΠΑΤΕΛΑΡΟΥ 25 & ΑΤΣΙΠΑΔΩΝ ΠΑΡ. ΣΜΠΩΚΟΥ EKO ΜΑΣΤΑΜΠΑΣ",
-              "locality": "Ηράκλειο",
-              "phone": "2810239094"
             }
           ]
         }

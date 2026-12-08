@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-07T15:33:25.860Z"
+        "uploadedAt": "2026-12-08T05:07:40.548Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651034966",
-              "name": "Σ.Φ. ΦΙΛΙΟΣ ΙΩΑΝΝΗΣ - ΦΙΛΙΟΥ ΔΗΜΗΤΡΑ",
-              "address": "ΡΗΓΑ ΦΕΡΑΙΟΥ 5, ΑΝΕΞΑΡΤΗΣΙΑΣ",
-              "locality": "Ιωάννινα",
-              "phone": "2651034966"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΒΑΛΑΩΡΙΤΟΥ 33",
               "locality": "Ιωάννινα",
               "phone": "2651036976"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651034966",
+              "name": "Σ.Φ. ΦΙΛΙΟΣ ΙΩΑΝΝΗΣ - ΦΙΛΙΟΥ ΔΗΜΗΤΡΑ",
+              "address": "ΡΗΓΑ ΦΕΡΑΙΟΥ 5, ΑΝΕΞΑΡΤΗΣΙΑΣ",
+              "locality": "Ιωάννινα",
+              "phone": "2651034966"
             }
           ]
         }

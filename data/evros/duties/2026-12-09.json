@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-07T15:32:54.732Z"
+        "uploadedAt": "2026-12-08T05:07:09.784Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 85",
               "locality": "Διδυμότειχο",
               "phone": "2553024434"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:30-22:00",
-          "hours": {
-            "from": "14:30",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551028164",
-              "name": "ΦΡΑΝΤΖΙΔΗΣ ΧΡΗΣΤΟΣ",
-              "address": "Λ. Δημοκρατίας 217",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551028164"
             }
           ]
         },
@@ -109,6 +89,26 @@
               "address": "ΝΙΚΗΣ 33",
               "locality": "Τυχερό, Προβατώνας",
               "phone": "2554042020"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30-22:00",
+          "hours": {
+            "from": "14:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551028164",
+              "name": "ΦΡΑΝΤΖΙΔΗΣ ΧΡΗΣΤΟΣ",
+              "address": "Λ. Δημοκρατίας 217",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551028164"
             }
           ]
         }
