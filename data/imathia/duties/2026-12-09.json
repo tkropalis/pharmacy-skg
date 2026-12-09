@@ -7,16 +7,43 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-08T05:07:21.912Z"
+        "uploadedAt": "2026-12-09T17:59:54.909Z"
       },
       "sections": [
         {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331023023",
+              "name": "ΓΚΡΕΖΙΟΥ ΔΗΜΗΤΡΑ",
+              "address": "ΠΙΝΔΟΥ 11 - κάτω από τα αστικά",
+              "locality": "Βέροια",
+              "phone": "2331023023"
+            },
+            {
+              "pharmacyId": "2331073124",
+              "name": "ΣΙΜΟΥ ΜΙΜΙΚΑ",
+              "address": "ΚΑΠΠΟΥ 4 - πεζόδρομος αγοράς",
+              "locality": "Βέροια",
+              "phone": "2331073124"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "19:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "19:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
@@ -100,39 +127,12 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331023023",
-              "name": "ΓΚΡΕΖΙΟΥ ΔΗΜΗΤΡΑ",
-              "address": "ΠΙΝΔΟΥ 11 - κάτω από τα αστικά",
-              "locality": "Βέροια",
-              "phone": "2331023023"
-            },
-            {
-              "pharmacyId": "2331073124",
-              "name": "ΣΙΜΟΥ ΜΙΜΙΚΑ",
-              "address": "ΚΑΠΠΟΥ 4 - πεζόδρομος αγοράς",
-              "locality": "Βέροια",
-              "phone": "2331073124"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "19:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "19:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],

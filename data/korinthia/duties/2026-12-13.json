@@ -7,18 +7,37 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-12-08T05:08:05.374Z"
+        "uploadedAt": "2026-12-09T18:00:38.406Z"
       },
       "sections": [
         {
-          "kind": "overnight",
-          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
           "hours": {
-            "from": "22:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
           },
-          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741025806",
+              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
+              "address": "ΝΟΤΑΡΑ 78",
+              "locality": "Κόρινθος",
+              "phone": "2741025806"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 22:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
+          "hours": {
+            "from": "08:00",
+            "to": "22:00",
+            "toNextDay": false
+          },
           "extraHours": [],
           "notes": [],
           "entries": [
@@ -28,6 +47,48 @@
               "address": "ΒΡΑΧΑΤΙ",
               "locality": "Βραχάτι",
               "phone": "2741051751"
+            },
+            {
+              "pharmacyId": "2741049800",
+              "name": "ΚΑΞΗΡΑ ΑΘΗΝΑ",
+              "address": "ΕΟ ΙΣΘΜΟΥ ΑΡΧΑΙΑΣ ΕΠΙΔΑΥΡΟΥ",
+              "locality": "Ίσθμια",
+              "phone": "2741049800"
+            },
+            {
+              "pharmacyId": "2742034488",
+              "name": "ΣΠΥΡΟΠΟΥΛΟΥ ΤΣΕΡΩΝΗ ΚΑΤΕΡΙΝΑ",
+              "address": "ΒΕΛΟ",
+              "locality": "Βέλο",
+              "phone": "2742034488"
+            },
+            {
+              "pharmacyId": "2741033040",
+              "name": "ΤΣΟΛΚΑ ΕΥΑΓ. ΚΑΛΛΙΟΠΗ",
+              "address": "ΛΟΥΤΡΑ ΩΡ.ΕΛΕΝΗΣ",
+              "locality": "Λουτρά Ωραίας Ελένης",
+              "phone": "2741033040"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 22:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741062647",
+              "name": "ΚΟΝΤΟΥΛΗΣ ΙΩΑΝΝΗΣ και ΣΙΑ ΟΕ",
+              "address": "ΑΓ. ΘΕΟΔΩΡΟΙ",
+              "locality": "Άγιοι Θεόδωροι",
+              "phone": "2741062647"
             }
           ]
         },
@@ -142,21 +203,21 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
+          "heading": "08:00 ΕΩΣ 20:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
           "hours": {
             "from": "08:00",
-            "to": "21:00",
+            "to": "20:30",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2741025806",
-              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
-              "address": "ΝΟΤΑΡΑ 78",
-              "locality": "Κόρινθος",
-              "phone": "2741025806"
+              "pharmacyId": "2741088882",
+              "name": "ΔΕΛΛΗ ΣΤΑΥΡΟΥΛΑ ΚΑΙ ΣΙΑ Ο.Ε.",
+              "address": "ΑΣΣΟΣ",
+              "locality": "Άσσος",
+              "phone": "2741088882"
             }
           ]
         },
@@ -195,13 +256,14 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
+          "kind": "overnight",
+          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
           "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
+            "from": "22:00",
+            "to": "08:00",
+            "toNextDay": true
           },
+          "onCall": true,
           "extraHours": [],
           "notes": [],
           "entries": [
@@ -211,68 +273,6 @@
               "address": "ΒΡΑΧΑΤΙ",
               "locality": "Βραχάτι",
               "phone": "2741051751"
-            },
-            {
-              "pharmacyId": "2741049800",
-              "name": "ΚΑΞΗΡΑ ΑΘΗΝΑ",
-              "address": "ΕΟ ΙΣΘΜΟΥ ΑΡΧΑΙΑΣ ΕΠΙΔΑΥΡΟΥ",
-              "locality": "Ίσθμια",
-              "phone": "2741049800"
-            },
-            {
-              "pharmacyId": "2742034488",
-              "name": "ΣΠΥΡΟΠΟΥΛΟΥ ΤΣΕΡΩΝΗ ΚΑΤΕΡΙΝΑ",
-              "address": "ΒΕΛΟ",
-              "locality": "Βέλο",
-              "phone": "2742034488"
-            },
-            {
-              "pharmacyId": "2741033040",
-              "name": "ΤΣΟΛΚΑ ΕΥΑΓ. ΚΑΛΛΙΟΠΗ",
-              "address": "ΛΟΥΤΡΑ ΩΡ.ΕΛΕΝΗΣ",
-              "locality": "Λουτρά Ωραίας Ελένης",
-              "phone": "2741033040"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00*",
-          "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741062647",
-              "name": "ΚΟΝΤΟΥΛΗΣ ΙΩΑΝΝΗΣ και ΣΙΑ ΟΕ",
-              "address": "ΑΓ. ΘΕΟΔΩΡΟΙ",
-              "locality": "Άγιοι Θεόδωροι",
-              "phone": "2741062647"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741088882",
-              "name": "ΔΕΛΛΗ ΣΤΑΥΡΟΥΛΑ ΚΑΙ ΣΙΑ Ο.Ε.",
-              "address": "ΑΣΣΟΣ",
-              "locality": "Άσσος",
-              "phone": "2741088882"
             }
           ]
         },

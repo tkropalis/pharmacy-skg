@@ -46,7 +46,7 @@
     },
     {
       "id": "2661020970",
-      "name": "ΚΟΣΚΙΝΑΣ ΣΠΥΡΟΣ",
+      "name": "ΚΟΣΚΙΝΑΣ ΝΙΚΟΣ",
       "address": "ΙΟΥΛΙΑΣ ΑΝΔΡΕΑΔΗ 11 (ΠΛΑΤΥΤΕΡΑ)",
       "locality": "Κέρκυρα",
       "postcode": null,
@@ -57,7 +57,7 @@
         "ionian"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-02",
       "location": {
         "lat": 39.622091,
         "lon": 19.911732,
@@ -442,8 +442,8 @@
       "sources": [
         "farmakeu"
       ],
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.621692,
         "lon": 19.920105,
@@ -529,8 +529,8 @@
         "farmakeu",
         "ionian"
       ],
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.621512,
         "lon": 19.914473,
@@ -1302,7 +1302,7 @@
         "farmakeu"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.485759,
         "lon": 19.925582,
@@ -1569,17 +1569,18 @@
     },
     {
       "id": "2661099123",
-      "name": "ΜΠΛΙΑΝΤΣΗ ΕΛΕΝΗ - ΜΠΛΙΑΝΤΣΗΣ ΧΡΗΣΤΟΣ",
+      "name": "ΜΠΛΙΑΝΤΣΗΣ ΧΡΗΣΤΟΣ",
       "address": "ΚΟΝΤΟΚΑΛΙ",
       "locality": "Κοντόκαλι",
       "postcode": null,
       "phone": "2661099123",
       "groupId": "corfu",
       "sources": [
-        "farmakeu"
+        "farmakeu",
+        "ionian"
       ],
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.644574,
         "lon": 19.853075,
@@ -1621,7 +1622,7 @@
         "farmakeu"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.423719,
         "lon": 20.072083,
@@ -1684,7 +1685,7 @@
         "farmakeu"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 39.424107,
         "lon": 20.062832,
@@ -1791,7 +1792,7 @@
         "ionian"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 39.453991,
         "lon": 19.999237,
@@ -1876,7 +1877,7 @@
         "ionian"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.766641,
         "lon": 19.743047,
@@ -2091,7 +2092,7 @@
         "farmakeu"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-08",
       "location": {
         "lat": 39.721106,
         "lon": 19.724685,
@@ -2155,7 +2156,7 @@
         "ionian"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-09",
       "location": {
         "lat": 39.788665,
         "lon": 19.919637,
@@ -2246,27 +2247,6 @@
         "source": "overture",
         "precision": "exact",
         "ref": "1657535e-28b4-42e6-adf8-29a56edd8503"
-      }
-    },
-    {
-      "id": "x-2343cac3a2",
-      "name": "ΜΠΛΙΑΝΤΣΗΣ ΧΡΗΣΤΟΣ",
-      "address": "ΚΟΝΤΟΚΑΛΙ",
-      "locality": "Κοντόκαλι",
-      "postcode": null,
-      "phone": null,
-      "groupId": null,
-      "sources": [
-        "ionian"
-      ],
-      "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "location": {
-        "lat": 39.644574,
-        "lon": 19.853075,
-        "source": "nominatim",
-        "precision": "locality",
-        "ref": "Κοντόκαλι"
       }
     },
     {

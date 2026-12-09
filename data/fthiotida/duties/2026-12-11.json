@@ -7,9 +7,29 @@
       "name": "Φθιώτιδα",
       "source": {
         "url": "https://fthiotida.efhmeries.gr/",
-        "uploadedAt": "2026-12-08T05:09:19.226Z"
+        "uploadedAt": "2026-12-09T18:01:53.200Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:00",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231031381",
+              "name": "ΜΠΛΟΥΝΑ ΜΑΡΙΑ",
+              "address": "ΚΟΛΟΚΟΤΡΏΝΗ 16",
+              "locality": "Λαμία",
+              "phone": "2231031381"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -103,26 +123,6 @@
               "address": "ΚΡΙΚΟΥ 18",
               "locality": "Σπερχειάδα",
               "phone": "2236044188"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00",
-          "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231031381",
-              "name": "ΜΠΛΟΥΝΑ ΜΑΡΙΑ",
-              "address": "ΚΟΛΟΚΟΤΡΏΝΗ 16",
-              "locality": "Λαμία",
-              "phone": "2231031381"
             }
           ]
         },

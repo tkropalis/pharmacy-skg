@@ -163,29 +163,9 @@
       "name": "Λάρισα",
       "source": {
         "url": "https://larisa.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T01:54:02.231Z"
+        "uploadedAt": "2026-12-09T17:58:27.938Z"
       },
       "sections": [
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 23:00 ΕΩΣ 08:00",
-          "hours": {
-            "from": "23:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2410289611",
-              "name": "ΒΟΥΝΤΑ ΕΛΕΝΗ",
-              "address": "ΝΙΚΗΤΑΡΑ 33 (Πλησίον πρώην Υποθηκοφυλακείου)",
-              "locality": "Λάρισα",
-              "phone": "2410289611"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "ΑΠΟ 08:00 ΕΩΣ 23:00",
@@ -245,6 +225,26 @@
               "address": "ΚΥΠΡΟΥ 64",
               "locality": "Λάρισα",
               "phone": "2410549444"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 23:00 ΕΩΣ 08:00",
+          "hours": {
+            "from": "23:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2410289611",
+              "name": "ΒΟΥΝΤΑ ΕΛΕΝΗ",
+              "address": "ΝΙΚΗΤΑΡΑ 33 (Πλησίον πρώην Υποθηκοφυλακείου)",
+              "locality": "Λάρισα",
+              "phone": "2410289611"
             }
           ]
         }
