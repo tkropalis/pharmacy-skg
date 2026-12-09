@@ -118,7 +118,7 @@
         "iteq-xanthi"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-14",
       "location": {
         "lat": 41.1410894,
         "lon": 24.8957674,
@@ -391,7 +391,7 @@
         "iteq-xanthi"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-14",
       "location": {
         "lat": 41.1398831,
         "lon": 24.8881043,
@@ -417,6 +417,27 @@
         "lat": 41.1394278,
         "lon": 24.8817998,
         "ref": "https://xanthi.efhmeries.gr/Home/Details/3617",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2541029853",
+      "name": "ΤΖΙΒΑΝΟΠΟΥΛΟΥ ΠΑΝΑΓΙΩΤΑ",
+      "address": "ΜΙΑΟΥΛΗ 5",
+      "locality": "Ξάνθη",
+      "postcode": null,
+      "phone": "2541029853",
+      "groupId": "xanthi",
+      "sources": [
+        "iteq-xanthi"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "location": {
+        "lat": 41.1402926,
+        "lon": 24.8925736,
+        "ref": "https://xanthi.efhmeries.gr/Home/Details/3800",
         "source": "list",
         "precision": "exact"
       }

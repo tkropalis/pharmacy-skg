@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "groups": [
+    {
+      "id": "chania",
+      "name": "Χανιά",
+      "source": {
+        "url": "https://chania.efhmeries.gr/",
+        "uploadedAt": "2026-12-09T01:57:36.521Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821056265",
+              "name": "Σ.Φ. ΑΡΧΟΝΤΑΚΗΣ ΙΩΑΝΝΗΣ & ΑΡΧΟΝΤΑΚΗΣ ΓΕΩΡΓΙΟΣ/ΑRCΗΟΝΤΑΚΙS I.& G. O.E.",
+              "address": "ΚΙΣΣΑΜΟΥ 184/KISAMOU 184",
+              "locality": "Χανιά",
+              "phone": "2821056265"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:15",
+            "to": "08:15",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "6948462411",
+              "name": "ΔΑΜΟΡΑΚΗΣ ΕΥΤΥΧΗΣ/DΑΜΟRΑΚΙS EYTIXIS",
+              "address": "ΠΑΛΑΙΟΧΩΡΑ (ΣΤΟ ΚΕΝΤΡΟ ΤΗΣ ΠΑΛΑΙΟΧΩΡΑΣ)/ΡΑLΑΙΟΧΟRΑ",
+              "locality": "Δήμος Καντάνου-Σελίνου",
+              "phone": "6948462411"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821053565",
+              "name": "ΒΡΟΥΛΙΔΑΚΗ ΓΕΩΡΓΙΑ/VRΟULΙDΑΚΙ GEORGIA",
+              "address": "ΠΑΠΑΝΑΣΤΑΣΊΟΥ & ΕΜΜΑΝΟΥΉΛ ΜΟΥΝΤΆΚΗ (ΑΠΕΝΑΝΤΙ ΑΠΟ ΑΝΘΟΠΩΛΕΙΟ ΡΟΖ-ΜΩΒ)/ΡΑΡΑΝΑSΤΑSΙΟU & MOUNTAKI",
+              "locality": "Χανιά",
+              "phone": "2821053565"
+            },
+            {
+              "pharmacyId": "2821089222",
+              "name": "ΔΗΜΗΤΡΟΥΛΑΚΗΣ ΠΑΝΑΓΙΩΤΗΣ/DΙΜΙΤRΟULΑΚΙS PANAGIOTIS",
+              "address": "ΠΛ. ΜΑΡΙΔΑΚΗ & ΕΛΛΗΣ/ΡL.ΜΑRΙDΑΚΙ & ELLIS",
+              "locality": "Σούδα",
+              "phone": "2821089222"
+            },
+            {
+              "pharmacyId": "2821601496",
+              "name": "ΜΑΝΔΡΑΜΠΑΖΑΚΗ ΜΑΡΙΑ/ΜΑΝDRΑΜΒΑΖΑΚΙ MARY",
+              "address": "ΑΝ. ΓΟΓΟΝΗ 137/AN. GOGONI 137",
+              "locality": "Μουρνιές",
+              "phone": "2821601496"
+            },
+            {
+              "pharmacyId": "2821045481",
+              "name": "ΜΠΑΚΙΡΤΖΟΓΛΟΥ ΒΑΣΙΛΗΣ/ΒΑΚΙRΤΖΟGLΟU VASILIS",
+              "address": "ΜΑΚΡΥΣ ΤΟΙΧΟΣ 363/MAKRYS TOICHOS 363",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821045481"
+            },
+            {
+              "pharmacyId": "2821069791",
+              "name": "Σ.Φ. ΒΛΑΧΑΚΗ ΜΑΡΙΑ ΛΟΥΠΑΣΑΚΗΣ ΜΑΝΩΛΗΣ ΚΑΙ ΣΙΑ ΟΕ/VLΑCΗΑΚΙ M.-LOUPASAKIS M.",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 1 ΚΟΥΝΟΥΠΙΔΙΑΝΑ ΑΚΡΩΤΗΡΙΟΥ/ΑRΙSΤΟΤΕLΟUS 1-KOUNOUPIDIANA",
+              "locality": "Ακρωτήρι",
+              "phone": "2821069791"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:30 ΕΦΗΜΕΡΕΥΟΝ",
+          "hours": {
+            "from": "08:30",
+            "to": "22:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2822024080",
+              "name": "Σ.Φ. ΚΩΝΣΤΑΝΤΙΝΟΣ ΡΕΒΕΛΑΚΗΣ- ΙΩΑΝΝΗΣ ΡΕΒΕΛΑΚΗΣ Ο.Ε.",
+              "address": "ΟΜΟΓΕΝΩΝ ΑΜΕΡΙΚΗΣ 16/OMOGENON AMERIKIS 16",
+              "locality": "Δήμος Κισσάμου",
+              "phone": "2822024080"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

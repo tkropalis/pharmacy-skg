@@ -538,7 +538,7 @@
         "iteq-karditsa"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-14",
       "location": {
         "lat": 39.3663058,
         "lon": 21.9242796,
@@ -711,6 +711,27 @@
         "lat": 39.3657725,
         "lon": 21.9196242,
         "ref": "https://karditsa.efhmeries.gr/Home/Details/3783",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2441029892",
+      "name": "ΓΡΑΒΒΑΝΗ ΚΡΥΣΤΑΛΛΩ",
+      "address": "ΤΑΛΙΑΔΟΥΡΟΥ 3",
+      "locality": "Καρδίτσα",
+      "postcode": null,
+      "phone": "2441029892",
+      "groupId": "karditsa",
+      "sources": [
+        "iteq-karditsa"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "location": {
+        "lat": 39.3644491,
+        "lon": 21.9209726,
+        "ref": "https://karditsa.efhmeries.gr/Home/Details/3879",
         "source": "list",
         "precision": "exact"
       }

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "groups": [
+    {
+      "id": "evros",
+      "name": "Έβρος",
+      "source": {
+        "url": "https://evros.efhmeries.gr/",
+        "uploadedAt": "2026-12-09T01:55:17.300Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2553023544",
+              "name": "ΠΑΡΑΣΚΕΥΟΠΟΥΛΟΣ ΙΩΑΝΝΗΣ",
+              "address": "ΒΕΝΙΖΕΛΟΥ 101",
+              "locality": "Διδυμότειχο",
+              "phone": "2553023544"
+            },
+            {
+              "pharmacyId": "2552023926",
+              "name": "Σ.Φ. Σ. ΚΥΡΟΥΔΗ-Β. ΜΠΙΜΠΟΥΔΗ",
+              "address": "ΚΩΝ/ΠΟΛΕΩΣ 222",
+              "locality": "Ορεστιάδα",
+              "phone": "2552023926"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30-08:00",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551020667",
+              "name": "Σ.Φ. ΚΑΪΣΑΣ Γ.-ΚΑΪΣΑ Χ.",
+              "address": "14ης Μαΐου 88 (έναντι ΚΕΠ)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551020667"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2554022033",
+              "name": "ΚΥΡΙΑΚΟΥΔΗ ΑΝΝΑ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 157",
+              "locality": "Σουφλί",
+              "phone": "2554022033"
+            },
+            {
+              "pharmacyId": "2555022273",
+              "name": "ΜΠΟΥΡΟΥΛΙΤΗ ΑΝΑΣΤΑΣΙΑ",
+              "address": "ΔΗΜΟΚΡΙΤΟΥ 17",
+              "locality": "Φέρες",
+              "phone": "2555022273"
+            },
+            {
+              "pharmacyId": "2554042100",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛΕΜΑΧΟΣ",
+              "address": "ΠΡΟΒΑΤΩΝΑΣ",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042100"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30-22:00",
+          "hours": {
+            "from": "14:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551029082",
+              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
+              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551029082"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
