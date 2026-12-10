@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T18:00:13.711Z"
+        "uploadedAt": "2026-12-10T19:52:17.590Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651030356",
-              "name": "Σ.Φ. ΓΚΟΥΝΤΑ ΜΠΕΝΕΚΟΥ ΓΕΩΡΓΙΑ - ΓΕΙΤΟΝΑ ΠΑΥΛΙΝΑ",
-              "address": "ΚΑ' ΦΕΒΡΟΥΑΡΙΟΥ 169",
-              "locality": "Ιωάννινα",
-              "phone": "2651030356"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΑΓ. ΜΑΡΙΝΑΣ 5ΟΒ",
               "locality": "Ιωάννινα",
               "phone": "2651021808"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651030356",
+              "name": "Σ.Φ. ΓΚΟΥΝΤΑ ΜΠΕΝΕΚΟΥ ΓΕΩΡΓΙΑ - ΓΕΙΤΟΝΑ ΠΑΥΛΙΝΑ",
+              "address": "ΚΑ' ΦΕΒΡΟΥΑΡΙΟΥ 169",
+              "locality": "Ιωάννινα",
+              "phone": "2651030356"
             }
           ]
         }

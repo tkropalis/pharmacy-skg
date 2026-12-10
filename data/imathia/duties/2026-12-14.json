@@ -7,43 +7,16 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T17:59:54.909Z"
+        "uploadedAt": "2026-12-10T19:51:58.841Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331023200",
-              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
-              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
-              "locality": "Βέροια",
-              "phone": "2331023200"
-            },
-            {
-              "pharmacyId": "2331025669",
-              "name": "ΧΑΤΖΗΚΥΡΙΑΚΙΔΟΥ ΕΥΘΥΜΙΑ",
-              "address": "ΑΓ.ΔΗΜΗΤΡΙΟΥ 8 -στενό Ν. Δημαρχείου",
-              "locality": "Βέροια",
-              "phone": "2331025669"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "19:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "19:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
@@ -127,12 +100,39 @@
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331023200",
+              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
+              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
+              "locality": "Βέροια",
+              "phone": "2331023200"
+            },
+            {
+              "pharmacyId": "2331025669",
+              "name": "ΧΑΤΖΗΚΥΡΙΑΚΙΔΟΥ ΕΥΘΥΜΙΑ",
+              "address": "ΑΓ.ΔΗΜΗΤΡΙΟΥ 8 -στενό Ν. Δημαρχείου",
+              "locality": "Βέροια",
+              "phone": "2331025669"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "19:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "19:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],

@@ -7,29 +7,9 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T18:00:38.406Z"
+        "uploadedAt": "2026-12-10T19:52:44.229Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741025806",
-              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
-              "address": "ΝΟΤΑΡΑ 78",
-              "locality": "Κόρινθος",
-              "phone": "2741025806"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 22:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
@@ -203,21 +183,21 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
+          "heading": "08:00 ΕΩΣ 21:00",
           "hours": {
             "from": "08:00",
-            "to": "20:30",
+            "to": "21:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2741088882",
-              "name": "ΔΕΛΛΗ ΣΤΑΥΡΟΥΛΑ ΚΑΙ ΣΙΑ Ο.Ε.",
-              "address": "ΑΣΣΟΣ",
-              "locality": "Άσσος",
-              "phone": "2741088882"
+              "pharmacyId": "2741025806",
+              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
+              "address": "ΝΟΤΑΡΑ 78",
+              "locality": "Κόρινθος",
+              "phone": "2741025806"
             }
           ]
         },
@@ -273,6 +253,26 @@
               "address": "ΒΡΑΧΑΤΙ",
               "locality": "Βραχάτι",
               "phone": "2741051751"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741088882",
+              "name": "ΔΕΛΛΗ ΣΤΑΥΡΟΥΛΑ ΚΑΙ ΣΙΑ Ο.Ε.",
+              "address": "ΑΣΣΟΣ",
+              "locality": "Άσσος",
+              "phone": "2741088882"
             }
           ]
         },

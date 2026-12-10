@@ -7,29 +7,9 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T17:59:42.486Z"
+        "uploadedAt": "2026-12-10T19:51:45.932Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551400229",
-              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
-              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551400229"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "10:00-14:00 & 18:00-08:00",
@@ -129,6 +109,26 @@
               "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 158",
               "locality": "Σουφλί",
               "phone": "2554022232"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551400229",
+              "name": "Σ.Φ. ΓΟΥΣΗ Μ.Ε.-ΓΡΗΓΟΡΙΟΥ Σ.",
+              "address": "Εθν. Αντιστάσεως 146 (πλησίον S/M Μασούτη & AB)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551400229"
             }
           ]
         }

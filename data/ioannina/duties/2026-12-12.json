@@ -7,9 +7,29 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-09T18:00:13.711Z"
+        "uploadedAt": "2026-12-10T19:52:17.590Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651022329",
+              "name": "Σ.Φ. ΜΟΥΛΙΑ ΜΑΡΙΑ-ΒΕΡΓΩΝΗ ΒΙΚΤΩΡΙΑ",
+              "address": "ΒΗΛΑΡΑ 87 & ΒΟΡ.ΗΠΕΙΡΟΥ",
+              "locality": "Ιωάννινα",
+              "phone": "2651022329"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -48,26 +68,6 @@
               "address": "ΔΩΔΩΝΗΣ 52 & ΑΡΥΒΑ 1",
               "locality": "Ιωάννινα",
               "phone": "2651045996"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651022329",
-              "name": "Σ.Φ. ΜΟΥΛΙΑ ΜΑΡΙΑ-ΒΕΡΓΩΝΗ ΒΙΚΤΩΡΙΑ",
-              "address": "ΒΗΛΑΡΑ 87 & ΒΟΡ.ΗΠΕΙΡΟΥ",
-              "locality": "Ιωάννινα",
-              "phone": "2651022329"
             }
           ]
         }

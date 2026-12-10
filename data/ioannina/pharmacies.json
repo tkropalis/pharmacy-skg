@@ -307,7 +307,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-16",
       "location": {
         "lat": 39.6669537,
         "lon": 20.85152,
@@ -1315,7 +1315,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-16",
       "location": {
         "lat": 39.660488,
         "lon": 20.8490362,
@@ -1425,6 +1425,27 @@
         "lat": 39.6588612,
         "lon": 20.8511128,
         "ref": "https://ioannina.efhmeries.gr/Home/Details/5010",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2651064250",
+      "name": "ΔΟΥΒΑΝΑΣ ΠΑΥΛΟΣ",
+      "address": "ΑΒΕΡΩΦ 36Β",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651064250",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "location": {
+        "lat": 39.6688399,
+        "lon": 20.8566657,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5205",
         "source": "list",
         "precision": "exact"
       }
@@ -1693,7 +1714,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-16",
       "location": {
         "lat": 39.6671373,
         "lon": 20.8498576,
