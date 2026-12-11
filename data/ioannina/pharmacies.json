@@ -380,6 +380,27 @@
       }
     },
     {
+      "id": "2651025041",
+      "name": "ΤΖΙΜΑ ΔΗΜΗΤΡΑ",
+      "address": "ΜΑΡ. ΚΟΤΟΠΟΥΛΗ 53",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651025041",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "location": {
+        "lat": 39.6777868,
+        "lon": 20.8382555,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5210",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2651025155",
       "name": "Σ.Φ. ΚΩΝΣΤΑΝΤΑΚΟΠΟΥΛΟΥ ΜΑΡΙΑ - ΜΠΑΡΜΠΟΥΤΗΣ ΓΕΩΡΓΙΟΣ",
       "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΗΣ 19, ΚΑΡΔΑΜΙΤΣΙΑ",
@@ -1042,7 +1063,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 39.6650203,
         "lon": 20.857249,

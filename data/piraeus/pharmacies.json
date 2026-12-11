@@ -1042,7 +1042,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.941318,
         "lon": 23.649927,
@@ -1147,7 +1147,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.944514,
         "lon": 23.648805,
@@ -1399,7 +1399,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.939237,
         "lon": 23.6439104,
@@ -2890,7 +2890,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.966813,
         "lon": 23.564991,
@@ -3373,7 +3373,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9345501,
         "lon": 23.6418414,
@@ -4633,7 +4633,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9657301,
         "lon": 23.5053622,
@@ -5452,7 +5452,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.954931,
         "lon": 23.660487,
@@ -5589,7 +5589,7 @@
     },
     {
       "id": "2104901367",
-      "name": "Σ/Φ ΜΑΡΤΙΚΑ Θ.-ΑΣΛΑΝΗ Π. ΚΑΙ ΣΙΑ ΟΕ",
+      "name": "Σ/Φ ΜΑΡΤΙΚΑ Θ.-ΜΠΑΡΤΖΩΚΑ Ι. ΚΑΙ ΣΙΑ ΟΕ",
       "address": "Λ.ΣΑΛΑΜΙΝΟΣ 20",
       "locality": "Κερατσίνι",
       "postcode": null,
@@ -5599,7 +5599,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.964083,
         "lon": 23.631087,
@@ -6145,11 +6145,32 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.974263,
         "lon": 23.640235,
         "ref": "https://piraeus.efhmeries.gr/Home/Details/39838",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2104918498",
+      "name": "ΛΙΝΤΖΕΡΗΣ Γ. ΑΝΤΩΝΙΟΣ",
+      "address": "25ΗΣ ΜΑΡΤΙΟΥ 64 (ΕΝΑΝΤΙ S.M. ΒΑΣΙΛΟΠΟΥΛΟΣ, ΠΛΗΣΙΟΝ ΕΚΚΛΗΣΙΑΣ ΑΓ. ΑΝΑΡΓΥΡΩΝ)",
+      "locality": "Πειραιάς",
+      "postcode": null,
+      "phone": "2104918498",
+      "groupId": "piraeus",
+      "sources": [
+        "iteq-piraeus"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "location": {
+        "lat": 37.9611324,
+        "lon": 23.6494512,
+        "ref": "https://piraeus.efhmeries.gr/Home/Details/40711",
         "source": "list",
         "precision": "exact"
       }
@@ -7216,7 +7237,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9777514,
         "lon": 23.6502343,
@@ -7699,7 +7720,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.997175,
         "lon": 23.641922,
@@ -7930,7 +7951,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.983095,
         "lon": 23.656993,
@@ -8245,7 +8266,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9588949,
         "lon": 23.6944082,
@@ -8434,7 +8455,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9690615,
         "lon": 23.6513285,
@@ -8455,7 +8476,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9673727,
         "lon": 23.4806053,
@@ -8476,7 +8497,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.9479377,
         "lon": 23.6573504,
@@ -8665,7 +8686,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.975022,
         "lon": 23.625893,
@@ -8875,7 +8896,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-04",
       "location": {
         "lat": 37.9701772,
         "lon": 23.6218675,
@@ -8938,7 +8959,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.497224,
         "lon": 23.445792,
@@ -8959,7 +8980,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.49674,
         "lon": 23.44842,
@@ -8980,7 +9001,7 @@
         "iteq-piraeus"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-17",
       "location": {
         "lat": 37.496382,
         "lon": 23.448271,

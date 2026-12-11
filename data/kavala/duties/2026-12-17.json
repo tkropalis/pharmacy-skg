@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "groups": [
+    {
+      "id": "kavala",
+      "name": "Καβάλα",
+      "source": {
+        "url": "https://kavala.efhmeries.gr/",
+        "uploadedAt": "2026-12-11T21:00:40.780Z"
+      },
+      "sections": [
+        {
+          "kind": "overnight",
+          "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2510227683",
+              "name": "ΖΑΝΝΑΣ ΖΗΣΗΣ",
+              "address": "ΔΑΓΚΛΗ 30",
+              "locality": "Καβάλα",
+              "phone": "2510227683"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2510242540",
+              "name": "ΘΕΟΛΟΓΙΤΗΣ ΧΑΡΑΛΑΜΠΟΣ-ΧΡΗΣΤΟΣ",
+              "address": "ΕΥΞ.ΠΟΝΤΟΥ 29",
+              "locality": "Καβάλα",
+              "phone": "2510242540"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:51:45.932Z"
+        "uploadedAt": "2026-12-11T21:00:03.000Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "25ΗΣ ΜΑΪΟΥ 131",
               "locality": "Διδυμότειχο",
               "phone": "2553025115"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:30-22:00",
-          "hours": {
-            "from": "14:30",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551029367",
-              "name": "ΗΛΙΑΚΗ ΕΥΑΓΓΕΛΙΑ",
-              "address": "Βιζβίζη 7",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551029367"
             }
           ]
         },
@@ -109,6 +89,26 @@
               "address": "ΠΡΟΒΑΤΩΝΑΣ",
               "locality": "Τυχερό, Προβατώνας",
               "phone": "2554042100"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30-22:00",
+          "hours": {
+            "from": "14:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551029367",
+              "name": "ΗΛΙΑΚΗ ΕΥΑΓΓΕΛΙΑ",
+              "address": "Βιζβίζη 7",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551029367"
             }
           ]
         }

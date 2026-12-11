@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "groups": [
+    {
+      "id": "ioannina",
+      "name": "Ιωάννινα",
+      "source": {
+        "url": "https://ioannina.efhmeries.gr/",
+        "uploadedAt": "2026-12-11T21:00:33.530Z"
+      },
+      "sections": [
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651025041",
+              "name": "ΤΖΙΜΑ ΔΗΜΗΤΡΑ",
+              "address": "ΜΑΡ. ΚΟΤΟΠΟΥΛΗ 53",
+              "locality": "Ιωάννινα",
+              "phone": "2651025041"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651035586",
+              "name": "ΜΠΟΥΚΟΣ ΖΗΣΗΣ-ΑΘΑΝΑΣΙΟΣ",
+              "address": "ΑΓ.ΜΑΡΙΝΑΣ 64",
+              "locality": "Ιωάννινα",
+              "phone": "2651035586"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "groups": [
+    {
+      "id": "imathia",
+      "name": "Ημαθία",
+      "source": {
+        "url": "https://imathia.efhmeries.gr/",
+        "uploadedAt": "2026-12-11T21:00:15.376Z"
+      },
+      "sections": [
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331024534",
+              "name": "ΚΟΡΔΑΤΟΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΠΛΑΤΆΝΩΝ 1",
+              "locality": "Βέροια",
+              "phone": "2331024534"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2333023362",
+              "name": "ΚΕΜΠΑΠΙΔΟΥ ΙΩΑΝ. ΓΑΡΥΦΑΛΙΑ",
+              "address": "Δ.ΒΕΤΣΟΠΟΥΛΟΥ 45",
+              "locality": "Αλεξάνδρεια",
+              "phone": "2333023362"
+            },
+            {
+              "pharmacyId": "2332027000",
+              "name": "Σ.Φ. ΜΑΝΤΣΟΥ ΜΑΓΔ.-ΔΕΣΠ. Ο.Ε.",
+              "address": "ΠΛΑΤΕΙΑ ΚΑΡΑΤΑΣΟΥ 1",
+              "locality": "Νάουσα",
+              "phone": "2332027000"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00* Κυριακές & Αργίες 9:00-13:00",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331041833",
+              "name": "ΜΠΟΥΡΑΣ Δ. ΧΡΥΣΟΣΤΟΜΟΣ",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 180-ΜΑΚΡΟΧΩΡΙ",
+              "locality": "Μακροχώρι",
+              "phone": "2331041833"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 08:00* Κυριακές & Αργίες 9:00-13:00",
+          "hours": {
+            "from": "09:00",
+            "to": "13:00",
+            "toNextDay": false
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331041833",
+              "name": "ΜΠΟΥΡΑΣ Δ. ΧΡΥΣΟΣΤΟΜΟΣ",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 180-ΜΑΚΡΟΧΩΡΙ",
+              "locality": "Μακροχώρι",
+              "phone": "2331041833"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331064102",
+              "name": "ΒΕΧΤΣΑΛΗ ΔΗΜΗΤΡΑ",
+              "address": "ΕΜΜ. ΠΑΠΑ 19 ΚΑΙ ΜΟΡΑΒΑ - έναντι ΙΚΑ",
+              "locality": "Βέροια",
+              "phone": "2331064102"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
