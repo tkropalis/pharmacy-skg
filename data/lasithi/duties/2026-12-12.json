@@ -7,7 +7,7 @@
       "name": "Λασίθι",
       "source": {
         "url": "https://lasithi.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T13:39:18.475Z"
+        "uploadedAt": "2026-12-12T19:46:51.728Z"
       },
       "sections": [
         {
@@ -29,18 +29,18 @@
               "phone": "2843024416"
             },
             {
-              "pharmacyId": "2841024654",
-              "name": "Σ.Φ. ΠΕΝΙΔΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ ΚΑΙ ΔΗΜΗΤΡΙΟΣ Ο.Ε.",
-              "address": "ΑΝΔΡΕΑ ΠΑΠΑΝΔΡΕΟΥ 1 / 1, ANDREA PAPANDREOU STR.",
-              "locality": "Άγιος Νικόλαος",
-              "phone": "2841024654"
-            },
-            {
               "pharmacyId": "2842025544",
               "name": "ΣΗΦΑΚΗΣ Γ. ΙΩΑΝΝΗΣ",
               "address": "ΚΑΛΗΜΕΡΑΚΗ 11 / 11, KALIMERAKI STR.",
               "locality": "Ιεράπετρα",
               "phone": "2842025544"
+            },
+            {
+              "pharmacyId": "2841024654",
+              "name": "ΦΑΡΜΑΚΕΙΟ ΠΕΝΙΔΗΣ ΔΗΜΗΤΡΙΟΣ Ε.Ε.",
+              "address": "ΑΝΔΡΕΑ ΠΑΠΑΝΔΡΕΟΥ 1 / 1, ANDREA PAPANDREOU STR.",
+              "locality": "Άγιος Νικόλαος",
+              "phone": "2841024654"
             }
           ]
         },

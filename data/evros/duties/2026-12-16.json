@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-12T10:36:04.953Z"
+        "uploadedAt": "2026-12-12T19:45:43.877Z"
       },
       "sections": [
         {
@@ -34,41 +34,6 @@
               "address": "25ΗΣ ΜΑΪΟΥ 131",
               "locality": "Διδυμότειχο",
               "phone": "2553025115"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00-08:00*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2555022229",
-              "name": "ΗΛΙΑΚΗ ΒΑΣΙΛΙΚΗ",
-              "address": "ΠΛΑΣΤΗΡΑ 3",
-              "locality": "Φέρες",
-              "phone": "2555022229"
-            },
-            {
-              "pharmacyId": "2554024303",
-              "name": "ΡΟΚΚΑ ΘΕΟΔΩΡΑ",
-              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 88",
-              "locality": "Σουφλί",
-              "phone": "2554024303"
-            },
-            {
-              "pharmacyId": "2554042100",
-              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛΕΜΑΧΟΣ",
-              "address": "ΠΡΟΒΑΤΩΝΑΣ",
-              "locality": "Τυχερό, Προβατώνας",
-              "phone": "2554042100"
             }
           ]
         },
@@ -109,6 +74,41 @@
               "address": "Ελ. Βενιζέλου 46 (όπισθεν Δημαρχείου)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551027077"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2555022229",
+              "name": "ΗΛΙΑΚΗ ΒΑΣΙΛΙΚΗ",
+              "address": "ΠΛΑΣΤΗΡΑ 3",
+              "locality": "Φέρες",
+              "phone": "2555022229"
+            },
+            {
+              "pharmacyId": "2554024303",
+              "name": "ΡΟΚΚΑ ΘΕΟΔΩΡΑ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 88",
+              "locality": "Σουφλί",
+              "phone": "2554024303"
+            },
+            {
+              "pharmacyId": "2554042100",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛΕΜΑΧΟΣ",
+              "address": "ΠΡΟΒΑΤΩΝΑΣ",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042100"
             }
           ]
         }

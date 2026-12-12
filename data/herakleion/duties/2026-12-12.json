@@ -7,7 +7,7 @@
       "name": "Ηράκλειο",
       "source": {
         "url": "https://herakleion.efhmeries.gr/",
-        "uploadedAt": "2026-12-12T10:36:23.473Z"
+        "uploadedAt": "2026-12-12T19:46:02.112Z"
       },
       "sections": [
         {
@@ -134,26 +134,6 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "ΑΠΟ 09:00 ΕΩΣ 19:00",
-          "hours": {
-            "from": "09:00",
-            "to": "19:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2897061301",
-              "name": "Σ.Φ. ΑΛΕΞΗ ΑΠΟΣΤΟΛΗ - ΑΛΕΞΗ ΙΩΑΝΝΗ Ο.Ε.",
-              "address": "ΜΟΧΟΣ",
-              "locality": "Σταλίδα, Μόχος, Γωνιές, Ποταμιές",
-              "phone": "2897061301"
-            }
-          ]
-        },
-        {
           "kind": "on-duty",
           "heading": "8:30 ΕΩΣ 8:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
@@ -197,6 +177,26 @@
               "address": "ΛΕΩΦΟΡΟΣ ΠΑΝΑΣΤΑΣΙΟΥ 211",
               "locality": "Ηράκλειο",
               "phone": "2810281647"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 09:00 ΕΩΣ 19:00",
+          "hours": {
+            "from": "09:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2897061301",
+              "name": "Σ.Φ. ΑΛΕΞΗ ΑΠΟΣΤΟΛΗ - ΑΛΕΞΗ ΙΩΑΝΝΗ Ο.Ε.",
+              "address": "ΜΟΧΟΣ",
+              "locality": "Σταλίδα, Μόχος, Γωνιές, Ποταμιές",
+              "phone": "2897061301"
             }
           ]
         }
