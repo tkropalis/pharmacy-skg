@@ -7,9 +7,29 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:53:34.515Z"
+        "uploadedAt": "2026-12-12T10:37:49.893Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351028018",
+              "name": "Σ.Φ. ΒΑΦΟΠΟΥΛΟΣ ΚΛΕΟΒΟΥΛΟΣ-ΒΑΦΟΠΟΥΛΟΥ ΠΟΛΥΞΕΝΗ",
+              "address": "16ΗΣ ΟΚΤΩΒΡΙΟΥ 2",
+              "locality": "Κατερίνη",
+              "phone": "2351028018"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -123,26 +143,6 @@
               "address": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ 102",
               "locality": "Λιτόχωρο",
               "phone": "2352021095"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351028018",
-              "name": "Σ.Φ. ΒΑΦΟΠΟΥΛΟΣ ΚΛΕΟΒΟΥΛΟΣ-ΒΑΦΟΠΟΥΛΟΥ ΠΟΛΥΞΕΝΗ",
-              "address": "16ΗΣ ΟΚΤΩΒΡΙΟΥ 2",
-              "locality": "Κατερίνη",
-              "phone": "2351028018"
             }
           ]
         }

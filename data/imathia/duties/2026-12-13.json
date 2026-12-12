@@ -7,26 +7,26 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:51:58.841Z"
+        "uploadedAt": "2026-12-12T10:36:17.463Z"
       },
       "sections": [
         {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:30",
           "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2331073324",
-              "name": "ΑΝΑΣΤΑΣΙΟΥ ΣΟΦΙΑ & ΣΙΑ Ο.Ε.",
-              "address": "ΠΙΕΡΙΩΝ 7 (απέναντι από βενζινάδικο Γαλάνη)",
+              "pharmacyId": "2331023200",
+              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
+              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
               "locality": "Βέροια",
-              "phone": "2331073324"
+              "phone": "2331023200"
             }
           ]
         },
@@ -101,26 +101,6 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:30",
-          "hours": {
-            "from": "08:00",
-            "to": "14:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331023200",
-              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
-              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
-              "locality": "Βέροια",
-              "phone": "2331023200"
-            }
-          ]
-        },
-        {
-          "kind": "day",
           "heading": "14:30 ΕΩΣ 21:00",
           "hours": {
             "from": "14:30",
@@ -146,6 +126,26 @@
             "from": "19:00",
             "to": "21:00",
             "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331073324",
+              "name": "ΑΝΑΣΤΑΣΙΟΥ ΣΟΦΙΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΠΙΕΡΙΩΝ 7 (απέναντι από βενζινάδικο Γαλάνη)",
+              "locality": "Βέροια",
+              "phone": "2331073324"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],

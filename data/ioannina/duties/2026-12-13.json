@@ -7,9 +7,36 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:52:17.590Z"
+        "uploadedAt": "2026-12-12T10:36:35.666Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651020977",
+              "name": "ΓΟΥΛΑΣ ΑΘΑΝΑΣΙΟΣ",
+              "address": "28ης ΟΚΤΩΒΡΙΟΥ 8Β",
+              "locality": "Ιωάννινα",
+              "phone": "2651020977"
+            },
+            {
+              "pharmacyId": "2651072127",
+              "name": "ΜΑΝΤΕΛΟΣ ΓΕΩΡΓΙΟΣ",
+              "address": "Π. ΜΕΛΑ 26",
+              "locality": "Ιωάννινα",
+              "phone": "2651072127"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 14:30& 18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,33 +74,6 @@
               "address": "ΠΛ. ΠΑΡΓΗΣ 3",
               "locality": "Ιωάννινα",
               "phone": "2651023212"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651020977",
-              "name": "ΓΟΥΛΑΣ ΑΘΑΝΑΣΙΟΣ",
-              "address": "28ης ΟΚΤΩΒΡΙΟΥ 8Β",
-              "locality": "Ιωάννινα",
-              "phone": "2651020977"
-            },
-            {
-              "pharmacyId": "2651072127",
-              "name": "ΜΑΝΤΕΛΟΣ ΓΕΩΡΓΙΟΣ",
-              "address": "Π. ΜΕΛΑ 26",
-              "locality": "Ιωάννινα",
-              "phone": "2651072127"
             }
           ]
         }

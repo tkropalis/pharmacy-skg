@@ -7,29 +7,9 @@
       "name": "Θεσπρωτία",
       "source": {
         "url": "https://thesprotia.efhmeries.gr/",
-        "uploadedAt": "2026-12-06T13:38:34.709Z"
+        "uploadedAt": "2026-12-12T10:36:29.793Z"
       },
       "sections": [
-        {
-          "kind": "on-duty",
-          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2665025059",
-              "name": "ΧΟΥΛΙΑΡΑ ΒΑΙΑ ΒΑΝΕΣΑ",
-              "address": "ΚΥΠΡΟΥ 156",
-              "locality": "Ηγουμενίτσα",
-              "phone": "2665025059"
-            }
-          ]
-        },
         {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 15:00",
@@ -54,6 +34,26 @@
               "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΕΩΣ 50",
               "locality": "Ηγουμενίτσα",
               "phone": "2665024540"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2665025059",
+              "name": "ΧΟΥΛΙΑΡΑ ΒΑΙΑ ΒΑΝΕΣΑ",
+              "address": "ΚΥΠΡΟΥ 156",
+              "locality": "Ηγουμενίτσα",
+              "phone": "2665025059"
             }
           ]
         }

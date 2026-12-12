@@ -7,26 +7,9 @@
       "name": "Σάμος",
       "source": {
         "url": "https://samos.efhmeries.gr/",
-        "uploadedAt": "2026-12-11T21:02:01.880Z"
+        "uploadedAt": "2026-12-12T10:38:02.409Z"
       },
       "sections": [
-        {
-          "kind": "on-duty",
-          "heading": "ΕΦΗΜΕΡΕΥΕΙ*",
-          "hours": null,
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2273023929",
-              "name": "ΦΙΛΙΑΚΟΣ ΕΜΜΑΝΟΥΗΛ",
-              "address": "ΠΑΝΑΓΙΑ",
-              "locality": "Άνω Βαθύ",
-              "phone": "2273023929"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "9 ΠΡΩΙ - 1:30 ΜΕΣΗΜΕΡΙ & 5:30 ΑΠΟΓΕΥΜΑ - 10 ΒΡΑΔΥ",
@@ -104,6 +87,23 @@
               "address": "Θ. ΣΟΦΟΥΛΗ 107",
               "locality": "Βαθύ",
               "phone": "2273023686"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΕΦΗΜΕΡΕΥΕΙ*",
+          "hours": null,
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2273023929",
+              "name": "ΦΙΛΙΑΚΟΣ ΕΜΜΑΝΟΥΗΛ",
+              "address": "ΠΑΝΑΓΙΑ",
+              "locality": "Άνω Βαθύ",
+              "phone": "2273023929"
             }
           ]
         }

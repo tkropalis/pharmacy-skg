@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:52:31.468Z"
+        "uploadedAt": "2026-12-12T10:36:48.146Z"
       },
       "sections": [
-        {
-          "kind": "on-duty",
-          "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441029411",
-              "name": "ΓΚΟΛΙΑ ΑΝΔΡΟΝΙΚΗ",
-              "address": "ΔΙΑΚΟΥ 15",
-              "locality": "Καρδίτσα",
-              "phone": "2441029411"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -47,6 +27,26 @@
               "address": "ΧΑΡΙΤΟΥ 6",
               "locality": "Καρδίτσα",
               "phone": "2441070500"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441029411",
+              "name": "ΓΚΟΛΙΑ ΑΝΔΡΟΝΙΚΗ",
+              "address": "ΔΙΑΚΟΥ 15",
+              "locality": "Καρδίτσα",
+              "phone": "2441029411"
             }
           ]
         }

@@ -1325,7 +1325,12 @@
       ],
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-02",
-      "location": null
+      "location": {
+        "lat": 39.462348,
+        "lon": 19.920782,
+        "source": "override",
+        "precision": "exact"
+      }
     },
     {
       "id": "2661080619",

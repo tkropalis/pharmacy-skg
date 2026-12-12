@@ -7,117 +7,9 @@
       "name": "Πειραιάς",
       "source": {
         "url": "https://piraeus.efhmeries.gr/",
-        "uploadedAt": "2026-12-11T21:01:36.159Z"
+        "uploadedAt": "2026-12-12T10:37:37.454Z"
       },
       "sections": [
-        {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2104286408",
-              "name": "ΜΑΖΗΣ - ΚΟΥΡΑΚΟΣ ΜΑΡΙΟΣ Ε.Ε.",
-              "address": "ΗΡ. ΠΟΛΥΤΕΧΝΕΙΟΥ 69-71",
-              "locality": "Πειραιάς",
-              "phone": "2104286408"
-            },
-            {
-              "pharmacyId": "2104906355",
-              "name": "ΠΑΠΑΣΠΥΡΟΠΟΥΛΟΥ -ΚΟΡΙΖΗ ΕΛΕΝΗ",
-              "address": "ΠΡΟΥΣΣΗΣ 15",
-              "locality": "Νίκαια",
-              "phone": "2104906355"
-            },
-            {
-              "pharmacyId": "2104613006",
-              "name": "ΦΩΤΕΙΝΙΑΣ Φ. ΙΩΑΝΝΗΣ",
-              "address": "ΑΙΤΩΛΙΚΟΥ 94",
-              "locality": "Πειραιάς, Αγία Σοφία",
-              "phone": "2104613006"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2104286408",
-              "name": "ΜΑΖΗΣ - ΚΟΥΡΑΚΟΣ ΜΑΡΙΟΣ Ε.Ε.",
-              "address": "ΗΡ. ΠΟΛΥΤΕΧΝΕΙΟΥ 69-71",
-              "locality": "Πειραιάς",
-              "phone": "2104286408"
-            },
-            {
-              "pharmacyId": "2104906355",
-              "name": "ΠΑΠΑΣΠΥΡΟΠΟΥΛΟΥ -ΚΟΡΙΖΗ ΕΛΕΝΗ",
-              "address": "ΠΡΟΥΣΣΗΣ 15",
-              "locality": "Νίκαια",
-              "phone": "2104906355"
-            },
-            {
-              "pharmacyId": "2104613006",
-              "name": "ΦΩΤΕΙΝΙΑΣ Φ. ΙΩΑΝΝΗΣ",
-              "address": "ΑΙΤΩΛΙΚΟΥ 94",
-              "locality": "Πειραιάς, Αγία Σοφία",
-              "phone": "2104613006"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2104655462",
-              "name": "ΣΟΥΡΕΛΗ ΠΟΛΥΞΕΝΗ Ε.Ε.",
-              "address": "ΛΕΩΦ. ΦΑΝΕΡΩΜΕΝΗΣ 116",
-              "locality": "Σαλαμίνα",
-              "phone": "2104655462"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2298043473",
-              "name": "ΖΩΓΡΑΦΟΥ ΣΟΦΙΑ",
-              "address": "25ης ΜΑΡΤΙΟΥ",
-              "locality": "Γαλατάς",
-              "phone": "2298043473"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 20:00",
@@ -340,6 +232,74 @@
           ]
         },
         {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2104286408",
+              "name": "ΜΑΖΗΣ - ΚΟΥΡΑΚΟΣ ΜΑΡΙΟΣ Ε.Ε.",
+              "address": "ΗΡ. ΠΟΛΥΤΕΧΝΕΙΟΥ 69-71",
+              "locality": "Πειραιάς",
+              "phone": "2104286408"
+            },
+            {
+              "pharmacyId": "2104906355",
+              "name": "ΠΑΠΑΣΠΥΡΟΠΟΥΛΟΥ -ΚΟΡΙΖΗ ΕΛΕΝΗ",
+              "address": "ΠΡΟΥΣΣΗΣ 15",
+              "locality": "Νίκαια",
+              "phone": "2104906355"
+            },
+            {
+              "pharmacyId": "2104613006",
+              "name": "ΦΩΤΕΙΝΙΑΣ Φ. ΙΩΑΝΝΗΣ",
+              "address": "ΑΙΤΩΛΙΚΟΥ 94",
+              "locality": "Πειραιάς, Αγία Σοφία",
+              "phone": "2104613006"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2104286408",
+              "name": "ΜΑΖΗΣ - ΚΟΥΡΑΚΟΣ ΜΑΡΙΟΣ Ε.Ε.",
+              "address": "ΗΡ. ΠΟΛΥΤΕΧΝΕΙΟΥ 69-71",
+              "locality": "Πειραιάς",
+              "phone": "2104286408"
+            },
+            {
+              "pharmacyId": "2104906355",
+              "name": "ΠΑΠΑΣΠΥΡΟΠΟΥΛΟΥ -ΚΟΡΙΖΗ ΕΛΕΝΗ",
+              "address": "ΠΡΟΥΣΣΗΣ 15",
+              "locality": "Νίκαια",
+              "phone": "2104906355"
+            },
+            {
+              "pharmacyId": "2104613006",
+              "name": "ΦΩΤΕΙΝΙΑΣ Φ. ΙΩΑΝΝΗΣ",
+              "address": "ΑΙΤΩΛΙΚΟΥ 94",
+              "locality": "Πειραιάς, Αγία Σοφία",
+              "phone": "2104613006"
+            }
+          ]
+        },
+        {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 17:00",
           "hours": {
@@ -376,6 +336,46 @@
               "address": "Μ.ΑΛΕΞΑΝΔΡΟΥ 36",
               "locality": "Πέραμα",
               "phone": "2104415526"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2298043473",
+              "name": "ΖΩΓΡΑΦΟΥ ΣΟΦΙΑ",
+              "address": "25ης ΜΑΡΤΙΟΥ",
+              "locality": "Γαλατάς",
+              "phone": "2298043473"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2104655462",
+              "name": "ΣΟΥΡΕΛΗ ΠΟΛΥΞΕΝΗ Ε.Ε.",
+              "address": "ΛΕΩΦ. ΦΑΝΕΡΩΜΕΝΗΣ 116",
+              "locality": "Σαλαμίνα",
+              "phone": "2104655462"
             }
           ]
         }

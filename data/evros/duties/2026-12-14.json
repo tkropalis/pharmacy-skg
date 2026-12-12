@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-11T21:00:03.000Z"
+        "uploadedAt": "2026-12-12T10:36:04.953Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "ΚΩΝ/ΠΟΛΕΩΣ 222",
               "locality": "Ορεστιάδα",
               "phone": "2552023926"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:30-08:00",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551020667",
-              "name": "Σ.Φ. ΚΑΪΣΑΣ Γ.-ΚΑΪΣΑ Χ.",
-              "address": "14ης Μαΐου 88 (έναντι ΚΕΠ)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551020667"
             }
           ]
         },
@@ -109,6 +89,26 @@
               "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551029082"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30-08:00",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551020667",
+              "name": "Σ.Φ. ΚΑΪΣΑΣ Γ.-ΚΑΪΣΑ Χ.",
+              "address": "14ης Μαΐου 88 (έναντι ΚΕΠ)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551020667"
             }
           ]
         }

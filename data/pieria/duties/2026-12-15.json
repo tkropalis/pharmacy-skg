@@ -7,9 +7,29 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-10T19:53:34.515Z"
+        "uploadedAt": "2026-12-12T10:37:49.893Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351021522",
+              "name": "ΠΑΠΑΜΑΝΟΣ ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 1",
+              "locality": "Κατερίνη",
+              "phone": "2351021522"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -123,26 +143,6 @@
               "address": "ΣΑΡΑΝΤΑΠΟΡΟΥ 19",
               "locality": "Κατερίνη",
               "phone": "2351038927"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351021522",
-              "name": "ΠΑΠΑΜΑΝΟΣ ΔΗΜΗΤΡΙΟΣ",
-              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 1",
-              "locality": "Κατερίνη",
-              "phone": "2351021522"
             }
           ]
         }
