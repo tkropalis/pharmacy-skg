@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "groups": [
+    {
+      "id": "pella",
+      "name": "Πέλλα",
+      "source": {
+        "url": "https://pella.efhmeries.gr/",
+        "uploadedAt": "2026-12-13T19:13:44.455Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2381089588",
+              "name": "ΓΩΝΙΑΔΗ ΛΙΑΝΑ",
+              "address": "24ΗΣ ΙΟΥΛΙΟΥ 8-10",
+              "locality": "Σκύδρα",
+              "phone": "2381089588"
+            },
+            {
+              "pharmacyId": "2382020039",
+              "name": "ΠΑΚΟΥ ΑΝΑΣΤΑΣΙΑ",
+              "address": "ΔΗΜ. ΣΤΑΜΚΟΥ 21 & ΒΕΛΙΚΑ ΡΩΜΑ",
+              "locality": "Γιαννιτσά",
+              "phone": "2382020039"
+            },
+            {
+              "pharmacyId": "2381022623",
+              "name": "Σ.Φ. ΙΟΡΔΑΝΑ ΓΡΟΠΑΛΗ - ΑΙΚΑΤΕΡΙΝΗ ΚΟΥΚΟΥ",
+              "address": "Ρ. ΦΕΡΑΙΟΥ 2 - ΕΝΑΝΤΙ ΙΚΑ",
+              "locality": "Έδεσσα",
+              "phone": "2381022623"
+            },
+            {
+              "pharmacyId": "2384024298",
+              "name": "Σ.Φ. ΧΡΗΣΤΟΥ ΠΕΛΑΓΙΑ - ΣΑΡΗΓΚΙΟΛΗΣ ΟΡΕΣΤΗΣ",
+              "address": "ΛΟΧ. ΠΑΣΣΙΑ 26 & ΑΘΑΝ. ΔΙΑΚΟΥ",
+              "locality": "Αριδαία",
+              "phone": "2384024298"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382062010",
+              "name": "ΧΥΤΑ ΕΛΕΝΗ",
+              "address": "ΑΙΣΧΥΛΟΥ 19",
+              "locality": "Κρύα Βρύση",
+              "phone": "2382062010"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382023881",
+              "name": "ΣΙΓΚΟΥΔΗ ΑΙΚΑΤΕΡΙΝΗ",
+              "address": "ΖΑΜΙΔΗ 3 (ΟΠΙΣΘΕΝ GOODY'S)",
+              "locality": "Γιαννιτσά",
+              "phone": "2382023881"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

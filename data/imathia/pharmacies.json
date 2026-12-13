@@ -34,7 +34,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.5266563,
         "lon": 22.2028619,
@@ -76,7 +76,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.5258661,
         "lon": 22.2040558,
@@ -632,6 +632,27 @@
       }
     },
     {
+      "id": "2331063102",
+      "name": "ΜΑΤΑΤΗ Β. ΓΡΑΜΜΑΤΙΚΗ",
+      "address": "ΚΑΡΑΚΩΣΤΗ 18 - μπροστά από πιάτσα ταξί",
+      "locality": "Βέροια",
+      "postcode": null,
+      "phone": "2331063102",
+      "groupId": "imathia",
+      "sources": [
+        "iteq-imathia"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "location": {
+        "lat": 40.5245628,
+        "lon": 22.205267,
+        "ref": "https://imathia.efhmeries.gr/Home/Details/6414",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2331063620",
       "name": "ΧΑΤΖΗΓΕΩΡΓΙΟΥ ΑΝΔ. ΓΕΩΡΓΙΟΣ",
       "address": "ΤΡΕΜΠΕΣΙΝΑΣ 6 - ΚΤΕΛ - ΑΣΤΙΚΑ",
@@ -706,7 +727,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.5280736,
         "lon": 22.2032728,
@@ -874,7 +895,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.5290665,
         "lon": 22.2045841,
@@ -916,7 +937,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.5506235,
         "lon": 22.248685,
@@ -1000,7 +1021,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.6290406,
         "lon": 22.0685666,
@@ -1273,7 +1294,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.6308901,
         "lon": 22.0682212,
@@ -1546,7 +1567,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.6287193,
         "lon": 22.4338333,
@@ -1609,7 +1630,7 @@
         "iteq-imathia"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 40.6229662,
         "lon": 22.4436822,
