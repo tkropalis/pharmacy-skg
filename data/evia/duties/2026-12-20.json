@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "groups": [
+    {
+      "id": "evia",
+      "name": "Εύβοια",
+      "source": {
+        "url": "https://evia.efhmeries.gr/",
+        "uploadedAt": "2026-12-14T21:00:58.926Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2229062585",
+              "name": "ΜΙΧΟΣ ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΦΙΛ. ΜΕΝΕΔΗΜΟΥ 36",
+              "locality": "Ερέτρια",
+              "phone": "2229062585"
+            },
+            {
+              "pharmacyId": "2224023855",
+              "name": "ΣΙΑΣΑΚΟΣ ΕΛΕΥΘΕΡΙΟΣ",
+              "address": "ΣΑΧΤΟΥΡΗ 124",
+              "locality": "Κάρυστος",
+              "phone": "2224023855"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221088061",
+              "name": "Σ.Φ. ΡΗΓΑΣ ΧΡΗΣΤΟΣ ΡΗΓΑ ΣΩΤΗΡΙΑ ΟΕ",
+              "address": "ΑΝΑΠΑΥΣΕΩΣ 30",
+              "locality": "Χαλκίδα",
+              "phone": "2221088061"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221088061",
+              "name": "Σ.Φ. ΡΗΓΑΣ ΧΡΗΣΤΟΣ ΡΗΓΑ ΣΩΤΗΡΙΑ ΟΕ",
+              "address": "ΑΝΑΠΑΥΣΕΩΣ 30",
+              "locality": "Χαλκίδα",
+              "phone": "2221088061"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221042444",
+              "name": "ΣΠΑΝΟΥ ΔΕΣΠΟΙΝΑ",
+              "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ 66",
+              "locality": "Αρτάκη",
+              "phone": "2221042444"
+            },
+            {
+              "pharmacyId": "2226069398",
+              "name": "ΦΑΡΑΝΤΟΥ ΦΛΩΡΑ",
+              "address": "ΙΣΤΑΙΑ",
+              "locality": "Ιστιαία",
+              "phone": "2226069398"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221082202",
+              "name": "ΒΑΘΗΣ ΕΥΑΓΓΕΛΟΣ",
+              "address": "ΦΑΒΙΕΡΟΥ 40 ΠΡΩΝ ΚΤΕΛ",
+              "locality": "Χαλκίδα",
+              "phone": "2221082202"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221029600",
+              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
+              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
+              "locality": "Χαλκίδα",
+              "phone": "2221029600"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221029600",
+              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
+              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
+              "locality": "Χαλκίδα",
+              "phone": "2221029600"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -7,9 +7,49 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-13T19:14:22.290Z"
+        "uploadedAt": "2026-12-14T21:03:23.566Z"
       },
       "sections": [
+        {
+          "kind": "saturday-extra",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821072156",
+              "name": "ΑΝΑΣΤΑΣΑΚΗΣ ΘΡΑΣΥΒΟΥΛΟΣ/ΑΝΑSΤΑSΑΚΙS THRASIVOULOS",
+              "address": "ΑΝΔΡΈΑ ΠΑΠΑΝΔΡΈΟΥ 47 Γ / ANDREA PAPANDREOU 47",
+              "locality": "Χανιά",
+              "phone": "2821072156"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821072156",
+              "name": "ΑΝΑΣΤΑΣΑΚΗΣ ΘΡΑΣΥΒΟΥΛΟΣ/ΑΝΑSΤΑSΑΚΙS THRASIVOULOS",
+              "address": "ΑΝΔΡΈΑ ΠΑΠΑΝΔΡΈΟΥ 47 Γ / ANDREA PAPANDREOU 47",
+              "locality": "Χανιά",
+              "phone": "2821072156"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
@@ -28,6 +68,54 @@
               "address": "ΠΑΛΑΙΟΧΩΡΑ (ΣΤΟ ΚΕΝΤΡΟ ΤΗΣ ΠΑΛΑΙΟΧΩΡΑΣ)/ΡΑLΑΙΟΧΟRΑ",
               "locality": "Δήμος Καντάνου-Σελίνου",
               "phone": "6948462411"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821086400",
+              "name": "ΑΔΟΝΤΑΚΗ ΕΛΕΝΗ/ΑDΟΝΤΑΚΙ HELEN",
+              "address": "ΑΓΙΟΥ ΕΛΕΥΘΕΡΙΟΥ 25,ΜΟΥΡΝΙΕΣ/ΑGΙΟU ELEFTHERIOU 25-MOURNIES",
+              "locality": "Μουρνιές",
+              "phone": "2821086400"
+            },
+            {
+              "pharmacyId": "2821601000",
+              "name": "ΒΑΜΒΟΥΚΑΣ ΤΑΣΟΣ/VΑΜVΟUΚΑS TASOS",
+              "address": "ΑΚΡΩΤΗΡΙΟΥ 57, ΕΝΑΝΤΙ ΠΡΑΤ. ΚΑΥΣΙΜΩΝ ΕΚΟ (ΒΛΗΤΕΣ)/ΑΚRΟΤΙRΙΟU 57/VLYTES",
+              "locality": "Σούδα",
+              "phone": "2821601000"
+            },
+            {
+              "pharmacyId": "2821031430",
+              "name": "ΚΥΡΙΑΚΑΚΗ ΕΛΕΝΗ/ΚΥRΙΑΚΑΚΙ HELEN",
+              "address": "ΜΑΚΡΥΣ ΤΟΙΧΟΣ (ΠΛΗΣΙΟΝ ΙΕΡΟΥ ΝΑΟΥ ΑΓΙΟΥ ΠΑΝΤΕΛΕΗΜΟΝΟΣ)/ΜΑΚRΥS TOICHOS",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821031430"
+            },
+            {
+              "pharmacyId": "2821069539",
+              "name": "ΜΟΝΟΤΡΑΚΗ ΓΕΩΡΓΙΑ/ΜΟΝΟΤRΑΚΙ GEORGIA",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ & ΚΟΡΑΗ ΚΟΥΝΟΥΠΙΔΙΑΝΑ ΑΚΡΩΤΗΡΙΟΥ/ΑRΙSΤΟΤΕLΟUS & KORAI",
+              "locality": "Ακρωτήρι",
+              "phone": "2821069539"
+            },
+            {
+              "pharmacyId": "2821097367",
+              "name": "ΣΟΛΙΔΑΚΗ ΕΛΕΝΗ / SOLIDAKI ELENI",
+              "address": "ΣΤΡ.ΤΖΑΝΑΚΑΚΗ 58-60/TZANAKAKI 58-60",
+              "locality": "Χανιά",
+              "phone": "2821097367"
             }
           ]
         },

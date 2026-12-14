@@ -7,9 +7,29 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-12T10:38:21.077Z"
+        "uploadedAt": "2026-12-14T21:03:23.566Z"
       },
       "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821058956",
+              "name": "ΒΛΑΧΑΚΗ Ε.-ΒΑΡΔΟΥΛΑΚΗΣ Π./VLΑCΗΑΚΙ E.-VARDOULAKIS P.",
+              "address": "ΤΖΑΝΑΚΑΚΗ 52/TZANAKAKI 52",
+              "locality": "Χανιά",
+              "phone": "2821058956"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
@@ -28,6 +48,47 @@
               "address": "ΠΑΛΑΙΟΧΩΡΑ (ΣΤΟ ΚΕΝΤΡΟ ΤΗΣ ΠΑΛΑΙΟΧΩΡΑΣ)/ΡΑLΑΙΟΧΟRΑ",
               "locality": "Δήμος Καντάνου-Σελίνου",
               "phone": "6948462411"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821038181",
+              "name": "ΑΘΑΝΑΣΑΚΗΣ ΓΕΩΡΓΙΟΣ/ΑΤΗΑΝΑSΑΚΙS GEORGE",
+              "address": "ΑΓΙΑ ΜΑΡΙΝΑ ΕΝΤΟΣ ΕΜΠΟΡΙΚΟΥ ΚΕΝΤΡΟΥ/ΑGΙΑ MARINA",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821038181"
+            },
+            {
+              "pharmacyId": "2821092447",
+              "name": "ΒΕΡΙΓΑΚΗΣ Μ./VΕRΙGΑΚΙS M.",
+              "address": "ΠΛΑΤΕΙΑ 1866 ΚΑΙ ΚΡΥΑΡΙ 45/1866 SQUARE & 45 KRIARI",
+              "locality": "Χανιά",
+              "phone": "2821092447"
+            },
+            {
+              "pharmacyId": "2821072442",
+              "name": "ΛΕΛΕΔΑΚΗ ΑΓΓΕΛΙΝΑ/LΕLΕDΑΚΙ AGGELIKI",
+              "address": "ΑΝ.ΓΟΓΟΝΗ 82/AN. GOGONI 82",
+              "locality": "Μουρνιές",
+              "phone": "2821072442"
+            },
+            {
+              "pharmacyId": "2821069791",
+              "name": "Σ.Φ. ΒΛΑΧΑΚΗ ΜΑΡΙΑ ΛΟΥΠΑΣΑΚΗΣ ΜΑΝΩΛΗΣ ΚΑΙ ΣΙΑ ΟΕ/VLΑCΗΑΚΙ M.-LOUPASAKIS M.",
+              "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 1 ΚΟΥΝΟΥΠΙΔΙΑΝΑ ΑΚΡΩΤΗΡΙΟΥ/ΑRΙSΤΟΤΕLΟUS 1-KOUNOUPIDIANA",
+              "locality": "Ακρωτήρι",
+              "phone": "2821069791"
             }
           ]
         },

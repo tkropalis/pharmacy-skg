@@ -517,7 +517,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 40.8462863,
         "lon": 25.8677439,
@@ -543,6 +543,27 @@
         "lat": 40.8481114,
         "lon": 25.875465,
         "ref": "https://evros.efhmeries.gr/Home/Details/3897",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2551029523",
+      "name": "ΑΧΤΣΗΣ ΣΤΕΡΓΙΟΣ",
+      "address": "Λεωφ. Δημοκρατίας 152 (έναντι Admiral)",
+      "locality": "Αλεξανδρούπολη",
+      "postcode": null,
+      "phone": "2551029523",
+      "groupId": "evros",
+      "sources": [
+        "iteq-evros"
+      ],
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "location": {
+        "lat": 40.8469799,
+        "lon": 25.8798608,
+        "ref": "https://evros.efhmeries.gr/Home/Details/4303",
         "source": "list",
         "precision": "exact"
       }
@@ -748,7 +769,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 40.851118,
         "lon": 25.8314228,
@@ -1021,7 +1042,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 41.4961317,
         "lon": 26.5342729,
@@ -1504,7 +1525,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 41.3502494,
         "lon": 26.4959924,
@@ -1630,7 +1651,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 41.1904766,
         "lon": 26.3025729,
@@ -1714,7 +1735,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 41.025262,
         "lon": 26.2577482,
@@ -1756,7 +1777,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "location": {
         "lat": 40.8932822,
         "lon": 26.1698188,

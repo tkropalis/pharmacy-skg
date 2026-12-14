@@ -7,7 +7,7 @@
       "name": "Πρέβεζα",
       "source": {
         "url": "https://preveza.efhmeries.gr/",
-        "uploadedAt": "2026-12-11T21:01:55.688Z"
+        "uploadedAt": "2026-12-14T21:02:58.788Z"
       },
       "sections": [
         {
@@ -32,10 +32,10 @@
         },
         {
           "kind": "on-duty",
-          "heading": "08:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
           "hours": {
-            "from": "08:30",
-            "to": "08:30",
+            "from": "08:00",
+            "to": "08:00",
             "toNextDay": true
           },
           "onCall": true,
