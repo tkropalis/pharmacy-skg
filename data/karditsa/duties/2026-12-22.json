@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T15:28:54.110Z"
+        "uploadedAt": "2026-12-16T23:11:03.326Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441024993",
-              "name": "ΓΚΑΡΑΓΚΑΝΗΣ ΧΡΗΣΤΟΣ",
-              "address": "Μ.ΑΛΕΞΑΝΔΡΟΥ & ΑΒΕΡΩΦ",
-              "locality": "Καρδίτσα",
-              "phone": "2441024993"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "ΙΕΖΕΚΙΗΛ 51",
               "locality": "Καρδίτσα",
               "phone": "2441025576"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441024993",
+              "name": "ΓΚΑΡΑΓΚΑΝΗΣ ΧΡΗΣΤΟΣ",
+              "address": "Μ.ΑΛΕΞΑΝΔΡΟΥ & ΑΒΕΡΩΦ",
+              "locality": "Καρδίτσα",
+              "phone": "2441024993"
             }
           ]
         }

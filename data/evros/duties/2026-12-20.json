@@ -7,46 +7,46 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T15:28:10.581Z"
+        "uploadedAt": "2026-12-16T23:10:19.379Z"
       },
       "sections": [
         {
           "kind": "day",
-          "heading": "08:00-21:00",
+          "heading": "10:00-14:00 & 18:00-08:00",
           "hours": {
-            "from": "08:00",
-            "to": "21:00",
+            "from": "10:00",
+            "to": "14:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2551039222",
-              "name": "ΣΕΡΜΠΕΖΗ ΔΗΜΗΤΡΑ",
-              "address": "Λ. Μάκρης 15, Νέα Χιλή",
+              "pharmacyId": "2551029082",
+              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
+              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
               "locality": "Αλεξανδρούπολη",
-              "phone": "2551039222"
+              "phone": "2551029082"
             }
           ]
         },
         {
-          "kind": "day",
-          "heading": "13:00-19:00",
+          "kind": "overnight",
+          "heading": "10:00-14:00 & 18:00-08:00",
           "hours": {
-            "from": "13:00",
-            "to": "19:00",
-            "toNextDay": false
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2551029523",
-              "name": "ΑΧΤΣΗΣ ΣΤΕΡΓΙΟΣ",
-              "address": "Λεωφ. Δημοκρατίας 152 (έναντι Admiral)",
+              "pharmacyId": "2551029082",
+              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
+              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
               "locality": "Αλεξανδρούπολη",
-              "phone": "2551029523"
+              "phone": "2551029082"
             }
           ]
         },
@@ -114,41 +114,41 @@
         },
         {
           "kind": "day",
-          "heading": "10:00-14:00 & 18:00-08:00",
+          "heading": "08:00-21:00",
           "hours": {
-            "from": "10:00",
-            "to": "14:00",
+            "from": "08:00",
+            "to": "21:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2551029082",
-              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
-              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
+              "pharmacyId": "2551039222",
+              "name": "ΣΕΡΜΠΕΖΗ ΔΗΜΗΤΡΑ",
+              "address": "Λ. Μάκρης 15, Νέα Χιλή",
               "locality": "Αλεξανδρούπολη",
-              "phone": "2551029082"
+              "phone": "2551039222"
             }
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "10:00-14:00 & 18:00-08:00",
+          "kind": "day",
+          "heading": "13:00-19:00",
           "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "13:00",
+            "to": "19:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2551029082",
-              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
-              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
+              "pharmacyId": "2551029523",
+              "name": "ΑΧΤΣΗΣ ΣΤΕΡΓΙΟΣ",
+              "address": "Λεωφ. Δημοκρατίας 152 (έναντι Admiral)",
               "locality": "Αλεξανδρούπολη",
-              "phone": "2551029082"
+              "phone": "2551029523"
             }
           ]
         }

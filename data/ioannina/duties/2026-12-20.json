@@ -7,36 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T15:28:41.631Z"
+        "uploadedAt": "2026-12-16T23:10:51.040Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651083777",
-              "name": "ΠΑΠΑΘΕΟΔΩΡΟΥ ΕΛΕΝΗ",
-              "address": "ΑΡΧ. ΜΑΚΑΡΙΟΥ 47",
-              "locality": "Ιωάννινα",
-              "phone": "2651083777"
-            },
-            {
-              "pharmacyId": "2651027681",
-              "name": "ΣΑΛΤΑΣ ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "ΚΡΥΣΤΑΛΛΗ 4",
-              "locality": "Ιωάννινα",
-              "phone": "2651027681"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 14:30& 18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -74,6 +47,33 @@
               "address": "ΔΩΔΩΝΗΣ 2",
               "locality": "Ιωάννινα",
               "phone": "2651023658"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651083777",
+              "name": "ΠΑΠΑΘΕΟΔΩΡΟΥ ΕΛΕΝΗ",
+              "address": "ΑΡΧ. ΜΑΚΑΡΙΟΥ 47",
+              "locality": "Ιωάννινα",
+              "phone": "2651083777"
+            },
+            {
+              "pharmacyId": "2651027681",
+              "name": "ΣΑΛΤΑΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΚΡΥΣΤΑΛΛΗ 4",
+              "locality": "Ιωάννινα",
+              "phone": "2651027681"
             }
           ]
         }

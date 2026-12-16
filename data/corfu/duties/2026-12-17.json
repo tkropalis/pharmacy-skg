@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "groups": [
+    {
+      "id": "corfu",
+      "name": "Κέρκυρα",
+      "source": {
+        "url": "https://farmakeu.static.otenet.gr/phduties.php",
+        "uploadedAt": "2026-12-16T23:09:32.323Z"
+      },
+      "sections": [
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 (ΤΗΣ ΠΡΟΗΓΟΥΜΕΝΗΣ) ΕΩΣ ΤΙΣ 8:00",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2661022140",
+              "name": "ΚΑΡΥΔΗΣ ΑΝΤΩΝΗΣ",
+              "address": "ΜΗΤΡΟΠΟΛΙΤΟΥ ΜΕΘΟΔΙΟΥ 16",
+              "locality": "Κέρκυρα",
+              "phone": "2661022140"
+            },
+            {
+              "pharmacyId": "2661076256",
+              "name": "ΤΣΙΡΚΑ ΜΑΓΔΑΛΗΝΗ",
+              "address": "ΧΛΩΜΟΤΙΑΝΑ (ΜΕΣΟΓΓΗ)",
+              "locality": "Χλωμοτιανά",
+              "phone": "2661076256"
+            },
+            {
+              "pharmacyId": "2663095400",
+              "name": "ΠΑΝΔΗ ΒΑΣΙΛΙΚΗ",
+              "address": "ΣΙΔΑΡΙ",
+              "locality": "Σιδάρι",
+              "phone": "2663095400"
+            },
+            {
+              "pharmacyId": "2662022649",
+              "name": "ΣΤΑΜΑΤΑΚΟΣ ΑΛΕΞΑΝΔΡΟΣ",
+              "address": "ΛΕΥΚΙΜΜΗ",
+              "locality": "Λευκίμμη",
+              "phone": "2662022649"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -239,6 +239,27 @@
       }
     },
     {
+      "id": "2102015319",
+      "name": "ΜΠΟΖΝΟΥ ΑΝΑΣΤΑΣΙΑ",
+      "address": "ΜΑΡΚΟΡΑ 26 ΚΑΙ ΧΑΛΕΠΑ",
+      "locality": "Άνω Πατήσια",
+      "postcode": null,
+      "phone": "2102015319",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-24",
+      "lastSeen": "2027-05-24",
+      "location": {
+        "lat": 38.0172076,
+        "lon": 23.7413399,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2102015434",
       "name": "ΤΣΑΡΠΑΛΗΣ ΚΥΡΙΑΚΟΣ",
       "address": "ΠΑΤΗΣΙΩΝ 284",
@@ -639,6 +660,27 @@
       "location": {
         "lat": 38.0224854,
         "lon": 23.73637,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102027138",
+      "name": "ΠΑΥΛΙΔΟΥ ΑΝΤΙΓΟΝΗ",
+      "address": "ΚΑΥΤΑΤΖΟΓΛΟΥ 14",
+      "locality": "Κάτω Πατήσια",
+      "postcode": null,
+      "phone": "2102027138",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-18",
+      "lastSeen": "2027-04-18",
+      "location": {
+        "lat": 38.01604,
+        "lon": 23.7337556,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -1150,7 +1192,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.016957,
         "lon": 23.7547529,
@@ -1192,7 +1234,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0161294,
         "lon": 23.7369958,
@@ -1536,8 +1578,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2027-01-06",
-      "lastSeen": "2027-01-06",
+      "firstSeen": "2027-02-01",
+      "lastSeen": "2027-02-01",
       "location": {
         "lat": 38.0144939,
         "lon": 23.7354241,
@@ -1756,6 +1798,27 @@
       "location": {
         "lat": 38.0418475,
         "lon": 23.7249668,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102310222",
+      "name": "ΓΕΩΡΓΟΥΛΗ ΒΑΣΙΛΙΚΗ",
+      "address": "ΠΑΝΑΓΙΑΣ ΓΡΗΓΟΡΟΥΣΗΣ 55",
+      "locality": "Ζεφύρι",
+      "postcode": null,
+      "phone": "2102310222",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-30",
+      "lastSeen": "2027-04-30",
+      "location": {
+        "lat": 38.0687837,
+        "lon": 23.7161479,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -2733,6 +2796,27 @@
       }
     },
     {
+      "id": "2102432259",
+      "name": "ΟΙΚΟΝΟΜΟΥ ΕΥΘΥΜΙΟΣ",
+      "address": "ΔΗΜΟΚΡΙΤΟΥ 2",
+      "locality": "Αχαρνές",
+      "postcode": null,
+      "phone": "2102432259",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-02",
+      "lastSeen": "2027-05-02",
+      "location": {
+        "lat": 38.1290783,
+        "lon": 23.7586608,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2102434055",
       "name": "ΣΦΑΚΙΑΝΑΚΗ ΦΩΤΕΙΝΗ",
       "address": "Λ.ΘΡΑΚΟΜΑΚΕΔΟΝΩΝ 154",
@@ -2810,7 +2894,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0843875,
         "lon": 23.7381998,
@@ -3135,7 +3219,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0770592,
         "lon": 23.7343033,
@@ -3944,8 +4028,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2027-01-15",
-      "lastSeen": "2027-01-15",
+      "firstSeen": "2027-03-03",
+      "lastSeen": "2027-03-03",
       "location": {
         "lat": 38.0896147,
         "lon": 23.7408391,
@@ -4100,6 +4184,27 @@
       "location": {
         "lat": 38.0699386,
         "lon": 23.7044538,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102484303",
+      "name": "ΣΑΜΙΩΤΗΣ ΙΩΑΝΝΗΣ",
+      "address": "ΦΥΛΗΣ 83",
+      "locality": "Άνω Λιόσια",
+      "postcode": null,
+      "phone": "2102484303",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-27",
+      "lastSeen": "2027-04-27",
+      "location": {
+        "lat": 38.075418,
+        "lon": 23.7047682,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -4365,7 +4470,7 @@
     },
     {
       "id": "2102521045",
-      "name": "ΚΟΡΙΖΗ ΑΓΓΕΛΙΚΗ",
+      "name": "ΙΑΤΡΟΠΟΥΛΟΥ ΑΝΝΑ",
       "address": "ΒΡΥΟΥΛΩΝ 40 ΚΑΙ ΑΝΑΚΟΥΣ",
       "locality": "Νέα Φιλαδέλφεια",
       "postcode": null,
@@ -4423,6 +4528,27 @@
       "location": {
         "lat": 38.0244151,
         "lon": 23.7332745,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102522550",
+      "name": "ΜΠΟΝΕΛΗ ΔΗΜΗΤΡΑ",
+      "address": "ΒΛΑΣΤΟΥ 17",
+      "locality": "Άγιος Ελευθέριος",
+      "postcode": null,
+      "phone": "2102522550",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-27",
+      "lastSeen": "2027-05-27",
+      "location": {
+        "lat": 38.0225761,
+        "lon": 23.7314129,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -4620,6 +4746,27 @@
       "location": {
         "lat": 38.0326142,
         "lon": 23.7516022,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102527520",
+      "name": "ΤΡΙΑΝΤΑΦΥΛΛΙΔΗΣ ΔΗΜΗΤΡΙΟΣ ΚΛΗΡΟΝΟΜΙΚΟ ΦΑΡΜΑΚΕΙΟ",
+      "address": "Β.ΑΛΕΞΑΝΔΡΟΥ 54 ΚΑΙ ΔΙΓΕΝΗ",
+      "locality": "Νέα Φιλαδέλφεια",
+      "postcode": null,
+      "phone": "2102527520",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-13",
+      "lastSeen": "2027-05-13",
+      "location": {
+        "lat": 38.0496806,
+        "lon": 23.7411388,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -5594,6 +5741,27 @@
       }
     },
     {
+      "id": "2102626606",
+      "name": "ΜΑΓΟΥΛΙΑΝΙΤΗ ΑΝΑΣΤΑΣΙΑ",
+      "address": "ΜΠΙΜΠΙΖΑ 10",
+      "locality": "Ίλιον",
+      "postcode": null,
+      "phone": "2102626606",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-25",
+      "lastSeen": "2027-05-25",
+      "location": {
+        "lat": 38.0327221,
+        "lon": 23.7162362,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2102627999",
       "name": "ΣΥΨΗΣ ΓΕΩΡΓΙΟΣ",
       "address": "ΙΔΟΜΕΝΕΩΣ 78",
@@ -5910,7 +6078,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0283011,
         "lon": 23.7246183,
@@ -6106,6 +6274,27 @@
       "location": {
         "lat": 38.0430235,
         "lon": 23.6763099,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102685253",
+      "name": "ΚΟΥΤΣΟΥΜΑΝΗ ΠΟΤΟΥΛΑ ΤΟΥΛΑ",
+      "address": "ΦΙΛΑΔΕΛΦΕΙΑΣ 203",
+      "locality": "Αχαρνές",
+      "postcode": null,
+      "phone": "2102685253",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-06-27",
+      "lastSeen": "2027-06-27",
+      "location": {
+        "lat": 38.0605027,
+        "lon": 23.7394625,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -6338,8 +6527,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "firstSeen": "2027-02-07",
+      "lastSeen": "2027-02-07",
       "location": {
         "lat": 38.034244,
         "lon": 23.7504148,
@@ -6576,8 +6765,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "firstSeen": "2027-01-19",
+      "lastSeen": "2027-01-19",
       "location": {
         "lat": 38.0337045,
         "lon": 23.7576875,
@@ -6944,6 +7133,27 @@
       "location": {
         "lat": 38.0433719,
         "lon": 23.7530949,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102772536",
+      "name": "ΚΑΡΑΒΑΣ ΘΕΟΔΩΡΟΣ - ΚΑΒΒΑΔΙΑΣ ΧΑΡΙΛΟΣ",
+      "address": "ΡΟΔΩΝ 58",
+      "locality": "Νέα Ιωνία, Αλσούπολη",
+      "postcode": null,
+      "phone": "2102772536",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-11",
+      "lastSeen": "2027-05-11",
+      "location": {
+        "lat": 38.0359009,
+        "lon": 23.7758392,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -7585,7 +7795,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0399758,
         "lon": 23.7536429,
@@ -7935,6 +8145,27 @@
       "location": {
         "lat": 38.0615441,
         "lon": 23.7755801,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2102814257",
+      "name": "ΤΕΡΤΙΒΑΝΙΔΗΣ ΙΩΑΝΝΗΣ",
+      "address": "ΠΛΑΠΟΥΤΑ 79",
+      "locality": "Νέο Ηράκλειο",
+      "postcode": null,
+      "phone": "2102814257",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-30",
+      "lastSeen": "2027-05-30",
+      "location": {
+        "lat": 38.0555985,
+        "lon": 23.779669,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -8429,7 +8660,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-10-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0551604,
         "lon": 23.7698438,
@@ -11140,7 +11371,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9868403,
         "lon": 23.7353621,
@@ -11165,6 +11396,27 @@
       "location": {
         "lat": 37.9875178,
         "lon": 23.7416248,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2103304556",
+      "name": "ΙΩΑΝΝΙΔΗΣ ΝΙΚΟΛΑΟΣ",
+      "address": "ΦΕΙΔΙΟΥ 10",
+      "locality": "Κέντρο Αθήνας",
+      "postcode": null,
+      "phone": "2103304556",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-24",
+      "lastSeen": "2027-04-24",
+      "location": {
+        "lat": 37.983163,
+        "lon": 23.7317815,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -11706,6 +11958,27 @@
       "location": {
         "lat": 37.9651567,
         "lon": 23.7030241,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2103460730",
+      "name": "ΠΑΠΑΔΗΜΗΤΡΙΟΥ ΕΥΤΥΧΙΑ",
+      "address": "ΤΡΙΩΝ ΙΕΡΑΡΧΩΝ 18 - 20",
+      "locality": "Άνω Πετράλωνα",
+      "postcode": null,
+      "phone": "2103460730",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-23",
+      "lastSeen": "2027-04-23",
+      "location": {
+        "lat": 37.9749355,
+        "lon": 23.7139048,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -14272,6 +14545,27 @@
       }
     },
     {
+      "id": "2105056888",
+      "name": "ΑΝΑΣΤΑΣΟΠΟΥΛΟΥ ΜΑΡΙΑ",
+      "address": "ΑΝΑΤ.ΡΩΜΥΛΙΑΣ 172",
+      "locality": "Πετρούπολη",
+      "postcode": null,
+      "phone": "2105056888",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-30",
+      "lastSeen": "2027-04-30",
+      "location": {
+        "lat": 38.0353999,
+        "lon": 23.6900449,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2105057555",
       "name": "ΠΟΛΥΚΑΝΔΡΙΩΤΟΥ ΜΑΡΙΑ ΚΑΙ ΣΙΑ Ε.Ε.",
       "address": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ 7",
@@ -14412,7 +14706,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0387319,
         "lon": 23.6995047,
@@ -14756,7 +15050,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-09",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0023818,
         "lon": 23.7132246,
@@ -14844,7 +15138,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0040505,
         "lon": 23.7196428,
@@ -15796,6 +16090,28 @@
       }
     },
     {
+      "id": "2105225887",
+      "name": "ΜΑΤΣΟΥΚΑ ΜΑΡΚΕΛΛΑ",
+      "address": "ΣΑΤΩΒΡΙΑΝΔΟΥ 17",
+      "locality": "Ομόνοια",
+      "postcode": null,
+      "phone": "2105225887",
+      "groupId": "attiki",
+      "sources": [
+        "fsa",
+        "fsa-hours"
+      ],
+      "firstSeen": "2027-01-03",
+      "lastSeen": "2027-01-03",
+      "location": {
+        "lat": 37.9851382,
+        "lon": 23.7271489,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2105227837",
       "name": "ΒΑΙΔΑΚΗ ΕΙΡΗΝΗ ( ΖΑΓΚΟΣ ΙΩΑΝ.-ΒΑΙΔΑΚΗ ΕΙΡ. ΟΕ.)",
       "address": "ΕΡΜΟΥ 18 ( ΕΝΤΟΣ ΣΤΟΑΣ )",
@@ -16140,6 +16456,27 @@
       }
     },
     {
+      "id": "2105243460",
+      "name": "ΜΠΟΣΙΝΑΚΗ - ΚΙΣΚΗΡΑ ΑΛΕΞΑΝΔΡΑ",
+      "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 26",
+      "locality": "Πλατεία Βάθης",
+      "postcode": null,
+      "phone": "2105243460",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-19",
+      "lastSeen": "2027-04-19",
+      "location": {
+        "lat": 37.9884804,
+        "lon": 23.7279779,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2105245122",
       "name": "ΓΛΥΤΣΟΣ ΝΙΚΟΛΑΟΣ-ΚΥΡΙΑΚΟΠΟΥΛΟΥ ΕΛΙΣΑΒΕΤ Ο.Ε.",
       "address": "ΧΙΟΥ 32",
@@ -16473,7 +16810,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0133736,
         "lon": 23.6582541,
@@ -16904,7 +17241,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0370415,
         "lon": 23.5389413,
@@ -17445,7 +17782,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0740937,
         "lon": 23.502964,
@@ -17724,7 +18061,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0436525,
         "lon": 23.5841556,
@@ -18349,7 +18686,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9862508,
         "lon": 23.6743431,
@@ -18585,7 +18922,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.00813,
         "lon": 23.6816018,
@@ -19751,7 +20088,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0123573,
         "lon": 23.6871827,
@@ -20650,6 +20987,27 @@
       }
     },
     {
+      "id": "2105760932",
+      "name": "ΚΑΡΑΧΑΛΙΟΥ ΚΑΛΛΙΟΠΗ",
+      "address": "ΘΟΥΚΥΔΙΔΟΥ 8",
+      "locality": "Περιστέρι",
+      "postcode": null,
+      "phone": "2105760932",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-06",
+      "lastSeen": "2027-04-06",
+      "location": {
+        "lat": 38.0134437,
+        "lon": 23.6945955,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2105760998",
       "name": "ΔΗΜΟΠΟΥΛΟΣ ΘΕΟΔΩΡΟΣ",
       "address": "ΑΓΙΟΥ ΒΑΣΙΛΕΙΟΥ 234",
@@ -20902,7 +21260,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0233052,
         "lon": 23.6841188,
@@ -21221,8 +21579,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-07-02",
-      "lastSeen": "2027-07-02",
+      "firstSeen": "2027-04-11",
+      "lastSeen": "2027-04-11",
       "location": {
         "lat": 38.0202481,
         "lon": 23.6474737,
@@ -21629,8 +21987,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-01-06",
-      "lastSeen": "2027-01-06",
+      "firstSeen": "2027-03-01",
+      "lastSeen": "2027-03-01",
       "location": {
         "lat": 38.0058233,
         "lon": 23.6621159,
@@ -23706,7 +24064,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.003863,
         "lon": 23.8795244,
@@ -23922,7 +24280,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0021716,
         "lon": 23.9409021,
@@ -24714,6 +25072,48 @@
       }
     },
     {
+      "id": "2106122361",
+      "name": "ΧΑΤΖΗΨΑΛΤΗ ΕΙΡΗΝΗ",
+      "address": "ΝΑΥΑΡΙΝΟΥ 55",
+      "locality": "Μαρούσι",
+      "postcode": null,
+      "phone": "2106122361",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-02",
+      "lastSeen": "2027-04-02",
+      "location": {
+        "lat": 38.050457,
+        "lon": 23.7937464,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106122440",
+      "name": "ΜΠΛΟΥΦΑ ΕΥΑΓΓΕΛΙΑ",
+      "address": "Γ.ΑΡΓΥΡΗ ΚΑΙ Μ.ΛΟΥΝΤΕΜΗ",
+      "locality": "Λυκόβρυση",
+      "postcode": null,
+      "phone": "2106122440",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-06-06",
+      "lastSeen": "2027-06-06",
+      "location": {
+        "lat": 38.062994,
+        "lon": 23.7851561,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2106122472",
       "name": "ΣΑΜΙΟΣ ΠΑΝΑΓΙΩΤΗΣ",
       "address": "ΠΛΑΤΕΙΑ ΓΚΑΙΤΕ ΗΛΙΑΚΟ ΧΩΡΙΟ",
@@ -24794,6 +25194,27 @@
       "location": {
         "lat": 38.0482611,
         "lon": 23.8163086,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106124517",
+      "name": "ΣΑΡΑΒΑΣ ΠΑΝΑΓΙΩΤΗΣ",
+      "address": "ΒΑΣ.ΣΟΦΙΑΣ 53",
+      "locality": "Μαρούσι",
+      "postcode": null,
+      "phone": "2106124517",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-16",
+      "lastSeen": "2027-04-16",
+      "location": {
+        "lat": 38.0551102,
+        "lon": 23.8074706,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -25297,6 +25718,27 @@
       }
     },
     {
+      "id": "2106196572",
+      "name": "ΑΔΑΜΟΠΟΥΛΟΥ ΜΕΛΙΣΣΑ",
+      "address": "ΙΕΡΟΥ ΛΟΧΟΥ 10",
+      "locality": "Μαρούσι",
+      "postcode": null,
+      "phone": "2106196572",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-05",
+      "lastSeen": "2027-04-05",
+      "location": {
+        "lat": 38.0479929,
+        "lon": 23.8004205,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2106196651",
       "name": "ΠΟΛΙΤΗ ΦΑΙΔΡΑ ΚΑΙ ΣΙΑ ΙΚΕ",
       "address": "ΚΗΦΙΣΙΑΣ 41-45 ( έναντι νοσοκομείου ΙΑΣΩ)",
@@ -25400,6 +25842,27 @@
       "location": {
         "lat": 38.0839893,
         "lon": 23.8164366,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106200532",
+      "name": "ΗΛΙΟΠΟΥΛΟΥ ΑΘΑΝΑΣΙΑ",
+      "address": "ΧΑΡ.ΤΡΙΚΟΥΠΗ 171",
+      "locality": "Κηφισιά",
+      "postcode": null,
+      "phone": "2106200532",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-29",
+      "lastSeen": "2027-04-29",
+      "location": {
+        "lat": 38.0871823,
+        "lon": 23.8068123,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -25526,7 +25989,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.091967,
         "lon": 23.8036976,
@@ -25633,7 +26096,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.1232549,
         "lon": 23.8714047,
@@ -26459,6 +26922,27 @@
       }
     },
     {
+      "id": "2106420779",
+      "name": "ΔΗΜΗΤΡΟΠΟΥΛΟΣ ΧΡΗΣΤΟΣ",
+      "address": "ΑΣΚΛΗΠΙΟΥ 155 ΚΑΙ ΘΕΣΣΑΛΟΥ",
+      "locality": "Νεάπολη",
+      "postcode": null,
+      "phone": "2106420779",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-02",
+      "lastSeen": "2027-04-02",
+      "location": {
+        "lat": 37.987241,
+        "lon": 23.7454686,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2106424360",
       "name": "ΠΕΧΛΙΒΑΝΟΥ ΑΛΚΜΗΝΗ",
       "address": "ΠΟΥΛΙΟΥ 8",
@@ -26642,7 +27126,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9841083,
         "lon": 23.7567962,
@@ -28435,7 +28919,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-10-14",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0051797,
         "lon": 23.8122051,
@@ -28889,7 +29373,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0034574,
         "lon": 23.8554994,
@@ -29425,7 +29909,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9070866,
         "lon": 23.8731171,
@@ -29618,7 +30102,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9624381,
         "lon": 23.9108612,
@@ -29922,7 +30406,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9563009,
         "lon": 23.8581421,
@@ -29944,7 +30428,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9882377,
         "lon": 23.850282,
@@ -30074,7 +30558,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0016965,
         "lon": 23.8805814,
@@ -30295,6 +30779,27 @@
       "location": {
         "lat": 38.0081391,
         "lon": 23.7962488,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106711701",
+      "name": "ΚΑΡΤΖΙΟΣ ΓΕΩΡΓΙΟΣ",
+      "address": "ΣΟΦ.ΒΕΝΙΖΕΛΟΥ 131",
+      "locality": "Κάτω Χαλάνδρι",
+      "postcode": null,
+      "phone": "2106711701",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-06-14",
+      "lastSeen": "2027-06-14",
+      "location": {
+        "lat": 38.0086543,
+        "lon": 23.7941213,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -30819,6 +31324,27 @@
       }
     },
     {
+      "id": "2106745493",
+      "name": "ΖΕΡΒΑΚΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+      "address": "ΑΔΡΙΑΝΕΙΟΥ 42",
+      "locality": "Αμπελόκηποι",
+      "postcode": null,
+      "phone": "2106745493",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-20",
+      "lastSeen": "2027-05-20",
+      "location": {
+        "lat": 37.999928,
+        "lon": 23.7732949,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2106746526",
       "name": "ΜΙΧΑΛΟΠΟΥΛΟΣ ΕΥΑΓΓΕΛΟΣ",
       "address": "ΑΔΡΙΑΝΕΙΟΥ 22",
@@ -30829,8 +31355,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-27",
+      "firstSeen": "2027-01-30",
+      "lastSeen": "2027-01-30",
       "location": {
         "lat": 37.9988629,
         "lon": 23.7721192,
@@ -31176,7 +31702,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0185201,
         "lon": 23.8070206,
@@ -31413,7 +31939,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0252796,
         "lon": 23.7978202,
@@ -31482,6 +32008,27 @@
       "location": {
         "lat": 38.0215075,
         "lon": 23.8005094,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106820309",
+      "name": "ΧΟΡΤΑΡΕΑ ΜΑΡΙΑ",
+      "address": "ΜΥΚΗΝΩΝ 19",
+      "locality": "Χαλάνδρι",
+      "postcode": null,
+      "phone": "2106820309",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-14",
+      "lastSeen": "2027-04-14",
+      "location": {
+        "lat": 38.0287682,
+        "lon": 23.793898,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -31885,7 +32432,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0140545,
         "lon": 23.797612,
@@ -32494,6 +33041,27 @@
       "location": {
         "lat": 38.0225993,
         "lon": 23.7976489,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106890949",
+      "name": "ΤΡΕΜΠΕΛΑ ΕΥΔΟΞΙΑ ΚΑΙ ΣΙΑ Ο.Ε.",
+      "address": "ΔΟΥΚ.ΠΛΑΚΕΝΤΙΑΣ 29",
+      "locality": "Χαλάνδρι",
+      "postcode": null,
+      "phone": "2106890949",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-19",
+      "lastSeen": "2027-04-19",
+      "location": {
+        "lat": 38.0203687,
+        "lon": 23.8131375,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -33176,7 +33744,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-07",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9905344,
         "lon": 23.7656041,
@@ -33865,7 +34433,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.963029,
         "lon": 23.7419711,
@@ -35162,8 +35730,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "firstSeen": "2027-01-12",
+      "lastSeen": "2027-01-12",
       "location": {
         "lat": 37.9733202,
         "lon": 23.7534327,
@@ -35228,7 +35796,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-10-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9770629,
         "lon": 23.746659,
@@ -35640,6 +36208,27 @@
       "location": {
         "lat": 37.96702,
         "lon": 23.7470084,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2107514720",
+      "name": "ΝΤΑΒΡΗ-ΖΟΡΜΠΑ ΕΛΕΝΗ",
+      "address": "ΤΙΜΟΘΕΟΥ 8 ΚΑΙ ΥΜΗΤΤΟΥ 82",
+      "locality": "Παγκράτι",
+      "postcode": null,
+      "phone": "2107514720",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-14",
+      "lastSeen": "2027-05-14",
+      "location": {
+        "lat": 37.9682896,
+        "lon": 23.7508036,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -36259,7 +36848,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.958831,
         "lon": 23.751396,
@@ -36478,6 +37067,27 @@
       "location": {
         "lat": 37.9549893,
         "lon": 23.7528485,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2107629550",
+      "name": "ΜΑΥΡΙΚΑΚΗ ΜΑΡΙΑ",
+      "address": "ΠΛ.ΥΜΗΤΤΟΥ 4",
+      "locality": "Υμηττός",
+      "postcode": null,
+      "phone": "2107629550",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-03",
+      "lastSeen": "2027-05-03",
+      "location": {
+        "lat": 37.9550218,
+        "lon": 23.7464302,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -37402,6 +38012,27 @@
       "location": {
         "lat": 37.959301,
         "lon": 23.7610991,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2107669200",
+      "name": "ΠΑΝΑΓΙΩΤΙΔΗ-ΚΑΛΑΝΤΖΗ ΒΑΣΙΛΙΚΗ",
+      "address": "ΦΟΡΜΙΩΝΟΣ 78",
+      "locality": "Παγκράτι",
+      "postcode": null,
+      "phone": "2107669200",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-25",
+      "lastSeen": "2027-04-25",
+      "location": {
+        "lat": 37.9664282,
+        "lon": 23.7551454,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -38349,7 +38980,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9795982,
         "lon": 23.7639906,
@@ -38574,7 +39205,7 @@
     },
     {
       "id": "2107780943",
-      "name": "ΑΠΟΣΤΟΛΟΠΟΥΛΟΥ ΕΙΡΗΝΗ - ΓΕΡΑΓΑ ΕΥΦΡΟΣΥΝΗ",
+      "name": "ΓΕΡΑΓΑ ΕΥΦΡΟΣΥΝΗ",
       "address": "ΓΡΗΓ. ΑΥΞΕΝΤΙΟΥ 49",
       "locality": "Ιλίσια",
       "postcode": null,
@@ -39469,7 +40100,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.066739,
         "lon": 23.8035201,
@@ -40641,7 +41272,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-10-11",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.05894,
         "lon": 23.8367763,
@@ -40771,8 +41402,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2027-03-19",
-      "lastSeen": "2027-03-19",
+      "firstSeen": "2027-06-15",
+      "lastSeen": "2027-06-15",
       "location": {
         "lat": 38.0512541,
         "lon": 23.8342843,
@@ -42950,6 +43581,27 @@
       }
     },
     {
+      "id": "2108219754",
+      "name": "ΔΕΛΗΓΙΑΝΝΗΣ ΜΑΤΘΑΙΟΣ",
+      "address": "ΠΙΠΙΝΟΥ 50",
+      "locality": "Άγιος Παντελεήμονας",
+      "postcode": null,
+      "phone": "2108219754",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-28",
+      "lastSeen": "2027-05-28",
+      "location": {
+        "lat": 37.9964412,
+        "lon": 23.7334662,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2108220300",
       "name": "ΚΟΥΤΣΟΜΠΙΝΑ ΕΛΕΝΗ",
       "address": "ΣΕΠΟΛΙΩΝ 34",
@@ -44988,6 +45640,27 @@
       }
     },
     {
+      "id": "2108652103",
+      "name": "ΚΟΝΤΑΚΤΣΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+      "address": "ΑΡΙΣΤΟΜΕΝΟΥΣ 94",
+      "locality": "Πλατεία Αττικής",
+      "postcode": null,
+      "phone": "2108652103",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-03",
+      "lastSeen": "2027-05-03",
+      "location": {
+        "lat": 37.9992083,
+        "lon": 23.7241936,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2108653329",
       "name": "ΚΥΡΙΑΖΟΠΟΥΛΟΥ ΕΛΕΝΗ-ΜΑΡΙΑ",
       "address": "ΑΓ.ΜΕΛΕΤΙΟΥ 107",
@@ -45192,7 +45865,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0019811,
         "lon": 23.7364684,
@@ -45697,6 +46370,27 @@
       }
     },
     {
+      "id": "2108813350",
+      "name": "ΟΙΚΟΝΟΜΕΑΣ ΝΙΚΟΛΑΟΣ",
+      "address": "ΦΩΚ.ΝΕΓΡΗ 76",
+      "locality": "Κυψέλη",
+      "postcode": null,
+      "phone": "2108813350",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-14",
+      "lastSeen": "2027-05-14",
+      "location": {
+        "lat": 38.0019104,
+        "lon": 23.7403891,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2108813400",
       "name": "ΔΗΜΟΥ ΖΑΧΑΡΟΥΛΑ",
       "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 110",
@@ -45772,8 +46466,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "firstSeen": "2027-02-24",
+      "lastSeen": "2027-02-24",
       "location": {
         "lat": 37.9959758,
         "lon": 23.7326031,
@@ -45835,8 +46529,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-07-02",
-      "lastSeen": "2027-07-02",
+      "firstSeen": "2027-04-10",
+      "lastSeen": "2027-04-10",
       "location": {
         "lat": 38.0001319,
         "lon": 23.7360352,
@@ -46501,7 +47195,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8643698,
         "lon": 23.7481201,
@@ -47497,7 +48191,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8484086,
         "lon": 23.7613796,
@@ -47818,7 +48512,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9559967,
         "lon": 23.7249508,
@@ -48396,8 +49090,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-30",
+      "firstSeen": "2027-01-26",
+      "lastSeen": "2027-01-26",
       "location": {
         "lat": 37.9616927,
         "lon": 23.7270997,
@@ -49085,7 +49779,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.963975,
         "lon": 23.7221067,
@@ -49128,7 +49822,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-10-19",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9996426,
         "lon": 23.721916,
@@ -49194,7 +49888,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.946568,
         "lon": 23.7095192,
@@ -49976,7 +50670,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9397972,
         "lon": 23.7131718,
@@ -50106,7 +50800,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-10-27",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9442187,
         "lon": 23.720146,
@@ -50412,6 +51106,27 @@
       "location": {
         "lat": 37.9561783,
         "lon": 23.7192304,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2109349200",
+      "name": "ΜΑΝΤΟΥΚΑ ΜΑΡΙΑ ΚΩΝ/ΝΑ",
+      "address": "ΑΡΤΑΚΗΣ 84",
+      "locality": "Νέα Σμύρνη",
+      "postcode": null,
+      "phone": "2109349200",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-07",
+      "lastSeen": "2027-04-07",
+      "location": {
+        "lat": 37.9421668,
+        "lon": 23.7170948,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -50883,7 +51598,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9466622,
         "lon": 23.695565,
@@ -51012,7 +51727,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9355144,
         "lon": 23.6990109,
@@ -52222,6 +52937,27 @@
       }
     },
     {
+      "id": "2109570034",
+      "name": "ΧΕΙΛΑ ΕΥΑΓΓΕΛΙΑ",
+      "address": "ΓΡΥΠΑΡΗ 197 ΚΑΙ ΣΚΡΑ",
+      "locality": "Καλλιθέα",
+      "postcode": null,
+      "phone": "2109570034",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-22",
+      "lastSeen": "2027-05-22",
+      "location": {
+        "lat": 37.9529255,
+        "lon": 23.7004714,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2109571722",
       "name": "ΦΟΥΣΚΑΡΗΣ ΠΑΝΑΓΙΩΤΗΣ",
       "address": "ΔΗΜΟΣΘΕΝΟΥΣ 88",
@@ -53137,8 +53873,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "firstSeen": "2027-01-30",
+      "lastSeen": "2027-01-30",
       "location": {
         "lat": 37.950866,
         "lon": 23.6901428,
@@ -53696,8 +54432,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "firstSeen": "2027-01-31",
+      "lastSeen": "2027-01-31",
       "location": {
         "lat": 37.874077,
         "lon": 23.7643595,
@@ -53719,7 +54455,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-08",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8894566,
         "lon": 23.760678,
@@ -54063,7 +54799,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8966331,
         "lon": 23.7527,
@@ -54172,7 +54908,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8725789,
         "lon": 23.7534443,
@@ -55967,6 +56703,27 @@
       }
     },
     {
+      "id": "2109750001",
+      "name": "ΜΗΤΣΙΟΥ ΣΤΥΛΙΑΝΗ",
+      "address": "ΠΑΠΑΓΟΥ 14",
+      "locality": "Άγιος Δημήτριος",
+      "postcode": null,
+      "phone": "2109750001",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-04",
+      "lastSeen": "2027-05-04",
+      "location": {
+        "lat": 37.938024,
+        "lon": 23.7348275,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2109750360",
       "name": "ΤΖΕΝΕΤΟΓΛΟΥ ΓΕΩΡΓΙΟΣ",
       "address": "ΛΟΥΚΗ ΑΚΡΙΤΑ 1",
@@ -56302,7 +57059,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-10",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9437625,
         "lon": 23.7591967,
@@ -57034,8 +57791,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "firstSeen": "2027-02-20",
+      "lastSeen": "2027-02-20",
       "location": {
         "lat": 37.9173871,
         "lon": 23.7339341,
@@ -57370,6 +58127,27 @@
       }
     },
     {
+      "id": "2109831235",
+      "name": "ΧΡΥΣΟΔΑΚΤΥΛΟΥ ΠΑΡΑΣΚΕΥΗ",
+      "address": "ΒΑΛΙΑΝΟΥ 3",
+      "locality": "Άλιμος",
+      "postcode": null,
+      "phone": "2109831235",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-04-23",
+      "lastSeen": "2027-04-23",
+      "location": {
+        "lat": 37.9079181,
+        "lon": 23.7232156,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2109831790",
       "name": "ΒΑΛΙΑΚΟΥ ΓΛΥΚΑ",
       "address": "Λ.ΕΛΕΥΘΕΡΙΑΣ 34-36",
@@ -57446,8 +58224,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-03-23",
-      "lastSeen": "2027-03-23",
+      "firstSeen": "2027-07-04",
+      "lastSeen": "2027-07-04",
       "location": {
         "lat": 37.9314013,
         "lon": 23.6938161,
@@ -57625,6 +58403,27 @@
       "location": {
         "lat": 37.9262829,
         "lon": 23.7024076,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2109835994",
+      "name": "ΠΕΤΣΟΥ ΛΟΥΚΙΑ",
+      "address": "ΑΜΦΙΤΡΙΤΗΣ 15",
+      "locality": "Παλαιό Φάληρο",
+      "postcode": null,
+      "phone": "2109835994",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-05-09",
+      "lastSeen": "2027-05-09",
+      "location": {
+        "lat": 37.9252319,
+        "lon": 23.6934701,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -58270,7 +59069,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9184112,
         "lon": 23.7015209,
@@ -58633,8 +59432,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-07-04",
-      "lastSeen": "2027-07-04",
+      "firstSeen": "2027-04-10",
+      "lastSeen": "2027-04-10",
       "location": {
         "lat": 37.9116365,
         "lon": 23.7508162,
@@ -58959,8 +59758,8 @@
         "fsa",
         "fsa-hours"
       ],
-      "firstSeen": "2027-01-03",
-      "lastSeen": "2027-01-03",
+      "firstSeen": "2027-01-29",
+      "lastSeen": "2027-01-29",
       "location": {
         "lat": 37.9172583,
         "lon": 23.7502768,
@@ -60064,6 +60863,28 @@
       "location": {
         "lat": 37.9173763,
         "lon": 23.7473382,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2109967660",
+      "name": "ΦΑΝΔΡΙΔΗΣ ΓΕΩΡΓΙΟΣ",
+      "address": "Λ.ΚΥΠΡΟΥ 77",
+      "locality": "Αργυρούπολη",
+      "postcode": null,
+      "phone": "2109967660",
+      "groupId": "attiki",
+      "sources": [
+        "fsa",
+        "fsa-hours"
+      ],
+      "firstSeen": "2027-04-04",
+      "lastSeen": "2027-04-04",
+      "location": {
+        "lat": 37.9092282,
+        "lon": 23.751881,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -62420,7 +63241,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0755686,
         "lon": 23.7050419,
@@ -63201,7 +64022,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.7247718,
         "lon": 23.9446637,
@@ -63587,7 +64408,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.7155985,
         "lon": 24.0540557,
@@ -63716,7 +64537,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.021026,
         "lon": 24.0066989,
@@ -63933,7 +64754,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.0875813,
         "lon": 23.9751279,
@@ -64062,7 +64883,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.1503708,
         "lon": 23.9954507,
@@ -64319,7 +65140,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.9796412,
         "lon": 24.0083208,
@@ -65077,7 +65898,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.2148918,
         "lon": 23.876126,
@@ -65119,7 +65940,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.3016823,
         "lon": 23.7336535,
@@ -65248,7 +66069,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 38.000012,
         "lon": 23.3416525,
@@ -66152,7 +66973,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8837664,
         "lon": 23.9352624,
@@ -66345,7 +67166,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.8350688,
         "lon": 23.9253862,
@@ -66518,7 +67339,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 37.806739,
         "lon": 23.9824417,
@@ -66873,48 +67694,6 @@
         "source": "nominatim",
         "precision": "locality",
         "ref": "Λαμπρινή"
-      }
-    },
-    {
-      "id": "x-ab802c3c9c",
-      "name": "ΦΑΝΔΡΙΔΗΣ ΓΕΩΡΓΙΟΣ",
-      "address": "Λ.ΚΥΠΡΟΥ 77",
-      "locality": "Αργυρούπολη",
-      "postcode": null,
-      "phone": null,
-      "groupId": null,
-      "sources": [
-        "fsa-hours"
-      ],
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "location": {
-        "lat": 37.903027,
-        "lon": 23.745499,
-        "source": "nominatim",
-        "precision": "locality",
-        "ref": "Αργυρούπολη"
-      }
-    },
-    {
-      "id": "x-b04f3ad32f",
-      "name": "ΜΑΤΣΟΥΚΑ ΜΑΡΚΕΛΛΑ",
-      "address": "ΣΑΤΩΒΡΙΑΝΔΟΥ 17",
-      "locality": "Ομόνοια",
-      "postcode": null,
-      "phone": null,
-      "groupId": null,
-      "sources": [
-        "fsa-hours"
-      ],
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "location": {
-        "lat": 37.98534,
-        "lon": 23.726177,
-        "source": "nominatim",
-        "precision": "street",
-        "ref": "ΣΑΤΩΒΡΙΑΝΔΟΥ 17, Ομόνοια"
       }
     }
   ]

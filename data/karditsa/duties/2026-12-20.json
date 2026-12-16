@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T15:28:54.110Z"
+        "uploadedAt": "2026-12-16T23:11:03.326Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441071902",
-              "name": "ΣΤΡΑΤΙΚΗ ΣΩΤΗΡΙΑ & ΣΙΑ Ο.Ε.",
-              "address": "ΧΑΤΖΗΜΗΤΡΟΥ & ΝΙΚΗΤΑΡΑ 19",
-              "locality": "Καρδίτσα",
-              "phone": "2441071902"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "ΑΛΛΑΜΑΝΗ & ΤΑΛΙΑΔΟΥΡΟΥ",
               "locality": "Καρδίτσα",
               "phone": "2441028093"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441071902",
+              "name": "ΣΤΡΑΤΙΚΗ ΣΩΤΗΡΙΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΧΑΤΖΗΜΗΤΡΟΥ & ΝΙΚΗΤΑΡΑ 19",
+              "locality": "Καρδίτσα",
+              "phone": "2441071902"
             }
           ]
         }

@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T15:28:41.631Z"
+        "uploadedAt": "2026-12-16T23:10:51.040Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651115878",
-              "name": "ΜΑΚΡΗ ΧΡΙΣΤΙΝΑ (2)",
-              "address": "ΛΕΩΦ. ΔΟΜΠΟΛΗ 35",
-              "locality": "Ιωάννινα",
-              "phone": "2651115878"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "Κ.ΦΡΟΝΤΖΟΥ 4",
               "locality": "Ιωάννινα",
               "phone": "2651030443"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651115878",
+              "name": "ΜΑΚΡΗ ΧΡΙΣΤΙΝΑ (2)",
+              "address": "ΛΕΩΦ. ΔΟΜΠΟΛΗ 35",
+              "locality": "Ιωάννινα",
+              "phone": "2651115878"
             }
           ]
         }
