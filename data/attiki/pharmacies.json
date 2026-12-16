@@ -2702,7 +2702,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-11-05",
       "location": {
         "lat": 38.1245627,
         "lon": 23.7603427,
@@ -23663,7 +23663,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-21",
       "location": {
         "lat": 38.0036693,
         "lon": 23.8789897,
@@ -24031,7 +24031,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-15",
       "location": {
         "lat": 37.9846124,
         "lon": 23.8512317,
@@ -25504,7 +25504,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-11-12",
       "location": {
         "lat": 38.0910409,
         "lon": 23.7964811,
@@ -41708,7 +41708,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "location": {
         "lat": 38.0921945,
         "lon": 23.7970573,
@@ -42294,7 +42294,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-18",
       "location": {
         "lat": 38.0991117,
         "lon": 23.8247695,
@@ -58617,6 +58617,27 @@
       "location": {
         "lat": 37.9079327,
         "lon": 23.7487882,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2109919000",
+      "name": "ΔΗΜΑΚΑΚΟΥ ΣΤΑΥΡΟΥΛΑ",
+      "address": "ΦΛΕΜΙΝΓΚ 20 ΚΑΙ ΔΙΓΕΝΗ ΑΚΡΙΤΑ 7",
+      "locality": "Αργυρούπολη",
+      "postcode": null,
+      "phone": "2109919000",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-07-04",
+      "lastSeen": "2027-07-04",
+      "location": {
+        "lat": 37.9116365,
+        "lon": 23.7508162,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"

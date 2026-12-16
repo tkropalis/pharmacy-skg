@@ -7,49 +7,9 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-13T19:11:55.552Z"
+        "uploadedAt": "2026-12-16T15:28:04.300Z"
       },
       "sections": [
-        {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221021853",
-              "name": "ΚΙΑΠΕΚΟΥ ΚΥΡΙΑΚΗ",
-              "address": "ΑΜΦΙΔΑΜΑΝΤΟΣ 70 & ΑΘ.ΔΙΑΚΟΥ-ΠΛΑΤΕΙΑ ΚΑΝΗΘΟΥ",
-              "locality": "Χαλκίδα",
-              "phone": "2221021853"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221021853",
-              "name": "ΚΙΑΠΕΚΟΥ ΚΥΡΙΑΚΗ",
-              "address": "ΑΜΦΙΔΑΜΑΝΤΟΣ 70 & ΑΘ.ΔΙΑΚΟΥ-ΠΛΑΤΕΙΑ ΚΑΝΗΘΟΥ",
-              "locality": "Χαλκίδα",
-              "phone": "2221021853"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -106,6 +66,26 @@
           ]
         },
         {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221029509",
+              "name": "ΧΑΜΗΣ ΗΛΙΑΣ",
+              "address": "ΚΑΤΣΙΚΟΓΙΑΝΝΗ 35",
+              "locality": "Χαλκίδα",
+              "phone": "2221029509"
+            }
+          ]
+        },
+        {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 14:00",
           "hours": {
@@ -136,6 +116,46 @@
               "address": "ΑΝΑΠΑΥΣΕΩΣ 30",
               "locality": "Χαλκίδα",
               "phone": "2221088061"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221021853",
+              "name": "ΚΙΑΠΕΚΟΥ ΚΥΡΙΑΚΗ",
+              "address": "ΑΜΦΙΔΑΜΑΝΤΟΣ 70 & ΑΘ.ΔΙΑΚΟΥ-ΠΛΑΤΕΙΑ ΚΑΝΗΘΟΥ",
+              "locality": "Χαλκίδα",
+              "phone": "2221021853"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221021853",
+              "name": "ΚΙΑΠΕΚΟΥ ΚΥΡΙΑΚΗ",
+              "address": "ΑΜΦΙΔΑΜΑΝΤΟΣ 70 & ΑΘ.ΔΙΑΚΟΥ-ΠΛΑΤΕΙΑ ΚΑΝΗΘΟΥ",
+              "locality": "Χαλκίδα",
+              "phone": "2221021853"
             }
           ]
         },
@@ -176,26 +196,6 @@
               "address": "ΒΕΝΙΖΕΛΟΥ ΕΛΕΥΘΕΡΙΟΥ 22",
               "locality": "Χαλκίδα",
               "phone": "2221025655"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221029509",
-              "name": "ΧΑΜΗΣ ΗΛΙΑΣ",
-              "address": "ΚΑΤΣΙΚΟΓΙΑΝΝΗ 35",
-              "locality": "Χαλκίδα",
-              "phone": "2221029509"
             }
           ]
         }

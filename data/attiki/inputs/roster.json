@@ -1,6 +1,6 @@
 {
   "sweptAt": "2026-12-10",
-  "readThrough": "2027-07-03",
+  "readThrough": "2027-07-04",
   "entries": [
     {
       "groupId": "attiki",
@@ -21579,6 +21579,18 @@
       }
     },
     {
+      "locality": "Μαρούσι",
+      "name": "ΜΥΛΩΝΑΚΗ ΚΛΕΙΩ ΚΑΙ ΣΙΑ Ο.Ε.",
+      "address": "ΑΘΗΝΑΣ 19",
+      "phone": "2108027301",
+      "groupId": "attiki",
+      "date": "2027-07-04",
+      "location": {
+        "lat": 38.0648946,
+        "lon": 23.80466
+      }
+    },
+    {
       "groupId": "attiki",
       "date": "2027-01-19",
       "locality": "Μαρούσι",
@@ -31683,6 +31695,18 @@
       }
     },
     {
+      "locality": "Αργυρούπολη",
+      "name": "ΔΗΜΑΚΑΚΟΥ ΣΤΑΥΡΟΥΛΑ",
+      "address": "ΦΛΕΜΙΝΓΚ 20 ΚΑΙ ΔΙΓΕΝΗ ΑΚΡΙΤΑ 7",
+      "phone": "2109919000",
+      "groupId": "attiki",
+      "date": "2027-07-04",
+      "location": {
+        "lat": 37.9116365,
+        "lon": 23.7508162
+      }
+    },
+    {
       "groupId": "attiki",
       "date": "2027-02-12",
       "locality": "Ελληνικό",
@@ -33156,6 +33180,18 @@
       "location": {
         "lat": 38.094973,
         "lon": 23.7345859
+      }
+    },
+    {
+      "locality": "Περιστέρι",
+      "name": "JACOTA ANA ANDREEA",
+      "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ 84",
+      "phone": "2117156357",
+      "groupId": "attiki",
+      "date": "2027-07-04",
+      "location": {
+        "lat": 38.0144611,
+        "lon": 23.6877548
       }
     },
     {

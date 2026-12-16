@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T00:28:40.462Z"
+        "uploadedAt": "2026-12-16T15:28:04.300Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "28ης ΟΚΤΩΒΡΙΟΥ 1",
               "locality": "Ιστιαία",
               "phone": "2226052506"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221094469",
-              "name": "ΛΟΥΚΑ ΠΑΝΑΓΙΩΤΑ",
-              "address": "Λ.ΚΑΡΑΜΑΝΛΗ 19",
-              "locality": "Χαλκίδα",
-              "phone": "2221094469"
             }
           ]
         },
@@ -102,6 +82,26 @@
               "address": "ΓΑΖΕΠΗ ΗΡΑΚΛΗ 49",
               "locality": "Χαλκίδα",
               "phone": "2221028079"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221094469",
+              "name": "ΛΟΥΚΑ ΠΑΝΑΓΙΩΤΑ",
+              "address": "Λ.ΚΑΡΑΜΑΝΛΗ 19",
+              "locality": "Χαλκίδα",
+              "phone": "2221094469"
             }
           ]
         },
