@@ -7,43 +7,9 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-17T11:01:50.404Z"
+        "uploadedAt": "2026-12-17T20:38:11.601Z"
       },
       "sections": [
-        {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221082202",
-              "name": "ΒΑΘΗΣ ΕΥΑΓΓΕΛΟΣ",
-              "address": "ΦΑΒΙΕΡΟΥ 40 ΠΡΩΝ ΚΤΕΛ",
-              "locality": "Χαλκίδα",
-              "phone": "2221082202"
-            },
-            {
-              "pharmacyId": "2221029600",
-              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
-              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
-              "locality": "Χαλκίδα",
-              "phone": "2221029600"
-            },
-            {
-              "pharmacyId": "2221029509",
-              "name": "ΧΑΜΗΣ ΗΛΙΑΣ",
-              "address": "ΚΑΤΣΙΚΟΓΙΑΝΝΗ 35",
-              "locality": "Χαλκίδα",
-              "phone": "2221029509"
-            }
-          ]
-        },
         {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -136,6 +102,40 @@
               "address": "ΣΑΧΤΟΥΡΗ 80",
               "locality": "Κάρυστος",
               "phone": "2224023543"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221082202",
+              "name": "ΒΑΘΗΣ ΕΥΑΓΓΕΛΟΣ",
+              "address": "ΦΑΒΙΕΡΟΥ 40 ΠΡΩΝ ΚΤΕΛ",
+              "locality": "Χαλκίδα",
+              "phone": "2221082202"
+            },
+            {
+              "pharmacyId": "2221029600",
+              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
+              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
+              "locality": "Χαλκίδα",
+              "phone": "2221029600"
+            },
+            {
+              "pharmacyId": "2221029509",
+              "name": "ΧΑΜΗΣ ΗΛΙΑΣ",
+              "address": "ΚΑΤΣΙΚΟΓΙΑΝΝΗ 35",
+              "locality": "Χαλκίδα",
+              "phone": "2221029509"
             }
           ]
         },

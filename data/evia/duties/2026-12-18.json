@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-17T11:01:50.404Z"
+        "uploadedAt": "2026-12-17T20:38:11.601Z"
       },
       "sections": [
         {
@@ -66,26 +66,6 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "14:00 ΕΩΣ 17:30",
-          "hours": {
-            "from": "14:00",
-            "to": "17:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221029600",
-              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
-              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
-              "locality": "Χαλκίδα",
-              "phone": "2221029600"
-            }
-          ]
-        },
-        {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
@@ -102,6 +82,26 @@
               "address": "ΧΑΪΝΑ 37",
               "locality": "Χαλκίδα",
               "phone": "2221020042"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:00 ΕΩΣ 17:30",
+          "hours": {
+            "from": "14:00",
+            "to": "17:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221029600",
+              "name": "ΚΟΝΤΟΥ ΕΡΙΚΕΤΗ",
+              "address": "ΑΓΙΟΥ ΑΝΤΩΝΙΟΥ 3",
+              "locality": "Χαλκίδα",
+              "phone": "2221029600"
             }
           ]
         }
