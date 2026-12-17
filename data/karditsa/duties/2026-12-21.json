@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-16T23:11:03.326Z"
+        "uploadedAt": "2026-12-17T11:02:40.644Z"
       },
       "sections": [
-        {
-          "kind": "overnight",
-          "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441027744",
-              "name": "ΑΠΟΣΤΟΛΟΠΟΥΛΟΣ ΗΛΙΑΣ",
-              "address": "ΚΑΡΑΙΣΚΑΚΗ 10",
-              "locality": "Καρδίτσα",
-              "phone": "2441027744"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -47,6 +27,26 @@
               "address": "ΙΕΖΕΚΙΗΛ & ΧΑΡΙΤΟΥ",
               "locality": "Καρδίτσα",
               "phone": "2441074126"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441027744",
+              "name": "ΑΠΟΣΤΟΛΟΠΟΥΛΟΣ ΗΛΙΑΣ",
+              "address": "ΚΑΡΑΙΣΚΑΚΗ 10",
+              "locality": "Καρδίτσα",
+              "phone": "2441027744"
             }
           ]
         }
