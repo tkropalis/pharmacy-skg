@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "groups": [
+    {
+      "id": "corfu",
+      "name": "Κέρκυρα",
+      "source": {
+        "url": "https://farmakeu.static.otenet.gr/phduties.php",
+        "uploadedAt": "2026-12-18T10:37:51.486Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2661025378",
+              "name": "ΚΑΒΒΑΔΑ ΚΛΑΙΡΗ",
+              "address": "ΕΥΓΕΝΙΟΥ ΒΟΥΛΓΑΡΕΩΣ 66 (ΕΘΝ. ΤΡΑΠΕΖΑ)",
+              "locality": "Κέρκυρα",
+              "phone": "2661025378"
+            },
+            {
+              "pharmacyId": "2661099411",
+              "name": "ΚΑΝΝΟΝΕ-ΠΑΝΔΗ ΠΑΟΛΑ",
+              "address": "ΓΟΥΒΙΑ",
+              "locality": "Γούβια",
+              "phone": "2661099411"
+            },
+            {
+              "pharmacyId": "2662051109",
+              "name": "ΠΑΝΑΓΟΥ ΗΛΙΑΝΑ",
+              "address": "ΑΡΓΥΡΑΔΕΣ",
+              "locality": "Αργυράδες",
+              "phone": "2662051109"
+            },
+            {
+              "pharmacyId": "2663031355",
+              "name": "ΡΟΥΤΣΑΚΟΣ ΝΙΚΗΤΑΣ",
+              "address": "ΚΑΡΟΥΣΑΔΕΣ",
+              "locality": "Καρουσάδες",
+              "phone": "2663031355"
+            },
+            {
+              "pharmacyId": "2662022649",
+              "name": "ΣΤΑΜΑΤΑΚΟΣ ΑΛΕΞΑΝΔΡΟΣ",
+              "address": "ΛΕΥΚΙΜΜΗ",
+              "locality": "Λευκίμμη",
+              "phone": "2662022649"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
