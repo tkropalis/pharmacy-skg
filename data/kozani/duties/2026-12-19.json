@@ -7,9 +7,69 @@
       "name": "Κοζάνη",
       "source": {
         "url": "https://kozani.efhmeries.gr/",
-        "uploadedAt": "2026-12-18T10:39:26.356Z"
+        "uploadedAt": "2026-12-18T20:37:00.673Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "5:30 ΑΠΟΓΕΥΜΑ-8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2461049355",
+              "name": "ΡΟΥΚΟΥΝΑΚΗ ΕΛΕΥΘΕΡΙΑ",
+              "address": "ΝΙΚΟΜΗΔΕΙΑΣ 23",
+              "locality": "Κοζάνη",
+              "phone": "2461049355"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "8:30 ΠΡΩΙ - 2:30 ΜΕΣΗΜΕΡΙ & 5:30 ΑΠΟΓΕΥΜΑ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2463022400",
+              "name": "ΘΕΟΦΑΝΟΥΣ ΕΥΦΡΟΣΥΝΗ",
+              "address": "25ΗΣ ΜΑΡΤΙΟΥ 29 (Απέναντι από την EUROBANK)",
+              "locality": "Πτολεμαΐδα",
+              "phone": "2463022400"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "8:30 ΠΡΩΙ - 2:30 ΜΕΣΗΜΕΡΙ & 5:30 ΑΠΟΓΕΥΜΑ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2463022400",
+              "name": "ΘΕΟΦΑΝΟΥΣ ΕΥΦΡΟΣΥΝΗ",
+              "address": "25ΗΣ ΜΑΡΤΙΟΥ 29 (Απέναντι από την EUROBANK)",
+              "locality": "Πτολεμαΐδα",
+              "phone": "2463022400"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -103,66 +163,6 @@
               "address": "ΦΙΛΊΠΠΟΥ Β 3 & ΠΕΡΓΑΜΟΥ",
               "locality": "Κοζάνη",
               "phone": "2461022020"
-            }
-          ]
-        },
-        {
-          "kind": "saturday-extra",
-          "heading": "8:30 ΠΡΩΙ - 2:30 ΜΕΣΗΜΕΡΙ & 5:30 ΑΠΟΓΕΥΜΑ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:30",
-            "to": "14:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2463022400",
-              "name": "ΘΕΟΦΑΝΟΥΣ ΕΥΦΡΟΣΥΝΗ",
-              "address": "25ΗΣ ΜΑΡΤΙΟΥ 29 (Απέναντι από την EUROBANK)",
-              "locality": "Πτολεμαΐδα",
-              "phone": "2463022400"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "8:30 ΠΡΩΙ - 2:30 ΜΕΣΗΜΕΡΙ & 5:30 ΑΠΟΓΕΥΜΑ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2463022400",
-              "name": "ΘΕΟΦΑΝΟΥΣ ΕΥΦΡΟΣΥΝΗ",
-              "address": "25ΗΣ ΜΑΡΤΙΟΥ 29 (Απέναντι από την EUROBANK)",
-              "locality": "Πτολεμαΐδα",
-              "phone": "2463022400"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "5:30 ΑΠΟΓΕΥΜΑ-8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2461049355",
-              "name": "ΡΟΥΚΟΥΝΑΚΗ ΕΛΕΥΘΕΡΙΑ",
-              "address": "ΝΙΚΟΜΗΔΕΙΑΣ 23",
-              "locality": "Κοζάνη",
-              "phone": "2461049355"
             }
           ]
         }

@@ -7,29 +7,9 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-12-18T10:38:22.895Z"
+        "uploadedAt": "2026-12-18T20:35:58.029Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521047210",
-              "name": "ΚΑΛΑΪΤΖΙΔΟΥ ΚΑΤΕΡΙΝΑ",
-              "address": "ΔΗΜΟΚΡΙΤΟΥ & ΑΙΣΧΥΛΟΥ 11Α",
-              "locality": "Δράμα",
-              "phone": "2521047210"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΛΕΩΦ. ΑΓΙΑΣ ΣΟΦΙΑΣ 1",
               "locality": "Δράμα",
               "phone": "2521303481"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521047210",
+              "name": "ΚΑΛΑΪΤΖΙΔΟΥ ΚΑΤΕΡΙΝΑ",
+              "address": "ΔΗΜΟΚΡΙΤΟΥ & ΑΙΣΧΥΛΟΥ 11Α",
+              "locality": "Δράμα",
+              "phone": "2521047210"
             }
           ]
         },

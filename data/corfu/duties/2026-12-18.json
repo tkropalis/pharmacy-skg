@@ -7,33 +7,26 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-12-18T10:37:51.486Z"
+        "uploadedAt": "2026-12-18T20:35:26.569Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 ΕΩΣ ΤΙΣ 8:00 ΤΟ ΠΡΩΙ ΤΗΣ ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2661025378",
-              "name": "ΚΑΒΒΑΔΑ ΚΛΑΙΡΗ",
-              "address": "ΕΥΓΕΝΙΟΥ ΒΟΥΛΓΑΡΕΩΣ 66 (ΕΘΝ. ΤΡΑΠΕΖΑ)",
+              "pharmacyId": "2661031992",
+              "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
               "locality": "Κέρκυρα",
-              "phone": "2661025378"
-            },
-            {
-              "pharmacyId": "2661099411",
-              "name": "ΚΑΝΝΟΝΕ-ΠΑΝΔΗ ΠΑΟΛΑ",
-              "address": "ΓΟΥΒΙΑ",
-              "locality": "Γούβια",
-              "phone": "2661099411"
+              "phone": "2661031992"
             },
             {
               "pharmacyId": "2662051109",
