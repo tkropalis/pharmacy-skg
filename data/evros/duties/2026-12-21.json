@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T10:07:56.944Z"
+        "uploadedAt": "2026-12-19T19:53:16.539Z"
       },
       "sections": [
         {
@@ -34,41 +34,6 @@
               "address": "ΑΓ. ΘΕΟΔΩΡΩΝ 150",
               "locality": "Ορεστιάδα",
               "phone": "2552029084"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00-08:00*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2555022229",
-              "name": "ΗΛΙΑΚΗ ΒΑΣΙΛΙΚΗ",
-              "address": "ΠΛΑΣΤΗΡΑ 3",
-              "locality": "Φέρες",
-              "phone": "2555022229"
-            },
-            {
-              "pharmacyId": "2554022013",
-              "name": "ΜΠΑΜΙΔΟΥ ΚΟΡΤΕΣΣΑ ΤΟΥ ΠΑΝΑΓΙΩΤΗ",
-              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 211",
-              "locality": "Σουφλί",
-              "phone": "2554022013"
-            },
-            {
-              "pharmacyId": "2554042042",
-              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
-              "address": "ΝΙΚΗΣ 19",
-              "locality": "Τυχερό, Προβατώνας",
-              "phone": "2554042042"
             }
           ]
         },
@@ -109,6 +74,41 @@
               "address": "Ι. Καβύρη 36 (γωνία Βιζβύζη)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551021444"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2555022229",
+              "name": "ΗΛΙΑΚΗ ΒΑΣΙΛΙΚΗ",
+              "address": "ΠΛΑΣΤΗΡΑ 3",
+              "locality": "Φέρες",
+              "phone": "2555022229"
+            },
+            {
+              "pharmacyId": "2554022013",
+              "name": "ΜΠΑΜΙΔΟΥ ΚΟΡΤΕΣΣΑ ΤΟΥ ΠΑΝΑΓΙΩΤΗ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 211",
+              "locality": "Σουφλί",
+              "phone": "2554022013"
+            },
+            {
+              "pharmacyId": "2554042042",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
+              "address": "ΝΙΚΗΣ 19",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042042"
             }
           ]
         }

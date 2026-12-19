@@ -7,29 +7,9 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T10:08:53.445Z"
+        "uploadedAt": "2026-12-19T19:54:12.114Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741025806",
-              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
-              "address": "ΝΟΤΑΡΑ 78",
-              "locality": "Κόρινθος",
-              "phone": "2741025806"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 22:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
@@ -75,26 +55,6 @@
               "address": "ΕΟ ΙΣΘΜΟΥ ΑΡΧΑΙΑΣ ΕΠΙΔΑΥΡΟΥ",
               "locality": "Ίσθμια",
               "phone": "2741775315"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
-          "hours": {
-            "from": "08:00",
-            "to": "21:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741088100",
-              "name": "ΦΑΡΜΑΚΕΙΟ ΧΡΙΣΤΙΝΑΣ ΚΟΡΚΑ ΚΑΙ ΣΙΑ Ο.Ε.",
-              "address": "ΑΣΣΟΣ",
-              "locality": "Άσσος",
-              "phone": "2741088100"
             }
           ]
         },
@@ -209,6 +169,67 @@
         },
         {
           "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741025806",
+              "name": "Σ.Φ. ΚΑΡΑΒΟΚΥΡΗ ΜΑΡΙΑ-ΠΑΠΑΘΑΝΑΣΙΟΥ ΑΝΑΣΤΑΣΙΟΣ ΟΕ",
+              "address": "ΝΟΤΑΡΑ 78",
+              "locality": "Κόρινθος",
+              "phone": "2741025806"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
+          "hours": {
+            "from": "08:00",
+            "to": "21:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741088100",
+              "name": "ΦΑΡΜΑΚΕΙΟ ΧΡΙΣΤΙΝΑΣ ΚΟΡΚΑ ΚΑΙ ΣΙΑ Ο.Ε.",
+              "address": "ΑΣΣΟΣ",
+              "locality": "Άσσος",
+              "phone": "2741088100"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "22:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741053700",
+              "name": "ΚΑΛΠΑΞΗΣ ΑΝΔΡΕΑΣ",
+              "address": "ΒΡΑΧΑΤΙ",
+              "locality": "Βραχάτι",
+              "phone": "2741053700"
+            }
+          ]
+        },
+        {
+          "kind": "day",
           "heading": "08:30 ΕΩΣ 20:30 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
           "hours": {
             "from": "08:30",
@@ -313,27 +334,6 @@
               "address": "ΑΡΧΑΙΑ ΚΟΡΙΝΘΟΣ (4Ομ ΑΠΟ ΤΟ ΚΕΝΤΡΟ)",
               "locality": "Αρχαία Κόρινθος",
               "phone": "2741031655"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
-          "hours": {
-            "from": "22:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741053700",
-              "name": "ΚΑΛΠΑΞΗΣ ΑΝΔΡΕΑΣ",
-              "address": "ΒΡΑΧΑΤΙ",
-              "locality": "Βραχάτι",
-              "phone": "2741053700"
             }
           ]
         }

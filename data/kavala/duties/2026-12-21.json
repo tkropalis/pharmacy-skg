@@ -7,29 +7,9 @@
       "name": "Καβάλα",
       "source": {
         "url": "https://kavala.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T10:08:34.396Z"
+        "uploadedAt": "2026-12-19T19:53:53.552Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2510223619",
-              "name": "ΝΙΚΟΛΑΪΔΟΥ ΑΝΑΣΤΑΣΙΑ",
-              "address": "ΡΟΥΣΒΕΛΤ ΚΑΙ ΣΕΡΔΑΡΟΓΛΟΥ 8",
-              "locality": "Καβάλα",
-              "phone": "2510223619"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "ΜΗΤΡΟΠΟΛΙΤΟΥ ΧΡΥΣΟΣΤΟΜΟΥ 6",
               "locality": "Καβάλα",
               "phone": "2510229257"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2510223619",
+              "name": "ΝΙΚΟΛΑΪΔΟΥ ΑΝΑΣΤΑΣΙΑ",
+              "address": "ΡΟΥΣΒΕΛΤ ΚΑΙ ΣΕΡΔΑΡΟΓΛΟΥ 8",
+              "locality": "Καβάλα",
+              "phone": "2510223619"
             }
           ]
         }
