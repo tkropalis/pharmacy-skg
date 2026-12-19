@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-18T20:36:11.537Z"
+        "uploadedAt": "2026-12-19T10:07:56.944Z"
       },
       "sections": [
         {
@@ -34,26 +34,6 @@
               "address": "ΑΓ. ΘΕΟΔΩΡΩΝ 150",
               "locality": "Ορεστιάδα",
               "phone": "2552029084"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:30-08:00",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551021444",
-              "name": "Σ.Φ. ΑΔΑΜΙΔΗΣ Α.-ΑΔΑΜΙΔΟΥ Μ.",
-              "address": "Ι. Καβύρη 36 (γωνία Βιζβύζη)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551021444"
             }
           ]
         },
@@ -109,6 +89,26 @@
               "address": "Ελ. Βενιζέλου 54 (όπισθεν ΟΤΕ)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551024266"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30-08:00",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551021444",
+              "name": "Σ.Φ. ΑΔΑΜΙΔΗΣ Α.-ΑΔΑΜΙΔΟΥ Μ.",
+              "address": "Ι. Καβύρη 36 (γωνία Βιζβύζη)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551021444"
             }
           ]
         }
