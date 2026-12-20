@@ -7,7 +7,7 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T10:10:14.860Z"
+        "uploadedAt": "2026-12-20T20:14:16.890Z"
       },
       "sections": [
         {
@@ -27,47 +27,6 @@
               "address": "ΠΛΑΤΕΙΑ ΔΗΜΟΤΙΚΗΣ ΑΓΟΡΑΣ/ΡLΑΤΙΑ DIMOTIKIS AGORAS",
               "locality": "Χανιά",
               "phone": "2821043011"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
-          "hours": {
-            "from": "08:30",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2821056188",
-              "name": "ΚΕΛΑΪΔΗ ΟΛΓΑ/ΚΕLΑΙDΙ OLGA",
-              "address": "ΔΑΣΚΑΛΟΓΙΑΝΝΗ 43/DASKALOGIANNI 43",
-              "locality": "Χανιά",
-              "phone": "2821056188"
-            },
-            {
-              "pharmacyId": "2821601496",
-              "name": "ΜΑΝΔΡΑΜΠΑΖΑΚΗ ΜΑΡΙΑ/ΜΑΝDRΑΜΒΑΖΑΚΙ MARY",
-              "address": "ΑΝ. ΓΟΓΟΝΗ 137/AN. GOGONI 137",
-              "locality": "Μουρνιές",
-              "phone": "2821601496"
-            },
-            {
-              "pharmacyId": "2821049777",
-              "name": "ΤΣΕΡΕΤΟΠΟΥΛΟΥ Ε. - ΧΑΤΖΗΑΘΑΝΑΣΙΟΥ Σ.",
-              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 49 - ΚΟΥΝΟΥΠΙΔΙΑΝΑ/ΕL. VENIZELOU 90, KOUNOUPIDIANA",
-              "locality": "Ακρωτήρι",
-              "phone": "2821049777"
-            },
-            {
-              "pharmacyId": "2821033466",
-              "name": "ΦΑΝΟΥΡΓΙΑΚΗΣ ΒΑΣΙΛΗΣ & ΣΙΑ ΟΕ/FΑΝΟURGΙΑΚΙS VASILIS",
-              "address": "Π. Ε. Ο. ΧΑΝΙΩΝ-ΚΙΣΣΑΜΟΥ (ΔΙΠΛΑ ΣΕ ΒΙΒΛΙΟΠΩΛΕΙΟ ΠΟΠΗΘΕΟΔΩΡΑΚΗ)/ΚΙSΑΜΟU-DΑRΑΤSΟ",
-              "locality": "Νέα Κυδωνία",
-              "phone": "2821033466"
             }
           ]
         },
@@ -109,6 +68,47 @@
               "address": "ΗΡΩΩΝ ΠΟΛΥΤΕΧΝΕΙΟΥ 143 ΚΑΣΤΕΛΙ/ΙRΟΟΝ POLITEXNIOU 143 KASTELI",
               "locality": "Δήμος Κισσάμου",
               "phone": "2822022182"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821056188",
+              "name": "ΚΕΛΑΪΔΗ ΟΛΓΑ/ΚΕLΑΙDΙ OLGA",
+              "address": "ΔΑΣΚΑΛΟΓΙΑΝΝΗ 43/DASKALOGIANNI 43",
+              "locality": "Χανιά",
+              "phone": "2821056188"
+            },
+            {
+              "pharmacyId": "2821601496",
+              "name": "ΜΑΝΔΡΑΜΠΑΖΑΚΗ ΜΑΡΙΑ/ΜΑΝDRΑΜΒΑΖΑΚΙ MARY",
+              "address": "ΑΝ. ΓΟΓΟΝΗ 137/AN. GOGONI 137",
+              "locality": "Μουρνιές",
+              "phone": "2821601496"
+            },
+            {
+              "pharmacyId": "2821049777",
+              "name": "ΤΣΕΡΕΤΟΠΟΥΛΟΥ Ε. - ΧΑΤΖΗΑΘΑΝΑΣΙΟΥ Σ.",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 49 - ΚΟΥΝΟΥΠΙΔΙΑΝΑ/ΕL. VENIZELOU 90, KOUNOUPIDIANA",
+              "locality": "Ακρωτήρι",
+              "phone": "2821049777"
+            },
+            {
+              "pharmacyId": "2821033466",
+              "name": "ΦΑΝΟΥΡΓΙΑΚΗΣ ΒΑΣΙΛΗΣ & ΣΙΑ ΟΕ/FΑΝΟURGΙΑΚΙS VASILIS",
+              "address": "Π. Ε. Ο. ΧΑΝΙΩΝ-ΚΙΣΣΑΜΟΥ (ΔΙΠΛΑ ΣΕ ΒΙΒΛΙΟΠΩΛΕΙΟ ΠΟΠΗΘΕΟΔΩΡΑΚΗ)/ΚΙSΑΜΟU-DΑRΑΤSΟ",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821033466"
             }
           ]
         }
