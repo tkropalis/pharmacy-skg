@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "groups": [
+    {
+      "id": "evros",
+      "name": "Έβρος",
+      "source": {
+        "url": "https://evros.efhmeries.gr/",
+        "uploadedAt": "2026-12-20T10:13:30.087Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551082280",
+              "name": "ΠΑΠΑΖΟΓΛΟΥ ΧΡΙΣΤΙΝΑ",
+              "address": "Κύπρου 20 (πλατεία Παλ. Δημαρχίας)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551082280"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "10:00-14:00 & 18:00-08:00",
+          "hours": {
+            "from": "10:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551053464",
+              "name": "ΔΗΜΗΤΡΙΑΔΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "Κων.Παλαιολόγου 34",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551053464"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "10:00-14:00 & 18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551053464",
+              "name": "ΔΗΜΗΤΡΙΑΔΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "Κων.Παλαιολόγου 34",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551053464"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2552112450",
+              "name": "ΖΗΣΙΔΗΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "Λ. ΒΑΣ. ΚΩΝΣΤΑΝΤΙΝΟΥ 36",
+              "locality": "Ορεστιάδα",
+              "phone": "2552112450"
+            },
+            {
+              "pharmacyId": "2553025115",
+              "name": "Σ.Φ. ΒΑΦΕΙΑΔΗΣ Π. - ΒΑΦΕΙΑΔΟΥ Κ.",
+              "address": "25ΗΣ ΜΑΪΟΥ 131",
+              "locality": "Διδυμότειχο",
+              "phone": "2553025115"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2554023176",
+              "name": "ΑΛΑΤΖΙΑ ΟΛΓΑ",
+              "address": "ΒΑΣ. ΓΕΩΡΓΙΟΥ 93",
+              "locality": "Σουφλί",
+              "phone": "2554023176"
+            },
+            {
+              "pharmacyId": "2555022229",
+              "name": "ΗΛΙΑΚΗ ΒΑΣΙΛΙΚΗ",
+              "address": "ΠΛΑΣΤΗΡΑ 3",
+              "locality": "Φέρες",
+              "phone": "2555022229"
+            },
+            {
+              "pharmacyId": "2554042042",
+              "name": "ΣΤΑΜΑΤΙΟΥ ΤΗΛ. & ΟΛΓΑ",
+              "address": "ΝΙΚΗΣ 19",
+              "locality": "Τυχερό, Προβατώνας",
+              "phone": "2554042042"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

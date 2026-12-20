@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "groups": [
+    {
+      "id": "arta",
+      "name": "Άρτα",
+      "source": {
+        "url": "https://arta.efhmeries.gr/",
+        "uploadedAt": "2026-12-20T10:13:04.356Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2681070145",
+              "name": "ΠΑΠΑΔΗΜΗΤΡΙΟΥ ΒΙΚΤΩΡΙΑ",
+              "address": "ΑΓΙΑΣ ΣΟΦΙΑΣ ΚΑΙ ΒΑΣΙΛΕΩΣ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+              "locality": "Άρτα",
+              "phone": "2681070145"
+            },
+            {
+              "pharmacyId": "2681069346",
+              "name": "ΠΛΕΥΡΗ ΟΛΓΑ",
+              "address": "ΣΥΚΙΕΣ",
+              "locality": "Άρτα",
+              "phone": "2681069346"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

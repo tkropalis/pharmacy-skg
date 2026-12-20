@@ -7,9 +7,63 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T19:54:12.114Z"
+        "uploadedAt": "2026-12-20T10:14:25.789Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741022067",
+              "name": "ΜΑΜΑΛΟΥΚΑΣ Γ. ΚΩΝΣΤΑΝΤΙΝΟΣ",
+              "address": "ΠΥΛΑΡΙΝΟΥ 49",
+              "locality": "Κόρινθος",
+              "phone": "2741022067"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "10:00 ΕΩΣ 14:00",
+          "hours": {
+            "from": "10:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741039000",
+              "name": "ΓΚΙΛΙΤΣΗΣ ΝΙΚΟΛΑΟΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
+              "address": "ΑΘΙΚΙΑ",
+              "locality": "Αθίκια",
+              "phone": "2741039000"
+            },
+            {
+              "pharmacyId": "2741087397",
+              "name": "ΚΑΝΕΛΛΟΠΟΥΛΟΥ ΜΑΡΙΑ ΚΑΙ ΣΙΑ ΕΕ",
+              "address": "ΛΕΧΑΙΟ",
+              "locality": "Λέχαιο",
+              "phone": "2741087397"
+            },
+            {
+              "pharmacyId": "2741036008",
+              "name": "ΤΣΙΛΙΓΚΙΡΗ Α. ΑΓΓΕΛΙΚΗ",
+              "address": "ΕΞΑΜΙΛΙΑ",
+              "locality": "Εξαμίλια",
+              "phone": "2741036008"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 22:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
@@ -183,81 +237,6 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741022067",
-              "name": "ΜΑΜΑΛΟΥΚΑΣ Γ. ΚΩΝΣΤΑΝΤΙΝΟΣ",
-              "address": "ΠΥΛΑΡΙΝΟΥ 49",
-              "locality": "Κόρινθος",
-              "phone": "2741022067"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "10:00 ΕΩΣ 14:00",
-          "hours": {
-            "from": "10:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741039000",
-              "name": "ΓΚΙΛΙΤΣΗΣ ΝΙΚΟΛΑΟΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
-              "address": "ΑΘΙΚΙΑ",
-              "locality": "Αθίκια",
-              "phone": "2741039000"
-            },
-            {
-              "pharmacyId": "2741087397",
-              "name": "ΚΑΝΕΛΛΟΠΟΥΛΟΥ ΜΑΡΙΑ ΚΑΙ ΣΙΑ ΕΕ",
-              "address": "ΛΕΧΑΙΟ",
-              "locality": "Λέχαιο",
-              "phone": "2741087397"
-            },
-            {
-              "pharmacyId": "2741036008",
-              "name": "ΤΣΙΛΙΓΚΙΡΗ Α. ΑΓΓΕΛΙΚΗ",
-              "address": "ΕΞΑΜΙΛΙΑ",
-              "locality": "Εξαμίλια",
-              "phone": "2741036008"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
-          "hours": {
-            "from": "22:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741053700",
-              "name": "ΚΑΛΠΑΞΗΣ ΑΝΔΡΕΑΣ",
-              "address": "ΒΡΑΧΑΤΙ",
-              "locality": "Βραχάτι",
-              "phone": "2741053700"
-            }
-          ]
-        },
-        {
-          "kind": "day",
           "heading": "09:00 ΕΩΣ 13:00",
           "hours": {
             "from": "09:00",
@@ -293,6 +272,27 @@
               "address": "ΑΣΣΟΣ",
               "locality": "Άσσος",
               "phone": "2741088100"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "22:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741053700",
+              "name": "ΚΑΛΠΑΞΗΣ ΑΝΔΡΕΑΣ",
+              "address": "ΒΡΑΧΑΤΙ",
+              "locality": "Βραχάτι",
+              "phone": "2741053700"
             }
           ]
         }
