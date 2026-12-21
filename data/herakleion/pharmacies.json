@@ -265,7 +265,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.3380661,
         "lon": 25.1299376,
@@ -580,7 +580,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3414848,
         "lon": 25.1339812,
@@ -1136,6 +1136,27 @@
       }
     },
     {
+      "id": "2810240122",
+      "name": "ΒΟΥΡΟΥΚΟΣ ΚΩΝ. ΠΑΝΑΓΙΩΤΗΣ",
+      "address": "ΑΡΤΕΜΗΣΙΑΣ 148Α & Λ. ΙΚΑΡΟΥ Ν.ΑΛΙΚΑΡΝΑΣΣΟΣ",
+      "locality": "Νέα Αλικαρνασσός",
+      "postcode": null,
+      "phone": "2810240122",
+      "groupId": "herakleion",
+      "sources": [
+        "iteq-herakleion"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "location": {
+        "lat": 35.3388055,
+        "lon": 25.1578752,
+        "ref": "https://herakleion.efhmeries.gr/Home/Details/58487",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2810240910",
       "name": "ΠΡΙΝΑΡΗΣ Σ. ΓΕΩΡΓΙΟΣ",
       "address": "ΜΙΛΤΙΑΔΗ ΚΑΡΑΤΖΗ 27 ΠΡΟΣ ΒΙΠΕ ΗΡΑΚΛΕΙΟΥ",
@@ -1189,7 +1210,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3324692,
         "lon": 25.136344,
@@ -1798,7 +1819,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-13",
       "location": {
         "lat": 35.3387056,
         "lon": 25.1326739,
@@ -1903,7 +1924,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3391579,
         "lon": 25.1317544,
@@ -2071,7 +2092,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.314024,
         "lon": 25.1481314,
@@ -2155,7 +2176,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-10-16",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3373257,
         "lon": 25.1326476,
@@ -2365,7 +2386,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3348275,
         "lon": 25.0919527,
@@ -3352,7 +3373,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3295797,
         "lon": 25.2611284,
@@ -3646,7 +3667,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3356523,
         "lon": 25.1179275,
@@ -3751,7 +3772,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3362486,
         "lon": 25.1233349,
@@ -3835,7 +3856,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.1426915,
         "lon": 25.2648432,
@@ -4423,7 +4444,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3153174,
         "lon": 25.3937298,
@@ -4444,7 +4465,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.331734,
         "lon": 25.3452693,
@@ -4486,7 +4507,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.3141363,
         "lon": 25.3951863,
@@ -4696,7 +4717,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.2835724,
         "lon": 25.4643119,
@@ -4780,7 +4801,7 @@
         "iteq-herakleion"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.2632695,
         "lon": 25.4226697,
