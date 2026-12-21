@@ -7,69 +7,9 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-21T11:56:58.224Z"
+        "uploadedAt": "2026-12-21T23:07:04.279Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221062843",
-              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
-              "address": "ΝΕΟΦΥΤΟΥ 48Β",
-              "locality": "Χαλκίδα",
-              "phone": "2221062843"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "17:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221062843",
-              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
-              "address": "ΝΕΟΦΥΤΟΥ 48Β",
-              "locality": "Χαλκίδα",
-              "phone": "2221062843"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221024646",
-              "name": "ΚΑΤΣΑΝΤΩΝΗΣ ΓΕΩΡΓΙΟΣ",
-              "address": "ΔΟΥΝΑ 8-10 ΕΝΑΝΤΙ ΔΙΚΑΣΤΗΡΙΩΝ",
-              "locality": "Χαλκίδα",
-              "phone": "2221024646"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -82,11 +22,11 @@
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2226052911",
-              "name": "ΚΟΚΚΙΝΟΖΗΣ ΜΙΧΑΗΛ",
-              "address": "25ης ΜΑΡΤΙΟΥ 14",
+              "pharmacyId": "2226052255",
+              "name": "ΚΛ/ΚΟ ΦΑΡΜΑΚΕΙΟ ΒΟΓΙΑΤΖΟΓΛΟΥ",
+              "address": "8ης ΜΑΪΟΥ 1",
               "locality": "Ιστιαία",
-              "phone": "2226052911"
+              "phone": "2226052255"
             },
             {
               "pharmacyId": "2221044344",
@@ -162,6 +102,66 @@
               "address": "ΑΡΕΘΟΥΣΗΣ 217",
               "locality": "Χαλκίδα",
               "phone": "2221076486"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221062843",
+              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
+              "address": "ΝΕΟΦΥΤΟΥ 48Β",
+              "locality": "Χαλκίδα",
+              "phone": "2221062843"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221062843",
+              "name": "ΑΝΤΩΝΙΟΥ ΝΙΚΟΛΑΟΣ",
+              "address": "ΝΕΟΦΥΤΟΥ 48Β",
+              "locality": "Χαλκίδα",
+              "phone": "2221062843"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221024646",
+              "name": "ΚΑΤΣΑΝΤΩΝΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΔΟΥΝΑ 8-10 ΕΝΑΝΤΙ ΔΙΚΑΣΤΗΡΙΩΝ",
+              "locality": "Χαλκίδα",
+              "phone": "2221024646"
             }
           ]
         }
