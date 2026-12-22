@@ -157,13 +157,14 @@ The site rebuilds on every push, so a data commit from the scheduled workflow re
 
 6. **Cron Jobs** (`crons` in `vercel.json`, decision D31): `/api/cron/` runs every hour on two schedules and starts `update-data.yml` at 06:20 and 18:20 and `rebuild.yml` at 00:05, Athens time. `/api/indexnow/` runs every hour too and, at 00:45, 07:45 and 19:45 Athens time, sends each city's page for today to IndexNow (Bing, Yandex, Seznam, Naver), with the key in `public/<key>.txt`; it reads the cities from the live `/data/index.json` with the stale-data check's User-Agent, so the Firewall bypass in step 7 covers it. Check them under the project's Settings, Cron Jobs, and the function's logs.
    Once, by hand: add the site to Bing Webmaster Tools (import it from Google Search Console) and submit `/sitemap.xml` there.
-7. **Firewall** (decision D30), set in the dashboard, in this order:
-   1. **Bypass** for verified search engines and AI assistants (bot name: googlebot, google-inspectiontool, bingbot, applebot, duckduckbot, oai-searchbot, chatgpt-user, perplexitybot, perplexity-user, claude-searchbot, claude-user, amazonbot), so rate limits never slow them down.
-   2. **Deny** SEO crawlers (user agent matching `AhrefsBot|AhrefsSiteAudit|SemrushBot|SERankingBacklinksBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot`) and the two automation fingerprints of 20 Nov 2026 (JA4 `t13d1516h2_8daaf6152771_d8a2da3f94cd` and `t13d1011h2_61a7ad8aa9b6_3fcd1a44f3e3`).
-   3. **Rate limit** `/api/report` and `/api/feedback` (the same rule, both paths): 5 requests per 10 minutes per IP, then 429.
-   4. **Rate limit** everything: 600 requests per minute per IP, then 429. Opening the app takes about 16.
-   5. **Bypass** link previews (user agent matching `WhatsApp|Viber|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|LinkedInBot|Discordbot|SkypeUriPreview|redditbot|Pinterestbot`) and the stale-data check (user agent starting `pharmacy-skg-freshness`, path `/data/`), which Bot Protection would otherwise challenge with a 429.
-   6. Managed rules: Bot Protection on Challenge; AI Bots with AI Crawlers on Deny and AI Assistants on Log.
+7. **Firewall** (decision D30), in this order (live since 22 Dec 2026):
+   1. **Deny** SEO crawlers (user agent matching `AhrefsBot|AhrefsSiteAudit|SemrushBot|SERankingBacklinksBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot`). Don't deny by JA4 fingerprint: `t13d1516h2_8daaf6152771_d8a2da3f94cd` and `t13d1011h2_61a7ad8aa9b6_3fcd1a44f3e3`, from the burst of 20 Nov 2026, are also ordinary Chrome and OAI-SearchBot.
+   2. **Rate limit** `/api/report` and `/api/feedback` (the same rule, both paths): 5 requests per 10 minutes per IP, then 429.
+   3. **Rate limit** everything: 600 requests per minute per IP, then 429. Opening the app takes about 16.
+   4. **Bypass** link previews (user agent matching `WhatsApp|Viber|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|LinkedInBot|Discordbot|SkypeUriPreview|redditbot|Pinterestbot`) and the stale-data check (user agent starting `pharmacy-skg-freshness`, path `/data/`), which Bot Protection would otherwise challenge with a 429.
+   5. Managed rules: Bot Protection on Challenge; AI Bots with AI Crawlers on Deny and AI Assistants on Log.
+
+   There is no bypass for verified search engines and AI assistants by bot name: on Pro, Vercel allows bot conditions only in a Priority project ($200 a month). They stay far below the rate limit without it. Don't replace it with a user-agent bypass, which anyone can fake. AI Crawlers also denies Amazonbot.
 
 ## Security headers
 
