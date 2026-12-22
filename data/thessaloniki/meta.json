@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "city": "thessaloniki",
-  "updatedAt": "2026-12-19T10:06:38.014Z",
-  "checkedAt": "2026-12-22T11:43:28.231Z",
+  "updatedAt": "2026-12-22T21:31:00.607Z",
+  "checkedAt": "2026-12-22T21:31:00.607Z",
   "duties": {
     "from": "2026-06-04",
     "to": "2026-12-25"
@@ -12,6 +12,11 @@
       "from": "2026-11-01",
       "to": "2026-12-31",
       "file": "extended-hours/2026-11-01_2026-12-31.json"
+    },
+    {
+      "from": "2027-01-01",
+      "to": "2027-02-28",
+      "file": "extended-hours/2027-01-01_2027-02-28.json"
     }
   ],
   "sources": [

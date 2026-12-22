@@ -13,7 +13,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.5040092,
         "lon": 24.0087278,
@@ -34,7 +34,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.5031781,
         "lon": 24.0267562,
@@ -118,11 +118,32 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.5100736,
         "lon": 24.0300941,
         "ref": "https://chania.efhmeries.gr/Home/Details/13504",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2821009551",
+      "name": "ΜΙΧΕΛΑΚΗ ΑΙΚΑΤΕΡΙΝΗ/ΜΙCΗΕLΑΚΙ KATHRENE",
+      "address": "ΟΑΣΗ ΒΑΡΥΠΕΤΡΟΥ (ΚΟΝΤΑ ΣΕ ΟΠΑΠ)/ΟΑSΙ-VΑRΥΡΕΤRΟ \"AGYIA\"",
+      "locality": "Μουρνιές",
+      "postcode": null,
+      "phone": "2821009551",
+      "groupId": "chania",
+      "sources": [
+        "iteq-chania"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "location": {
+        "lat": 35.481667,
+        "lon": 23.9569172,
+        "ref": "https://chania.efhmeries.gr/Home/Details/15088",
         "source": "list",
         "precision": "exact"
       }
@@ -202,7 +223,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.512957,
         "lon": 23.967459,
@@ -244,7 +265,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.5078029,
         "lon": 23.9790945,
@@ -265,7 +286,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.497636,
         "lon": 23.963017,
@@ -307,7 +328,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "location": {
         "lat": 35.5598308,
         "lon": 24.0942292,
@@ -454,7 +475,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.5068073,
         "lon": 23.9880296,
@@ -748,7 +769,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.5122821,
         "lon": 24.0215295,
@@ -769,11 +790,32 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-24",
       "location": {
         "lat": 35.5144822,
         "lon": 24.0255975,
         "ref": "https://chania.efhmeries.gr/Home/Details/13482",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2821057393",
+      "name": "ΑΔΟΝΤΑΚΗΣ ΣΠΥΡΟΣ/ΑDΟΝΤΑΚΙS SPYROS",
+      "address": "ΤΖΑΝΑΚΑΚΗ 106/TZANAKAKI 106",
+      "locality": "Χανιά",
+      "postcode": null,
+      "phone": "2821057393",
+      "groupId": "chania",
+      "sources": [
+        "iteq-chania"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "location": {
+        "lat": 35.5107793,
+        "lon": 24.0249137,
+        "ref": "https://chania.efhmeries.gr/Home/Details/15057",
         "source": "list",
         "precision": "exact"
       }
@@ -874,7 +916,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.5138298,
         "lon": 24.0180367,
@@ -895,7 +937,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.5155989,
         "lon": 24.1076107,
@@ -937,7 +979,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.5321675,
         "lon": 24.0764789,
@@ -1021,7 +1063,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.5134669,
         "lon": 24.0230911,
@@ -1126,7 +1168,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.5164381,
         "lon": 24.0179193,
@@ -1189,7 +1231,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.4880754,
         "lon": 24.0713227,
@@ -1294,7 +1336,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-23",
       "location": {
         "lat": 35.487803,
         "lon": 24.0735652,
@@ -1315,7 +1357,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.4878205,
         "lon": 24.0733964,
@@ -1336,7 +1378,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.4876131,
         "lon": 24.061287,
@@ -1504,7 +1546,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.5040946,
         "lon": 24.020972,
@@ -1546,7 +1588,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-24",
       "location": {
         "lat": 35.51259,
         "lon": 24.0175949,
@@ -1567,7 +1609,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.513382,
         "lon": 24.0161691,
@@ -1588,7 +1630,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-27",
       "location": {
         "lat": 35.5089801,
         "lon": 24.0269311,
@@ -1609,7 +1651,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
       "location": {
         "lat": 35.5137304,
         "lon": 24.0177421,
@@ -1672,7 +1714,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 35.5125937,
         "lon": 24.0185466,
@@ -1693,7 +1735,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-24",
       "location": {
         "lat": 35.5011511,
         "lon": 24.0214713,
@@ -1756,7 +1798,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.5187719,
         "lon": 24.0407425,
@@ -1840,7 +1882,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.4940194,
         "lon": 23.6540401,
@@ -1903,7 +1945,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 35.2294606,
         "lon": 23.6819128,

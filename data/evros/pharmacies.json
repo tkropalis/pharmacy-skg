@@ -275,6 +275,27 @@
       }
     },
     {
+      "id": "2551026442",
+      "name": "ΓΕΩΡΓΙΟΥ ΑΝΤΩΝΙΟΣ",
+      "address": "Λεωφ. Δημοκρατίας 173",
+      "locality": "Αλεξανδρούπολη",
+      "postcode": null,
+      "phone": "2551026442",
+      "groupId": "evros",
+      "sources": [
+        "iteq-evros"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "location": {
+        "lat": 40.846385,
+        "lon": 25.8786724,
+        "ref": "https://evros.efhmeries.gr/Home/Details/4254",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2551026478",
       "name": "Σ.Φ. ΜΠΟΛΙΑΚΗΣ Σ. - ΑΘΑΝΑΣΙΑΔΟΥ Ε.",
       "address": "14ης Μαΐου 53",
@@ -391,7 +412,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 40.8461063,
         "lon": 25.8774493,
@@ -1084,7 +1105,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 41.5030094,
         "lon": 26.5316454,
@@ -1462,7 +1483,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 41.3497126,
         "lon": 26.4936993,
@@ -1504,7 +1525,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-12",
       "location": {
         "lat": 41.3525558,
         "lon": 26.5026007,
@@ -1672,7 +1693,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 41.1917483,
         "lon": 26.3037554,
@@ -1693,7 +1714,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 41.0262152,
         "lon": 26.2954437,
@@ -1840,7 +1861,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 40.8951274,
         "lon": 26.1698018,

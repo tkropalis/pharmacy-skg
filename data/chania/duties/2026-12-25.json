@@ -7,9 +7,49 @@
       "name": "Χανιά",
       "source": {
         "url": "https://chania.efhmeries.gr/",
-        "uploadedAt": "2026-12-19T10:10:14.860Z"
+        "uploadedAt": "2026-12-22T21:34:34.142Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "08:30",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821096625",
+              "name": "ΑΛΕΞΑΚΗ ΣΜΑΡΑΓΔΗ/ΑLΕΧΑΚΙ SMARAGDI",
+              "address": "ΠΛΑΤΕΙΑ 1866 5/ 1866 SQUARE 5",
+              "locality": "Χανιά",
+              "phone": "2821096625"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ ΑΠΟ 8:30 ΕΩΣ 14:30 & 17:30 ΕΩΣ 8:30 ΠΡΩΙ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821096625",
+              "name": "ΑΛΕΞΑΚΗ ΣΜΑΡΑΓΔΗ/ΑLΕΧΑΚΙ SMARAGDI",
+              "address": "ΠΛΑΤΕΙΑ 1866 5/ 1866 SQUARE 5",
+              "locality": "Χανιά",
+              "phone": "2821096625"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:15 ΕΩΣ 08:15 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
@@ -28,6 +68,54 @@
               "address": "ΠΑΛΑΙΟΧΩΡΑ (ΣΤΟ ΚΕΝΤΡΟ ΤΗΣ ΠΑΛΑΙΟΧΩΡΑΣ)/ΡΑLΑΙΟΧΟRΑ",
               "locality": "Δήμος Καντάνου-Σελίνου",
               "phone": "2823041160"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΑΠΟ 8:30 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2821072156",
+              "name": "ΑΝΑΣΤΑΣΑΚΗΣ ΘΡΑΣΥΒΟΥΛΟΣ/ΑΝΑSΤΑSΑΚΙS THRASIVOULOS",
+              "address": "ΑΝΔΡΈΑ ΠΑΠΑΝΔΡΈΟΥ 47 Γ / ANDREA PAPANDREOU 47",
+              "locality": "Χανιά",
+              "phone": "2821072156"
+            },
+            {
+              "pharmacyId": "2821093288",
+              "name": "ΚΝΙΘΑΚΗΣ ΓΕΩΡΓΙΟΣ/ΚΝΙΤΗΑΚΙS GEORGE",
+              "address": "ΑΝ.ΓΟΓΟΝΗ 51/AN. GOGONI 51",
+              "locality": "Μουρνιές",
+              "phone": "2821093288"
+            },
+            {
+              "pharmacyId": "2821002626",
+              "name": "ΝΑΞΑΚΗΣ ΓΕΩΡΓΙΟΣ/ΝΑΧΑΚΙS GEORGE",
+              "address": "ΛΕΩΦ. ΚΑΡΑΜΑΝΛΗ 16/L. KARAMANLI 16",
+              "locality": "Σούδα",
+              "phone": "2821002626"
+            },
+            {
+              "pharmacyId": "2821031110",
+              "name": "Σ.Φ. ΤΖΕΙΡΑΝΗ ΕΥΑ ΤΖΕΪΡΑΝΗΣ ΣΤΕΛΙΟΣ/ΤΖΕΙRΑΝΙ EVA-TZEIRANIS STELIOS",
+              "address": "ΚΑΛΑΜΑΚΙ (ΚΟΝΤΑ ΣΤΟ ΞΕΝΟΔΟΧΕΙΟ CORINA MARRE)/KALAMAKI-GALATAS",
+              "locality": "Νέα Κυδωνία",
+              "phone": "2821031110"
+            },
+            {
+              "pharmacyId": "2821063152",
+              "name": "ΨΑΡΟΥΔΑΚΗ ΑΦΡΟΔΙΤΗ/ΡSΑRΟUDΑΚΙ AFRODITIE",
+              "address": "ΑΡΩΝΙ ΑΚΡΩΤΗΡΙΟΥ (ΚΟΝΤΑ ΣΕ ΣΥΝΕΡΓΕΙΟ ΑΥΤΟΚΙΝΗΤΩΝ ΦΑΣΟΥΛΗΣ)/ΑRΟΝΙ-ΑΚRΟΤΙRΙ",
+              "locality": "Ακρωτήρι",
+              "phone": "2821063152"
             }
           ]
         },

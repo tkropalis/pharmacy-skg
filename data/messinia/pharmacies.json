@@ -622,7 +622,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.0767072,
         "lon": 22.0313712,
@@ -727,7 +727,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.0999089,
         "lon": 22.0054464,
@@ -853,7 +853,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 36.8880609,
         "lon": 22.2325442,
@@ -900,6 +900,27 @@
         "lat": 37.0334115,
         "lon": 22.1093831,
         "ref": "https://messinia.efhmeries.gr/Home/Details/3504",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2721082404",
+      "name": "ΣΥΝΕΡΓΑΖ. ΦΑΡΜ. ΛΑΓΓΗΣ ΑΛΕΞ. & ΣΙΑ ΟΕ",
+      "address": "ΦΑΡΩΝ 166",
+      "locality": "Καλαμάτα",
+      "postcode": null,
+      "phone": "2721082404",
+      "groupId": "messinia",
+      "sources": [
+        "iteq-messinia"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "location": {
+        "lat": 37.0297422,
+        "lon": 22.1130772,
+        "ref": "https://messinia.efhmeries.gr/Home/Details/3437",
         "source": "list",
         "precision": "exact"
       }
@@ -1420,7 +1441,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.038892,
         "lon": 22.109931,
@@ -1630,7 +1651,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.0503463,
         "lon": 22.0084554,
@@ -1693,7 +1714,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 36.9134964,
         "lon": 21.6967334,
@@ -1714,7 +1735,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.2259969,
         "lon": 21.9698792,
@@ -1861,7 +1882,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 36.8637986,
         "lon": 21.9206891,
@@ -1882,7 +1903,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 36.8084051,
         "lon": 21.9153934,
@@ -1924,7 +1945,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.2506516,
         "lon": 21.6692804,
@@ -2092,7 +2113,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.1576618,
         "lon": 21.5869557,
@@ -2239,7 +2260,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.0674579,
         "lon": 21.6360549,
@@ -2323,7 +2344,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.0518288,
         "lon": 21.7159923,
@@ -2365,7 +2386,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.2886874,
         "lon": 21.8173504,
@@ -2428,7 +2449,7 @@
         "iteq-messinia"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 37.2874937,
         "lon": 21.856315,
