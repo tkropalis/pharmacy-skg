@@ -538,7 +538,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.2722572,
         "lon": 22.5045722,
@@ -758,6 +758,27 @@
       }
     },
     {
+      "id": "2351038936",
+      "name": "ΓΕΩΡΓΟΠΟΥΛΟΥ ΕΛΠΙΔΑ",
+      "address": "25ΗΣ ΜΑΡΤΙΟΥ 34",
+      "locality": "Κατερίνη",
+      "postcode": null,
+      "phone": "2351038936",
+      "groupId": "pieria",
+      "sources": [
+        "iteq-pieria"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "location": {
+        "lat": 40.2690329,
+        "lon": 22.5109364,
+        "ref": "https://pieria.efhmeries.gr/Home/Details/23665",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2351039662",
       "name": "Σ.Φ. ΚΟΥΛΚΟΥΔΙΝΑΣ ΕΥΡΙΠΙΔΗΣ-ΚΟΥΛΚΟΥΔΙΝΑΣ ΣΠΥΡΙΔΩΝ",
       "address": "Ε. ΑΝΤΙΣΤΑΣΗΣ 58",
@@ -853,7 +874,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.3157962,
         "lon": 22.5820356,
@@ -916,7 +937,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.2723065,
         "lon": 22.5812906,
@@ -1042,7 +1063,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.0583,
         "lon": 22.56359,
@@ -1168,7 +1189,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.0030004,
         "lon": 22.5944624,
@@ -1231,7 +1252,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.1043166,
         "lon": 22.5012641,
@@ -1315,7 +1336,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.4945468,
         "lon": 22.5369608,
@@ -1399,7 +1420,7 @@
         "iteq-pieria"
       ],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.478824,
         "lon": 22.4858967,

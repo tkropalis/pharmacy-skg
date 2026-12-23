@@ -118,7 +118,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-28",
       "location": {
         "lat": 40.8483969,
         "lon": 25.874416,
@@ -139,7 +139,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-26",
       "location": {
         "lat": 40.8466292,
         "lon": 25.8751441,
@@ -270,27 +270,6 @@
         "lat": 40.8494053,
         "lon": 25.8592314,
         "ref": "https://evros.efhmeries.gr/Home/Details/3894",
-        "source": "list",
-        "precision": "exact"
-      }
-    },
-    {
-      "id": "2551026442",
-      "name": "ΓΕΩΡΓΙΟΥ ΑΝΤΩΝΙΟΣ",
-      "address": "Λεωφ. Δημοκρατίας 173",
-      "locality": "Αλεξανδρούπολη",
-      "postcode": null,
-      "phone": "2551026442",
-      "groupId": "evros",
-      "sources": [
-        "iteq-evros"
-      ],
-      "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
-      "location": {
-        "lat": 40.846385,
-        "lon": 25.8786724,
-        "ref": "https://evros.efhmeries.gr/Home/Details/4254",
         "source": "list",
         "precision": "exact"
       }
@@ -664,7 +643,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.8532547,
         "lon": 25.870984,
@@ -853,7 +832,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-11-16",
       "location": {
         "lat": 40.8462422,
         "lon": 25.8732309,
@@ -1294,7 +1273,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 41.5029464,
         "lon": 26.5314121,
@@ -1546,7 +1525,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 41.3502494,
         "lon": 26.4959924,
@@ -1651,7 +1630,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 41.1936141,
         "lon": 26.3050735,
@@ -1714,7 +1693,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 41.0262152,
         "lon": 26.2954437,
@@ -1798,7 +1777,7 @@
         "iteq-evros"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-29",
       "location": {
         "lat": 40.8932822,
         "lon": 26.1698188,

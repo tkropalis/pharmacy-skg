@@ -7,9 +7,49 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-21T23:07:10.454Z"
+        "uploadedAt": "2026-12-23T11:34:59.165Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551025013",
+              "name": "ΑΠΟΤΑ ΓΕΩΡΓΙΑ",
+              "address": "Ελ. Βενιζέλου 47 (έναντι ΚΤΕΛ)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551025013"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "13:00-19:00",
+          "hours": {
+            "from": "13:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551026214",
+              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
+              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551026214"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "10:00-14:00 & 18:00-08:00",
@@ -109,46 +149,6 @@
               "address": "ΝΙΚΗΣ 19",
               "locality": "Τυχερό, Προβατώνας",
               "phone": "2554042042"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551025013",
-              "name": "ΑΠΟΤΑ ΓΕΩΡΓΙΑ",
-              "address": "Ελ. Βενιζέλου 47 (έναντι ΚΤΕΛ)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551025013"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "13:00-19:00",
-          "hours": {
-            "from": "13:00",
-            "to": "19:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551026214",
-              "name": "ΓΑΛΑΖΙΟΥ ΑΣΠΑΣΙΑ",
-              "address": "Κουτάβου 5 (περιοχή Αγ. Βασιλείου)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551026214"
             }
           ]
         }
