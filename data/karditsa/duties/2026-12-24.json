@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-24T11:42:09.432Z"
+        "uploadedAt": "2026-12-24T21:21:59.997Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441304733",
-              "name": "ΖΑΧΟΣ ΒΑΣΙΛΕΙΟΣ",
-              "address": "ΔΙΑΚΟΥ 5",
-              "locality": "Καρδίτσα",
-              "phone": "2441304733"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "ΗΡ.ΠΟΛΥΤΕΧΝΕΙΟΥ 3",
               "locality": "Καρδίτσα",
               "phone": "2441076979"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441304733",
+              "name": "ΖΑΧΟΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΔΙΑΚΟΥ 5",
+              "locality": "Καρδίτσα",
+              "phone": "2441304733"
             }
           ]
         }

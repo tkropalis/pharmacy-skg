@@ -7,16 +7,16 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-12-24T11:40:39.570Z"
+        "uploadedAt": "2026-12-24T21:20:35.349Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 ΕΩΣ ΤΙΣ 8:00 ΤΟ ΠΡΩΙ ΤΗΣ ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
@@ -29,13 +29,6 @@
               "phone": "2661031992"
             },
             {
-              "pharmacyId": "2661049217",
-              "name": "ΡΟΥΣΣΟΥ ΑΙΚΑΤΕΡΙΝΗ",
-              "address": "ΑΛΕΠΟΥ",
-              "locality": "Αλεπού",
-              "phone": "2661049217"
-            },
-            {
               "pharmacyId": "2662051814",
               "name": "ΚΟΥΠΠΑΡΗ ΗΛΙΑΝΑ",
               "address": "ΠΕΤΡΙΤΗ",
@@ -43,11 +36,11 @@
               "phone": "2662051814"
             },
             {
-              "pharmacyId": "2663064754",
-              "name": "ΚΑΤΣΩΡΑ ΑΦΡΟΔΙΤΗ",
+              "pharmacyId": "2663063140",
+              "name": "ΒΑΡΕΛΗ ΑΘΗΝΑ",
               "address": "ΑΧΑΡΑΒΗ",
               "locality": "Αχαράβη",
-              "phone": "2663064754"
+              "phone": "2663063140"
             },
             {
               "pharmacyId": "2662022540",

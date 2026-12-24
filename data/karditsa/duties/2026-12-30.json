@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-24T11:42:09.432Z"
+        "uploadedAt": "2026-12-24T21:21:59.997Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441021126",
-              "name": "ΣΔΟΓΓΟΥ ΧΡΙΣΤΙΝΑ & ΣΙΑ Ο.Ε.",
-              "address": "ΤΡΙΚΑΛΩΝ & Ρ.ΦΕΡΡΑΙΟΥ",
-              "locality": "Καρδίτσα",
-              "phone": "2441021126"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "9 ΒΡΑΔΥ- 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
@@ -47,6 +27,26 @@
               "address": "Α.ΠΑΠΑΝΔΡΕΟΥ 30-32",
               "locality": "Καρδίτσα",
               "phone": "2441071442"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441021126",
+              "name": "ΣΔΟΓΓΟΥ ΧΡΙΣΤΙΝΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΤΡΙΚΑΛΩΝ & Ρ.ΦΕΡΡΑΙΟΥ",
+              "locality": "Καρδίτσα",
+              "phone": "2441021126"
             }
           ]
         }

@@ -7,9 +7,29 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-24T11:41:36.735Z"
+        "uploadedAt": "2026-12-24T21:21:28.905Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331025669",
+              "name": "ΧΑΤΖΗΚΥΡΙΑΚΙΔΟΥ ΕΥΘΥΜΙΑ",
+              "address": "ΑΓ.ΔΗΜΗΤΡΙΟΥ 8 -στενό Ν. Δημαρχείου",
+              "locality": "Βέροια",
+              "phone": "2331025669"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -106,26 +126,6 @@
             "from": "19:00",
             "to": "21:00",
             "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331025669",
-              "name": "ΧΑΤΖΗΚΥΡΙΑΚΙΔΟΥ ΕΥΘΥΜΙΑ",
-              "address": "ΑΓ.ΔΗΜΗΤΡΙΟΥ 8 -στενό Ν. Δημαρχείου",
-              "locality": "Βέροια",
-              "phone": "2331025669"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
