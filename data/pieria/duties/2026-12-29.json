@@ -7,9 +7,29 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-23T21:25:14.452Z"
+        "uploadedAt": "2026-12-24T11:43:13.274Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351038936",
+              "name": "ΓΕΩΡΓΟΠΟΥΛΟΥ ΕΛΠΙΔΑ",
+              "address": "25ΗΣ ΜΑΡΤΙΟΥ 34",
+              "locality": "Κατερίνη",
+              "phone": "2351038936"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -123,26 +143,6 @@
               "address": "ΖΑΛΌΓΓΟΥ 7",
               "locality": "Κατερίνη",
               "phone": "2351033864"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351038936",
-              "name": "ΓΕΩΡΓΟΠΟΥΛΟΥ ΕΛΠΙΔΑ",
-              "address": "25ΗΣ ΜΑΡΤΙΟΥ 34",
-              "locality": "Κατερίνη",
-              "phone": "2351038936"
             }
           ]
         }

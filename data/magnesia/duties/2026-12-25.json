@@ -7,9 +7,50 @@
       "name": "Μαγνησία",
       "source": {
         "url": "https://magnesia.efhmeries.gr/",
-        "uploadedAt": "2026-12-23T21:24:43.610Z"
+        "uploadedAt": "2026-12-24T11:42:40.330Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2421029947",
+              "name": "ΓΕΩΡΓΙΑ ΤΣΑΤΣΟΥ",
+              "address": "Κ. ΚΑΡΤΑΛΗ 102",
+              "locality": "Βόλος",
+              "phone": "2421029947"
+            },
+            {
+              "pharmacyId": "2421080781",
+              "name": "ΕΥΘΥΜΙΑ ΠΑΠΑΙΩΑΝΝΟΥ",
+              "address": "ΜΠΟΤΣΑΡΗ 36",
+              "locality": "Βόλος",
+              "phone": "2421080781"
+            },
+            {
+              "pharmacyId": "2421078708",
+              "name": "ΚΑΤΕΡΙΝΑ ΚΛΙΜΑ",
+              "address": "ΟΡΜΙΝΙΟΥ 66",
+              "locality": "Βόλος",
+              "phone": "2421078708"
+            },
+            {
+              "pharmacyId": "2421060306",
+              "name": "ΠΑΝΤΕΛΗΣ ΝΤΟΚΟΥΖΗΣ",
+              "address": "ΜΑΙΑΝΔΡΟΥ 36",
+              "locality": "Νέα Ιωνία",
+              "phone": "2421060306"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 13:30& 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -61,47 +102,6 @@
               "address": "ΔΗΜΗΤΡΙΑΔΟΣ 229",
               "locality": "Βόλος",
               "phone": "2421025713"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2421029947",
-              "name": "ΓΕΩΡΓΙΑ ΤΣΑΤΣΟΥ",
-              "address": "Κ. ΚΑΡΤΑΛΗ 102",
-              "locality": "Βόλος",
-              "phone": "2421029947"
-            },
-            {
-              "pharmacyId": "2421080781",
-              "name": "ΕΥΘΥΜΙΑ ΠΑΠΑΙΩΑΝΝΟΥ",
-              "address": "ΜΠΟΤΣΑΡΗ 36",
-              "locality": "Βόλος",
-              "phone": "2421080781"
-            },
-            {
-              "pharmacyId": "2421078708",
-              "name": "ΚΑΤΕΡΙΝΑ ΚΛΙΜΑ",
-              "address": "ΟΡΜΙΝΙΟΥ 66",
-              "locality": "Βόλος",
-              "phone": "2421078708"
-            },
-            {
-              "pharmacyId": "2421060306",
-              "name": "ΠΑΝΤΕΛΗΣ ΝΤΟΚΟΥΖΗΣ",
-              "address": "ΜΑΙΑΝΔΡΟΥ 36",
-              "locality": "Νέα Ιωνία",
-              "phone": "2421060306"
             }
           ]
         }

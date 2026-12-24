@@ -7,9 +7,29 @@
       "name": "Πέλλα",
       "source": {
         "url": "https://pella.efhmeries.gr/",
-        "uploadedAt": "2026-12-23T21:25:08.043Z"
+        "uploadedAt": "2026-12-24T11:43:07.145Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382022694",
+              "name": "ΓΙΟΥΤΙΚΑ ΕΛΕΥΘΕΡΙΑ-ΜΑΡΙΑ",
+              "address": "ΤΣΑΚΜΑΚΗ 68 ΕΝΑΝΤΙ ΕΟΠΥΥ",
+              "locality": "Γιαννιτσά",
+              "phone": "2382022694"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
@@ -22,11 +42,11 @@
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2382024555",
-              "name": "ΒΑΡΕΛΑΣ ΜΙΧΑΗΛ",
-              "address": "Π. ΜΕΛΑ 5",
+              "pharmacyId": "2382029030",
+              "name": "ΓΟΤΟΥΧΙΔΗΣ ΧΑΡΑΛΑΜΠΟΣ",
+              "address": "ΕΛ. ΒΕΝΙΖΕΛΟΥ 49 ΚΛΙΝΙΚΗ ΕΛΕΥΘΩ",
               "locality": "Γιαννιτσά",
-              "phone": "2382024555"
+              "phone": "2382029030"
             },
             {
               "pharmacyId": "2381089588",
@@ -69,26 +89,6 @@
               "address": "ΒΑΣ. ΠΑΥΛΟΥ 77",
               "locality": "Κρύα Βρύση",
               "phone": "2382062100"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "8:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2382022694",
-              "name": "ΓΙΟΥΤΙΚΑ ΕΛΕΥΘΕΡΙΑ-ΜΑΡΙΑ",
-              "address": "ΤΣΑΚΜΑΚΗ 68 ΕΝΑΝΤΙ ΕΟΠΥΥ",
-              "locality": "Γιαννιτσά",
-              "phone": "2382022694"
             }
           ]
         }

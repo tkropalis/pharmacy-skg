@@ -181,7 +181,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-30",
       "location": {
         "lat": 39.6611041,
         "lon": 20.8545562,
@@ -328,7 +328,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-30",
       "location": {
         "lat": 39.6652581,
         "lon": 20.8519567,
@@ -1535,6 +1535,27 @@
       }
     },
     {
+      "id": "2651066206",
+      "name": "ΓΕΩΡΓΟΥΛΗΣ ΒΑΣΙΛΕΙΟΣ",
+      "address": "ΣΑΒΒΑ ΝΙΚΟΛΑΤΟΥ 30",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651066206",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "location": {
+        "lat": 39.6465498,
+        "lon": 20.8441987,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5250",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2651066310",
       "name": "ΧΡΥΣΑΝΘΟΠΟΥΛΟΣ ΜΙΛΤΙΑΔΗΣ",
       "address": "3ΗΣ ΣΕΠΤΕΜΒΡΙΟΥ 55, ΑΝΑΤΟΛΗ",
@@ -1803,6 +1824,27 @@
         "lat": 39.6720466,
         "lon": 20.8476145,
         "ref": "https://ioannina.efhmeries.gr/Home/Details/5018",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2651072448",
+      "name": "ΓΕΩΡΓΙΟΥ ΔΗΜΗΤΡΙΟΣ",
+      "address": "ΛΕΩΦ. ΓΡΑΜΜΟΥ 45",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651072448",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "location": {
+        "lat": 39.6829212,
+        "lon": 20.8349408,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5249",
         "source": "list",
         "precision": "exact"
       }
