@@ -7,47 +7,26 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-12-25T11:36:58.589Z"
+        "uploadedAt": "2026-12-25T21:21:53.528Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 ΕΩΣ ΤΙΣ 8:00 ΤΟ ΠΡΩΙ ΤΗΣ ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
-            {
-              "pharmacyId": "2661043339",
-              "name": "ΚΑΒΒΑΔΙΑΣ ΔΙΟΜΗΔΗΣ",
-              "address": "ΓΕΡ. ΛΥΧΝΟΥ 2 & Π. ΚΩΝΣΤΑΝΤΑ",
-              "locality": "Κέρκυρα",
-              "phone": "2661043339"
-            },
-            {
-              "pharmacyId": "2661022140",
-              "name": "ΚΑΡΥΔΗΣ ΑΝΤΩΝΗΣ",
-              "address": "ΜΗΤΡΟΠΟΛΙΤΟΥ ΜΕΘΟΔΙΟΥ 16",
-              "locality": "Κέρκυρα",
-              "phone": "2661022140"
-            },
             {
               "pharmacyId": "2661031992",
               "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
               "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
               "locality": "Κέρκυρα",
               "phone": "2661031992"
-            },
-            {
-              "pharmacyId": "2661052781",
-              "name": "ΚΟΥΡΗ ΚΩΝΣΤΑΝΤΙΝΑ",
-              "address": "ΚΟΜΠΙΤΣΙ -ΤΡΙΚΛΙΝΟ",
-              "locality": "Κομπίτσι",
-              "phone": "2661052781"
             },
             {
               "pharmacyId": "2661076256",

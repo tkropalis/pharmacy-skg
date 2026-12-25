@@ -7,29 +7,9 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T11:39:28.702Z"
+        "uploadedAt": "2026-12-25T21:24:26.885Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351027910",
-              "name": "ΚΩΝΣΤΑΝΤΙΝΙΔΟΥ ΟΛΓΑ",
-              "address": "ΕΙΡΗΝΗΣ 33",
-              "locality": "Κατερίνη",
-              "phone": "2351027910"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -143,6 +123,26 @@
               "address": "ΝΙΚ. ΕΠΙΣΚΟΠΟΥ ΚΙΤΡΟΥΣ 9",
               "locality": "Λιτόχωρο",
               "phone": "2352081301"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351027910",
+              "name": "ΚΩΝΣΤΑΝΤΙΝΙΔΟΥ ΟΛΓΑ",
+              "address": "ΕΙΡΗΝΗΣ 33",
+              "locality": "Κατερίνη",
+              "phone": "2351027910"
             }
           ]
         }

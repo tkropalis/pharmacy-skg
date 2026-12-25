@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T11:38:15.056Z"
+        "uploadedAt": "2026-12-25T21:23:11.586Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651035304",
-              "name": "ΠΑΠΑΗΛΙΑ ΑΡΤΕΜΙΣ",
-              "address": "Ν. ΖΕΡΒΑ 37",
-              "locality": "Ιωάννινα",
-              "phone": "2651035304"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΔΩΔΩΝΗΣ 45- 47",
               "locality": "Ιωάννινα",
               "phone": "2651049296"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651035304",
+              "name": "ΠΑΠΑΗΛΙΑ ΑΡΤΕΜΙΣ",
+              "address": "Ν. ΖΕΡΒΑ 37",
+              "locality": "Ιωάννινα",
+              "phone": "2651035304"
             }
           ]
         }

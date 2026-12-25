@@ -7,9 +7,29 @@
       "name": "Καβάλα",
       "source": {
         "url": "https://kavala.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T11:38:20.680Z"
+        "uploadedAt": "2026-12-25T21:23:17.770Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2510832484",
+              "name": "ΜΕΛΙΔΟΥ ΧΙΤΟΠΟΥΛΑ",
+              "address": "ΦΙΛ. ΕΤΑΙΡΙΑΣ 1",
+              "locality": "Καβάλα",
+              "phone": "2510832484"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -34,26 +54,6 @@
               "address": "ΕΡΥΘΡΟΥ ΣΤΑΥΡΟΥ 1",
               "locality": "Καβάλα",
               "phone": "2510228281"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "9 ΒΡΑΔΥ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2510832484",
-              "name": "ΜΕΛΙΔΟΥ ΧΙΤΟΠΟΥΛΑ",
-              "address": "ΦΙΛ. ΕΤΑΙΡΙΑΣ 1",
-              "locality": "Καβάλα",
-              "phone": "2510832484"
             }
           ]
         }

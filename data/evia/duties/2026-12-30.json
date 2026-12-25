@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T11:37:37.596Z"
+        "uploadedAt": "2026-12-25T21:22:34.357Z"
       },
       "sections": [
         {
@@ -34,6 +34,26 @@
               "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ 66",
               "locality": "Αρτάκη",
               "phone": "2221042444"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221028288",
+              "name": "ΜΠΟΝΑΤΣΟΥ ΚΑΛΛΙΟΠΗ",
+              "address": "ΑΘ. ΔΙΑΚΟΥ & ΜΗΤΡ.ΝΙΚΟΛΑΟΥ",
+              "locality": "Χαλκίδα",
+              "phone": "2221028288"
             }
           ]
         },
@@ -82,26 +102,6 @@
               "address": "ΒΕΛΙΣΣΑΡΙΟΥ 13 ΚΑΙ ΣΙΩΚΟΥ",
               "locality": "Χαλκίδα",
               "phone": "2221083605"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221028288",
-              "name": "ΜΠΟΝΑΤΣΟΥ ΚΑΛΛΙΟΠΗ",
-              "address": "ΑΘ. ΔΙΑΚΟΥ & ΜΗΤΡ.ΝΙΚΟΛΑΟΥ",
-              "locality": "Χαλκίδα",
-              "phone": "2221028288"
             }
           ]
         },
