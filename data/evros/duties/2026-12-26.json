@@ -7,9 +7,29 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-24T21:21:16.434Z"
+        "uploadedAt": "2026-12-25T11:37:43.712Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551082280",
+              "name": "ΠΑΠΑΖΟΓΛΟΥ ΧΡΙΣΤΙΝΑ",
+              "address": "Κύπρου 20 (πλατεία Παλ. Δημαρχίας)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551082280"
+            }
+          ]
+        },
         {
           "kind": "saturday-extra",
           "heading": "10:00-14:00 & 18:00-08:00",
@@ -109,26 +129,6 @@
               "address": "ΝΙΚΗΣ 19",
               "locality": "Τυχερό, Προβατώνας",
               "phone": "2554042042"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551082280",
-              "name": "ΠΑΠΑΖΟΓΛΟΥ ΧΡΙΣΤΙΝΑ",
-              "address": "Κύπρου 20 (πλατεία Παλ. Δημαρχίας)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551082280"
             }
           ]
         }
