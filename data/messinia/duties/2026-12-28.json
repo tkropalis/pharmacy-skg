@@ -7,7 +7,7 @@
       "name": "Μεσσηνία",
       "source": {
         "url": "https://messinia.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T21:24:01.955Z"
+        "uploadedAt": "2026-12-26T11:04:18.517Z"
       },
       "sections": [
         {
@@ -102,6 +102,26 @@
           ]
         },
         {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721551898",
+              "name": "ΜΙΣΕΡΟΣ ΘΕΟΔΩΡΟΣ & ΣΙΑ Ε.Ε.",
+              "address": "ΑΝΤΩΝΟΠΟΥΛΟΥ 3",
+              "locality": "Καλαμάτα",
+              "phone": "2721551898"
+            }
+          ]
+        },
+        {
           "kind": "on-duty",
           "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
@@ -152,26 +172,6 @@
               "address": "ΦΑΡΩΝ 166",
               "locality": "Καλαμάτα",
               "phone": "2721082404"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2721551898",
-              "name": "ΜΙΣΕΡΟΣ ΘΕΟΔΩΡΟΣ & ΣΙΑ Ε.Ε.",
-              "address": "ΑΝΤΩΝΟΠΟΥΛΟΥ 3",
-              "locality": "Καλαμάτα",
-              "phone": "2721551898"
             }
           ]
         }

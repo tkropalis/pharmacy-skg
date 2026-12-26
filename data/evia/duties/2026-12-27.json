@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-25T21:22:34.357Z"
+        "uploadedAt": "2026-12-26T11:02:47.162Z"
       },
       "sections": [
         {
@@ -35,6 +35,66 @@
               "address": "ΑΡΧΑΙΟΥ ΘΕΑΤΡΟΥ 76",
               "locality": "Ερέτρια",
               "phone": "2229060906"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025636",
+              "name": "ΚΑΡΛΑΤΗΡΑΣ ΕΥΣΤΡΑΤΙΟΣ",
+              "address": "ΤΡΑΠΕΖΟΥΝΤΙΟΥ & ΙΣΑΙΟΥ - ΑΓ. ΒΑΡΒΑΡΑ",
+              "locality": "Χαλκίδα",
+              "phone": "2221025636"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221600237",
+              "name": "ΚΟΝΤΟΥ ΒΑΣΙΛΙΚΗ",
+              "address": "ΓΑΖΕΠΗ 83",
+              "locality": "Χαλκίδα",
+              "phone": "2221600237"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221600237",
+              "name": "ΚΟΝΤΟΥ ΒΑΣΙΛΙΚΗ",
+              "address": "ΓΑΖΕΠΗ 83",
+              "locality": "Χαλκίδα",
+              "phone": "2221600237"
             }
           ]
         },
@@ -102,66 +162,6 @@
               "address": "ΑΝΤΙΓΟΝΟΥ 23 - ΠΛΑΤΕΙΑ ΑΛΩΝΑΚΙΟΥ",
               "locality": "Χαλκίδα",
               "phone": "2221085616"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221025636",
-              "name": "ΚΑΡΛΑΤΗΡΑΣ ΕΥΣΤΡΑΤΙΟΣ",
-              "address": "ΤΡΑΠΕΖΟΥΝΤΙΟΥ & ΙΣΑΙΟΥ - ΑΓ. ΒΑΡΒΑΡΑ",
-              "locality": "Χαλκίδα",
-              "phone": "2221025636"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221600237",
-              "name": "ΚΟΝΤΟΥ ΒΑΣΙΛΙΚΗ",
-              "address": "ΓΑΖΕΠΗ 83",
-              "locality": "Χαλκίδα",
-              "phone": "2221600237"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "17:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221600237",
-              "name": "ΚΟΝΤΟΥ ΒΑΣΙΛΙΚΗ",
-              "address": "ΓΑΖΕΠΗ 83",
-              "locality": "Χαλκίδα",
-              "phone": "2221600237"
             }
           ]
         }

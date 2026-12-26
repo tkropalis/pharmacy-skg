@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "groups": [
+    {
+      "id": "messinia",
+      "name": "Μεσσηνία",
+      "source": {
+        "url": "https://messinia.efhmeries.gr/",
+        "uploadedAt": "2026-12-26T11:04:18.517Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2725041000",
+              "name": "ΓΕΩΡΓΑΚΟΠΟΥΛΟΥ ΕΛΕΝΗ - ΜΑΡΙΑ",
+              "address": "ΧΑΡΑΚΟΠΟΙΟ",
+              "locality": "Κορώνη",
+              "phone": "2725041000"
+            },
+            {
+              "pharmacyId": "2765022111",
+              "name": "ΚΟΜΙΑΝΟΥ ΑΙΚΑΤΕΡΙΝΗ-ΧΡΙΣΤΙΝΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΚΟΠΑΝΑΚΙ",
+              "locality": "Αετός",
+              "phone": "2765022111"
+            },
+            {
+              "pharmacyId": "2765032155",
+              "name": "ΜΠΕΡΕΔΗΜΑΣ ΣΤΑΣΙΝΟΣ",
+              "address": "ΔΩΡΙΟ",
+              "locality": "Δώριο",
+              "phone": "2765032155"
+            },
+            {
+              "pharmacyId": "2724023855",
+              "name": "ΠΑΝΤΕΛΟΠΟΥΛΟΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΦΩΤΟΠΟΥΛΟΥ 2",
+              "locality": "Μελιγαλάς",
+              "phone": "2724023855"
+            },
+            {
+              "pharmacyId": "2723022880",
+              "name": "Σ.Φ. ΜΠΟΓΙΑΤΖΗ Μ. - ΚΥΡΙΑΚΟΥΛΗ ΕΥΣΤ. Ο.Ε.",
+              "address": "ΠΛ. ΤΡΙΩΝ ΝΑΥΑΡΧΩΝ",
+              "locality": "Πύλος",
+              "phone": "2723022880"
+            },
+            {
+              "pharmacyId": "2721032172",
+              "name": "ΣΟΛΟΥΠΗΣ ΠΑΝΤΕΛΗΣ",
+              "address": "ΜΙΚΡΟΜΑΝΗ",
+              "locality": "Θουρία",
+              "phone": "2721032172"
+            },
+            {
+              "pharmacyId": "2725032133",
+              "name": "ΧΑΝΔΡΙΝΟΥ ΣΤΑΥΡΟΥΛΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΑΓ. ΑΝΔΡΕΑΣ",
+              "locality": "Αιπεία",
+              "phone": "2725032133"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721022772",
+              "name": "ΣΑΚΕΛΛΑΡΟΠΟΥΛΟΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΧΡ. ΠΑΓΩΝΗ 11",
+              "locality": "Καλαμάτα",
+              "phone": "2721022772"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
