@@ -385,6 +385,7 @@ export interface DutyPageProps {
   readonly meta: PageMeta;
   readonly cityId: string;
   readonly date: string;
+  /** "Παρασκευή 1 Ιανουαρίου 2027", after the holiday's name when it is one. */
   readonly dateLabel: string;
   readonly h1: string;
   /** The h1 without its date, which the page sets on a line of its own; null if it does not end with it. */
@@ -468,12 +469,18 @@ function dutyEntryView(
   };
 }
 
+/** "Πρωτοχρονιά, Παρασκευή 1 Ιανουαρίου 2027": people search for the holiday, not the date. */
+function dutyDateLabel(cityId: string, date: string, locale: Locale): string {
+  const names = holidaysOn(cityId, date, null).map((holiday) => holiday.name[locale]);
+  return [...names, formatLongDate(date, locale)].join(', ');
+}
+
 export function dutyPageProps(model: SeoModel, locale: Locale, date: string): DutyPageProps | null {
   const day = model.duties.get(date);
   const position = model.publishedDates.indexOf(date);
   if (day === undefined || position < 0) return null;
   const seo = t(locale).seo;
-  const dateLabel = formatLongDate(date, locale);
+  const dateLabel = dutyDateLabel(model.cityId, date, locale);
   const city = cityName(model.cityId, locale);
   const place = searchPlace(model.cityId, locale);
   const title = fill(seo.duty.pageTitle, { city: place, date: dateLabel });
@@ -522,7 +529,7 @@ export function dutyPageProps(model: SeoModel, locale: Locale, date: string): Du
     breadcrumbs: [
       { name: seo.footerDuty, path: dutyIndexPath(locale) },
       { name: city, path: dutyCityPath(locale, model.cityId) },
-      { name: dateLabel, path: path(locale) },
+      { name: formatLongDate(date, locale), path: path(locale) },
     ],
     prev: neighbour(model.cityId, model.publishedDates[position - 1], locale),
     next: neighbour(model.cityId, model.publishedDates[position + 1], locale),
