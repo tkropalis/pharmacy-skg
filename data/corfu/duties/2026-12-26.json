@@ -7,47 +7,26 @@
       "name": "Κέρκυρα",
       "source": {
         "url": "https://farmakeu.static.otenet.gr/phduties.php",
-        "uploadedAt": "2026-12-26T11:02:08.263Z"
+        "uploadedAt": "2026-12-26T20:10:58.607Z"
       },
       "sections": [
         {
-          "kind": "day",
-          "heading": "ΔΙΗΜΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 8:00 ΕΩΣ ΤΙΣ 21:00",
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΟΥΝ ΑΠΟ ΤΙΣ 21:00 ΕΩΣ ΤΙΣ 8:00 ΤΟ ΠΡΩΙ ΤΗΣ ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
-            {
-              "pharmacyId": "2661030100",
-              "name": "ΚΟΥΡΗ ΜΑΡΙΝΑ",
-              "address": "ΕΥΓ. ΒΟΥΛΓΑΡΕΩΣ 73",
-              "locality": "Κέρκυρα",
-              "phone": "2661030100"
-            },
-            {
-              "pharmacyId": "2661035177",
-              "name": "ΑΡΜΕΝΙΑΚΟΥ ΕΙΡΗΝΗ",
-              "address": "ΙΩΑΝΝΟΥ ΘΕΟΤΟΚΗ 72 (ΜΕΤΑ ΤΟ ΙΟΝΙΟ ΠΑΝ/ΜΙΟ)",
-              "locality": "Κέρκυρα",
-              "phone": "2661035177"
-            },
             {
               "pharmacyId": "2661031992",
               "name": "ΕΡΤΣΟΣ ΣΠΥΡΙΔΩΝΑΣ-ΠΑΝΑΓΙΩΤΗΣ",
               "address": "ΜΙΛΤΙΑΔΟΥ ΜΑΡΓΑΡΙΤΗ 8",
               "locality": "Κέρκυρα",
               "phone": "2661031992"
-            },
-            {
-              "pharmacyId": "2661049217",
-              "name": "ΡΟΥΣΣΟΥ ΑΙΚΑΤΕΡΙΝΗ",
-              "address": "ΑΛΕΠΟΥ",
-              "locality": "Αλεπού",
-              "phone": "2661049217"
             },
             {
               "pharmacyId": "2662051109",
