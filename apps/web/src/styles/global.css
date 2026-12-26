@@ -24,6 +24,10 @@
   --danger-bg: #fdecea;
   --danger-fg: #6b1510;
   --danger-border: #b42318;
+  /* The logo's holiday hats only (components/SiteHeader.astro). */
+  --hat-red: #d0312d;
+  --hat-gold: #eba400;
+  --hat-trim: #ffffff;
 
   --font: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --space: 1rem;
@@ -69,6 +73,8 @@
   --danger-bg: #3a1714;
   --danger-fg: #ffbab2;
   --danger-border: #e0605a;
+  --hat-red: #ef5148;
+  --hat-gold: #ffc93d;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 14px rgb(0 0 0 / 0.35);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.4), 0 12px 32px rgb(0 0 0 / 0.45);
 }
