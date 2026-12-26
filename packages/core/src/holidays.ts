@@ -9,6 +9,7 @@ import { addDays, isoWeekday } from './zoned.ts';
 
 export interface Holiday {
   readonly date: IsoDate;
+  /** As people say it: the duty pages print it ("Πρωτοχρονιά, Παρασκευή 1 Ιανουαρίου 2027"). */
   readonly name: { readonly el: string; readonly en: string };
   /** `national`, or only the listed duty groups of the city. */
   readonly scope: 'national' | { readonly groupIds: readonly string[] };
@@ -77,10 +78,10 @@ export function holidays(year: number, cityId: string): Holiday[] {
     // holiday is caught by the duty list's "αργίες" heading (see isHoliday).
     national(fixed(5, 1), 'Πρωτομαγιά', 'Labour Day'),
     national(addDays(easter, 50), 'Αγίου Πνεύματος', 'Whit Monday', true),
-    national(fixed(8, 15), 'Κοίμηση της Θεοτόκου', 'Dormition of the Theotokos'),
+    national(fixed(8, 15), 'Δεκαπενταύγουστος', 'Dormition of the Theotokos'),
     national(fixed(10, 28), 'Ημέρα του Όχι', 'Ohi Day'),
     national(fixed(12, 25), 'Χριστούγεννα', 'Christmas Day'),
-    national(fixed(12, 26), 'Σύναξη της Θεοτόκου', 'Boxing Day'),
+    national(fixed(12, 26), 'Δεύτερη μέρα Χριστουγέννων', 'Boxing Day'),
   ];
   for (const [month, day, name, groupIds] of LOCAL[cityId] ?? []) {
     list.push({ date: fixed(month, day), name, scope: { groupIds } });

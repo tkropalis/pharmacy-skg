@@ -260,6 +260,31 @@ describe('dutyPageProps', () => {
     expect(dutyPageProps(model, 'en', '2026-10-05')?.next?.shortLabel).toBe('Tue 6 Oct');
   });
 
+  it('names a holiday before its date, in the title, the heading and the description', () => {
+    const [day] = model.duties.values();
+    if (day === undefined) throw new Error('fixture has no duty list');
+    const on = (date: string, locale: 'el' | 'en') =>
+      dutyPageProps(
+        { ...model, publishedDates: [date], duties: new Map([[date, { ...day, date }]]) },
+        locale,
+        date,
+      );
+    const el = on('2027-01-01', 'el');
+    expect(el?.meta.title).toBe(
+      'Εφημερεύοντα φαρμακεία, Θεσσαλονίκη, Πρωτοχρονιά, Παρασκευή 1 Ιανουαρίου 2027',
+    );
+    expect(el?.meta.description).toContain('Πρωτοχρονιά, Παρασκευή 1 Ιανουαρίου 2027');
+    expect(el?.h1Lead).toBe('Εφημερεύοντα φαρμακεία, Θεσσαλονίκη');
+    expect(el?.dateLabel).toBe('Πρωτοχρονιά, Παρασκευή 1 Ιανουαρίου 2027');
+    expect(el?.breadcrumbs.at(-1)?.name).toBe('Παρασκευή 1 Ιανουαρίου 2027');
+    expect(on('2027-01-01', 'en')?.meta.title).toBe(
+      "Pharmacies on duty, Thessaloniki, New Year's Day, Friday 1 January 2027",
+    );
+    // A local holiday counts too; the day after a holiday does not.
+    expect(on('2026-10-26', 'el')?.dateLabel).toBe('Αγίου Δημητρίου, Δευτέρα 26 Οκτωβρίου 2026');
+    expect(on('2027-01-02', 'el')?.dateLabel).toBe('Σάββατο 2 Ιανουαρίου 2027');
+  });
+
   it('lists the rows as the home screen does: short names, area first, sorted by area, a Call label', () => {
     const page = dutyPageProps(model, 'el', '2026-10-05');
     for (const group of page?.groups ?? []) {
