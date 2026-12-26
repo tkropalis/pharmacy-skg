@@ -162,7 +162,8 @@ The site rebuilds on every push, so a data commit from the scheduled workflow re
    2. **Rate limit** `/api/report` and `/api/feedback` (the same rule, both paths): 5 requests per 10 minutes per IP, then 429.
    3. **Rate limit** everything: 600 requests per minute per IP, then 429. Opening the app takes about 16.
    4. **Bypass** link previews (user agent matching `WhatsApp|Viber|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|LinkedInBot|Discordbot|SkypeUriPreview|redditbot|Pinterestbot`) and the stale-data check (user agent starting `pharmacy-skg-freshness`, path `/data/`), which Bot Protection would otherwise challenge with a 429.
-   5. Managed rules: Bot Protection on Challenge; AI Bots with AI Crawlers on Deny and AI Assistants on Log.
+   5. **Bypass** the service worker, the icons and the link-preview image (path matching `^/(sw[.]js|apple-touch-icon[.]png|favicon[.]svg|og-image[.]png|icons/[a-z0-9-]+[.]png)$`, live since 26 Dec 2026). The browser fetches them in the background, where it cannot solve a challenge: some requests for `/sw.js`, nearly all from iPhones, got a 429, so those visits had no offline copy and no update. Keep it after the rate limits, and add any new file of this kind to the pattern.
+   6. Managed rules: Bot Protection on Challenge; AI Bots with AI Crawlers on Deny and AI Assistants on Log.
 
    There is no bypass for verified search engines and AI assistants by bot name: on Pro, Vercel allows bot conditions only in a Priority project ($200 a month). They stay far below the rate limit without it. Don't replace it with a user-agent bypass, which anyone can fake. AI Crawlers also denies Amazonbot.
 
