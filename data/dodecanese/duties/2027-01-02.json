@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "groups": [
+    {
+      "id": "dodecanese",
+      "name": "Δωδεκάνησα",
+      "source": {
+        "url": "https://dodecanese.efhmeries.gr/",
+        "uploadedAt": "2026-12-27T11:13:46.194Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:30 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:30",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2242028397",
+              "name": "ΚΑΒΟΥΚΛΗΣ ΝΙΚΟΛΑΟΣ / KAVOYKLIS NIKOLAOS",
+              "address": "ΛΕΩΦ. ΕΛ. ΒΕΝΙΖΕΛΟΥ 14/L. EL. VENIZELOY 14",
+              "locality": "Κως",
+              "phone": "2242028397"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:30 ΕΩΣ 13:30 & 16:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:30",
+            "to": "13:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2242028397",
+              "name": "ΚΑΒΟΥΚΛΗΣ ΝΙΚΟΛΑΟΣ / KAVOYKLIS NIKOLAOS",
+              "address": "ΛΕΩΦ. ΕΛ. ΒΕΝΙΖΕΛΟΥ 14/L. EL. VENIZELOY 14",
+              "locality": "Κως",
+              "phone": "2242028397"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:30 ΕΩΣ 13:30 & 16:30 ΕΩΣ 08:30 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "16:30",
+            "to": "08:30",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2242028397",
+              "name": "ΚΑΒΟΥΚΛΗΣ ΝΙΚΟΛΑΟΣ / KAVOYKLIS NIKOLAOS",
+              "address": "ΛΕΩΦ. ΕΛ. ΒΕΝΙΖΕΛΟΥ 14/L. EL. VENIZELOY 14",
+              "locality": "Κως",
+              "phone": "2242028397"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -338,6 +338,27 @@
       }
     },
     {
+      "id": "2231030740",
+      "name": "ΓΟΥΒΑΛΑΣ ΑΘΑΝΑΣΙΟΣ",
+      "address": "ΛΕΩΣΘΕΝΟΥΣ 2",
+      "locality": "Λαμία",
+      "postcode": null,
+      "phone": "2231030740",
+      "groupId": "fthiotida",
+      "sources": [
+        "iteq-fthiotida"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "location": {
+        "lat": 38.8995453,
+        "lon": 22.4343872,
+        "ref": "https://fthiotida.efhmeries.gr/Home/Details/11943",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2231030900",
       "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
       "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
@@ -811,7 +832,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.8937089,
         "lon": 22.438629,
@@ -958,7 +979,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.6535798,
         "lon": 23.000694,
@@ -1063,7 +1084,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.7101372,
         "lon": 23.0533038,
@@ -1147,7 +1168,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.7793312,
         "lon": 22.7869897,
@@ -1189,7 +1210,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.7579434,
         "lon": 22.856005,
@@ -1210,7 +1231,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.8092056,
         "lon": 22.6447967,
@@ -1294,7 +1315,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.9418095,
         "lon": 22.1163153,
@@ -1357,7 +1378,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.9062134,
         "lon": 22.1255801,
@@ -1399,7 +1420,7 @@
         "iteq-fthiotida"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2027-01-02",
       "location": {
         "lat": 38.9143787,
         "lon": 22.6148754,

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "groups": [
+    {
+      "id": "messinia",
+      "name": "Μεσσηνία",
+      "source": {
+        "url": "https://messinia.efhmeries.gr/",
+        "uploadedAt": "2026-12-27T11:15:27.388Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2765031254",
+              "name": "ΑΛΕΞΟΠΟΥΛΟΥ ΒΑΣΙΛΙΚΗ",
+              "address": "ΚΑΛΑΤΖΑΚΟΥ 5",
+              "locality": "Δώριο",
+              "phone": "2765031254"
+            },
+            {
+              "pharmacyId": "2765022601",
+              "name": "ΖΕΡΒΑΣ ΑΝΑΣΤΑΣΙΟΣ",
+              "address": "ΚΟΠΑΝΑΚΙ",
+              "locality": "Αετός",
+              "phone": "2765022601"
+            },
+            {
+              "pharmacyId": "2724023855",
+              "name": "ΠΑΝΤΕΛΟΠΟΥΛΟΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΦΩΤΟΠΟΥΛΟΥ 2",
+              "locality": "Μελιγαλάς",
+              "phone": "2724023855"
+            },
+            {
+              "pharmacyId": "2723022880",
+              "name": "Σ.Φ. ΜΠΟΓΙΑΤΖΗ Μ. - ΚΥΡΙΑΚΟΥΛΗ ΕΥΣΤ. Ο.Ε.",
+              "address": "ΠΛ. ΤΡΙΩΝ ΝΑΥΑΡΧΩΝ",
+              "locality": "Πύλος",
+              "phone": "2723022880"
+            },
+            {
+              "pharmacyId": "2725041305",
+              "name": "ΣΑΡΑΤΣΙΩΤΗ ΒΑΣ. ΟΛΓΑ",
+              "address": "ΧΑΡΑΚΟΠΟΙΟ",
+              "locality": "Κορώνη",
+              "phone": "2725041305"
+            },
+            {
+              "pharmacyId": "2721032172",
+              "name": "ΣΟΛΟΥΠΗΣ ΠΑΝΤΕΛΗΣ",
+              "address": "ΜΙΚΡΟΜΑΝΗ",
+              "locality": "Θουρία",
+              "phone": "2721032172"
+            },
+            {
+              "pharmacyId": "2725032133",
+              "name": "ΧΑΝΔΡΙΝΟΥ ΣΤΑΥΡΟΥΛΑ & ΣΙΑ Ο.Ε.",
+              "address": "ΑΓ. ΑΝΔΡΕΑΣ",
+              "locality": "Αιπεία",
+              "phone": "2725032133"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721093090",
+              "name": "ΝΙΚΟΛΟΠΟΥΛΟΥ ΠΗΝΕΛΟΠΗ",
+              "address": "ΛΕΪ́ΚΩΝ 20",
+              "locality": "Καλαμάτα",
+              "phone": "2721093090"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721082575",
+              "name": "Σ.Φ. ΜΠΕΣΣΗ ΕΛ. - ΒΡΥΩΝΗΣ-ΜΠΕΣΣΗΣ Γ.",
+              "address": "ΝΑΥΑΡΙΝΟΥ 27",
+              "locality": "Καλαμάτα",
+              "phone": "2721082575"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
