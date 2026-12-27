@@ -7,29 +7,9 @@
       "name": "Πέλλα",
       "source": {
         "url": "https://pella.efhmeries.gr/",
-        "uploadedAt": "2026-12-27T11:15:45.765Z"
+        "uploadedAt": "2026-12-27T20:46:11.615Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "8:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2382022735",
-              "name": "ΜΑΝΔΑΛΤΣΗ ΑΙΚΑΤΕΡΙΝΗ",
-              "address": "ΚΟΛΟΚΟΤΡΩΝΗ 15 ΛΑΪΚΗ ΑΓΟΡΑ",
-              "locality": "Γιαννιτσά",
-              "phone": "2382022735"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
@@ -89,6 +69,26 @@
               "address": "ΒΕΝΙΖΕΛΟΥ 71",
               "locality": "Κρύα Βρύση",
               "phone": "2382061124"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "8:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2382022735",
+              "name": "ΜΑΝΔΑΛΤΣΗ ΑΙΚΑΤΕΡΙΝΗ",
+              "address": "ΚΟΛΟΚΟΤΡΩΝΗ 15 ΛΑΪΚΗ ΑΓΟΡΑ",
+              "locality": "Γιαννιτσά",
+              "phone": "2382022735"
             }
           ]
         }
