@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-03",
+  "groups": [
+    {
+      "id": "evia",
+      "name": "Εύβοια",
+      "source": {
+        "url": "https://evia.efhmeries.gr/",
+        "uploadedAt": "2026-12-28T13:16:58.549Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2224023505",
+              "name": "ΒΕΛΙΣΣΑΡΑΚΟΣ ΑΝΑΣΤΑΣΙΟΣ",
+              "address": "Ι. ΚΟΤΣΙΚΑ 1",
+              "locality": "Κάρυστος",
+              "phone": "2224023505"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221043211",
+              "name": "ΚΑΡΑΧΑΝΗΣ ΣΤΕΦΑΝΟΣ",
+              "address": "ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΕΩΣ 94",
+              "locality": "Αρτάκη",
+              "phone": "2221043211"
+            },
+            {
+              "pharmacyId": "2229062775",
+              "name": "ΠΑΝΑΓΙΑΡΗΣ ΑΝΑΣΤΑΣΙΟΣ",
+              "address": "ΦΙΛ.ΜΕΝΕΔΗΜΟΥ 42",
+              "locality": "Ερέτρια",
+              "phone": "2229062775"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221074492",
+              "name": "ΛΙΑΚΑΤΑ ΠΑΝΑΓΙΩΤΑ",
+              "address": "ΚΑΛΑΜΑ 37",
+              "locality": "Χαλκίδα",
+              "phone": "2221074492"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025704",
+              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
+              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
+              "locality": "Χαλκίδα",
+              "phone": "2221025704"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025704",
+              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
+              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
+              "locality": "Χαλκίδα",
+              "phone": "2221025704"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221087100",
+              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
+              "address": "ΦΑΒΙΕΡΟΥ 9",
+              "locality": "Χαλκίδα",
+              "phone": "2221087100"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221087100",
+              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
+              "address": "ΦΑΒΙΕΡΟΥ 9",
+              "locality": "Χαλκίδα",
+              "phone": "2221087100"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

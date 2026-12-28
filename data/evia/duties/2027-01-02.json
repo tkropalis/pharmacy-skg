@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-27T20:44:24.921Z"
+        "uploadedAt": "2026-12-28T13:16:58.549Z"
       },
       "sections": [
         {
@@ -59,42 +59,22 @@
           ]
         },
         {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
           "hours": {
             "from": "08:00",
-            "to": "14:00",
+            "to": "21:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2221087100",
-              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
-              "address": "ΦΑΒΙΕΡΟΥ 9",
+              "pharmacyId": "2221085705",
+              "name": "Σ.Φ. Δ.ΧΑΝΤΖΗΣ-Ζ.ΧΑΝΤΖΗ Ο.Ε.",
+              "address": "ΧΑΪΝΑ 28",
               "locality": "Χαλκίδα",
-              "phone": "2221087100"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221087100",
-              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
-              "address": "ΦΑΒΙΕΡΟΥ 9",
-              "locality": "Χαλκίδα",
-              "phone": "2221087100"
+              "phone": "2221085705"
             }
           ]
         },
@@ -133,26 +113,6 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221085705",
-              "name": "Σ.Φ. Δ.ΧΑΝΤΖΗΣ-Ζ.ΧΑΝΤΖΗ Ο.Ε.",
-              "address": "ΧΑΪΝΑ 28",
-              "locality": "Χαλκίδα",
-              "phone": "2221085705"
-            }
-          ]
-        },
-        {
           "kind": "saturday-extra",
           "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
           "hours": {
@@ -189,6 +149,46 @@
               "address": "ΓΑΖΕΠΗ 46-ΝΟΣΟΚΟΜΕΙΟ",
               "locality": "Χαλκίδα",
               "phone": "2221020777"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221087100",
+              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
+              "address": "ΦΑΒΙΕΡΟΥ 9",
+              "locality": "Χαλκίδα",
+              "phone": "2221087100"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221087100",
+              "name": "Σ.Φ. ΣΤΡΑΤΙΚΗΣ ΠΑΝΑΓΙΩΤΗΣ ΣΤΡΑΤΙΚΗ ΜΑΡΙΝΑ ΣΠΥΡΙΔΟΥΛΑ",
+              "address": "ΦΑΒΙΕΡΟΥ 9",
+              "locality": "Χαλκίδα",
+              "phone": "2221087100"
             }
           ]
         }

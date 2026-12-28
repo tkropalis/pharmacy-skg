@@ -433,7 +433,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 39.6677783,
         "lon": 20.8527314,
@@ -1304,6 +1304,27 @@
       }
     },
     {
+      "id": "2651042633",
+      "name": "ΑΛΧΑΖΟΒΑ ΜΑΡΙΝΑ",
+      "address": "ΙΩΑΝΝΙΝΩΝ 88, ΑΝΑΤΟΛΗ",
+      "locality": "Ιωάννινα",
+      "postcode": null,
+      "phone": "2651042633",
+      "groupId": "ioannina",
+      "sources": [
+        "iteq-ioannina"
+      ],
+      "firstSeen": "2027-01-03",
+      "lastSeen": "2027-01-03",
+      "location": {
+        "lat": 39.6335204,
+        "lon": 20.8635256,
+        "ref": "https://ioannina.efhmeries.gr/Home/Details/5263",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2651042722",
       "name": "Σ.Φ. ΜΠΡΑΧΑΝΤΙΝΗΣ ΝΙΚΗΤΑΣ - ΟΥΕΡ ΜΑΛΒΙΝΑ",
       "address": "3ΗΣ ΣΕΠΤΕΜΒΡΙΟΥ 23Α, ΑΝΑΤΟΛΗ",
@@ -2134,7 +2155,7 @@
         "iteq-ioannina"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 39.6608316,
         "lon": 20.8584127,

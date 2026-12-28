@@ -403,7 +403,7 @@
     {
       "id": "2821043011",
       "name": "ΑΡΧΟΝΤΑΚΗΣ ΓΡΗΓΟΡΗΣ/ΑRCΗΟΝΤΑΚΙS GREGORY",
-      "address": "ΠΛΑΤΕΙΑ ΔΗΜΟΤΙΚΗΣ ΑΓΟΡΑΣ/ΡLΑΤΙΑ DIMOTIKIS AGORAS",
+      "address": "ΣΚΑΛΙΔΗ 44/SKALIDI 44",
       "locality": "Χανιά",
       "postcode": null,
       "phone": "2821043011",
@@ -412,7 +412,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.5140949,
         "lon": 24.0211603,
@@ -475,7 +475,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.5068073,
         "lon": 23.9880296,
@@ -863,6 +863,27 @@
       }
     },
     {
+      "id": "2821058844",
+      "name": "ΡΑΪΣΑΚΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+      "address": "ΑΚΡΩΤΗΡΙΟΥ 2",
+      "locality": "Χανιά",
+      "postcode": null,
+      "phone": "2821058844",
+      "groupId": "chania",
+      "sources": [
+        "iteq-chania"
+      ],
+      "firstSeen": "2027-01-03",
+      "lastSeen": "2027-01-03",
+      "location": {
+        "lat": 35.5151179,
+        "lon": 24.0381663,
+        "ref": "https://chania.efhmeries.gr/Home/Details/15120",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
       "id": "2821058956",
       "name": "ΒΛΑΧΑΚΗ Ε.-ΒΑΡΔΟΥΛΑΚΗΣ Π./VLΑCΗΑΚΙ E.-VARDOULAKIS P.",
       "address": "ΤΖΑΝΑΚΑΚΗ 52/TZANAKAKI 52",
@@ -958,7 +979,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.5108564,
         "lon": 24.1453609,
@@ -1273,7 +1294,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.4809894,
         "lon": 24.0171244,
@@ -1378,7 +1399,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.4876131,
         "lon": 24.061287,
@@ -1861,7 +1882,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2027-01-02",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.4944211,
         "lon": 23.6539618,
@@ -1945,7 +1966,7 @@
         "iteq-chania"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2027-01-02",
+      "lastSeen": "2027-01-03",
       "location": {
         "lat": 35.2294606,
         "lon": 23.6819128,

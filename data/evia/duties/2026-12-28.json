@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-27T20:44:24.921Z"
+        "uploadedAt": "2026-12-28T13:16:58.549Z"
       },
       "sections": [
         {
@@ -39,22 +39,22 @@
           ]
         },
         {
-          "kind": "overnight",
-          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "kind": "day",
+          "heading": "14:00 ΕΩΣ 21:00",
           "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
+            "from": "14:00",
+            "to": "21:00",
+            "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2221080343",
-              "name": "ΚΑΤΣΑΝΤΩΝΗΣ ΕΥΑΓΓΕΛΟΣ",
-              "address": "ΓΑΖΕΠΗ Η. 12",
+              "pharmacyId": "2221085705",
+              "name": "Σ.Φ. Δ.ΧΑΝΤΖΗΣ-Ζ.ΧΑΝΤΖΗ Ο.Ε.",
+              "address": "ΧΑΪΝΑ 28",
               "locality": "Χαλκίδα",
-              "phone": "2221080343"
+              "phone": "2221085705"
             }
           ]
         },
@@ -86,22 +86,22 @@
           ]
         },
         {
-          "kind": "day",
-          "heading": "14:00 ΕΩΣ 21:00",
+          "kind": "overnight",
+          "heading": "17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
-            "from": "14:00",
-            "to": "21:00",
-            "toNextDay": false
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2221085705",
-              "name": "Σ.Φ. Δ.ΧΑΝΤΖΗΣ-Ζ.ΧΑΝΤΖΗ Ο.Ε.",
-              "address": "ΧΑΪΝΑ 28",
+              "pharmacyId": "2221080343",
+              "name": "ΚΑΤΣΑΝΤΩΝΗΣ ΕΥΑΓΓΕΛΟΣ",
+              "address": "ΓΑΖΕΠΗ Η. 12",
               "locality": "Χαλκίδα",
-              "phone": "2221085705"
+              "phone": "2221080343"
             }
           ]
         },

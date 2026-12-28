@@ -7,46 +7,26 @@
       "name": "Φθιώτιδα",
       "source": {
         "url": "https://fthiotida.efhmeries.gr/",
-        "uploadedAt": "2026-12-27T20:46:42.826Z"
+        "uploadedAt": "2026-12-28T13:19:15.826Z"
       },
       "sections": [
         {
           "kind": "day",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "heading": "08:00 ΕΩΣ 22:00",
           "hours": {
             "from": "08:00",
-            "to": "14:00",
+            "to": "22:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2231043012",
-              "name": "ΚΥΡΟΧΡΗΣΤΟΣ ΑΝΤΩΝΙΟΣ",
-              "address": "ΑΓΡΑΦΩΝ 40",
+              "pharmacyId": "2231025544",
+              "name": "ΥΦΑΝΤΗ ΕΥΑΓΓΕΛΙΑ",
+              "address": "ΚΑΠΟΔΙΣΤΡΙΟΥ 12",
               "locality": "Λαμία",
-              "phone": "2231043012"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231043012",
-              "name": "ΚΥΡΟΧΡΗΣΤΟΣ ΑΝΤΩΝΙΟΣ",
-              "address": "ΑΓΡΑΦΩΝ 40",
-              "locality": "Λαμία",
-              "phone": "2231043012"
+              "phone": "2231025544"
             }
           ]
         },
@@ -108,26 +88,6 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00",
-          "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231025544",
-              "name": "ΥΦΑΝΤΗ ΕΥΑΓΓΕΛΙΑ",
-              "address": "ΚΑΠΟΔΙΣΤΡΙΟΥ 12",
-              "locality": "Λαμία",
-              "phone": "2231025544"
-            }
-          ]
-        },
-        {
-          "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00*",
           "hours": {
             "from": "08:00",
@@ -151,6 +111,46 @@
               "address": "ΚΑΡΑΙΣΚΑΚΗ 20",
               "locality": "Άγιος Κωνσταντίνος",
               "phone": "2235031900"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231043012",
+              "name": "ΚΥΡΟΧΡΗΣΤΟΣ ΑΝΤΩΝΙΟΣ",
+              "address": "ΑΓΡΑΦΩΝ 40",
+              "locality": "Λαμία",
+              "phone": "2231043012"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231043012",
+              "name": "ΚΥΡΟΧΡΗΣΤΟΣ ΑΝΤΩΝΙΟΣ",
+              "address": "ΑΓΡΑΦΩΝ 40",
+              "locality": "Λαμία",
+              "phone": "2231043012"
             }
           ]
         }
