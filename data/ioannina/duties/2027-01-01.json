@@ -7,9 +7,36 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-29T00:40:20.823Z"
+        "uploadedAt": "2026-12-29T12:43:14.437Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651039988",
+              "name": "ΠΕΤΣΙΟΥ ΣΟΦΙΑ",
+              "address": "28ΗΣ ΟΚΤΩΒΡΙΟΥ 59Β",
+              "locality": "Ιωάννινα",
+              "phone": "2651039988"
+            },
+            {
+              "pharmacyId": "2651036976",
+              "name": "Σ.Φ. ΚΟΥΛΑ ΑΝΑΣΤΑΣΙΑ - ΝΙΚΑΣ ΒΑΣΙΛΕΙΟΣ Ο.Ε.",
+              "address": "ΒΑΛΑΩΡΙΤΟΥ 33",
+              "locality": "Ιωάννινα",
+              "phone": "2651036976"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 14:30& 18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,33 +74,6 @@
               "address": "ΘΩΜΑ ΠΑΣΧΙΔΗ 40",
               "locality": "Ιωάννινα",
               "phone": "2651020110"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651039988",
-              "name": "ΠΕΤΣΙΟΥ ΣΟΦΙΑ",
-              "address": "28ΗΣ ΟΚΤΩΒΡΙΟΥ 59Β",
-              "locality": "Ιωάννινα",
-              "phone": "2651039988"
-            },
-            {
-              "pharmacyId": "2651036976",
-              "name": "Σ.Φ. ΚΟΥΛΑ ΑΝΑΣΤΑΣΙΑ - ΝΙΚΑΣ ΒΑΣΙΛΕΙΟΣ Ο.Ε.",
-              "address": "ΒΑΛΑΩΡΙΤΟΥ 33",
-              "locality": "Ιωάννινα",
-              "phone": "2651036976"
             }
           ]
         }
