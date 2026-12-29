@@ -7,9 +7,29 @@
       "name": "Δράμα",
       "source": {
         "url": "https://drama.efhmeries.gr/",
-        "uploadedAt": "2026-12-28T13:16:50.901Z"
+        "uploadedAt": "2026-12-29T00:39:36.543Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "21:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2521023313",
+              "name": "ΤΖΙΒΑΝΑΚΗΣ Σ. ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΜΕΓ. ΑΛΕΞΑΝΔΡΟΥ 35",
+              "locality": "Δράμα",
+              "phone": "2521023313"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -54,26 +74,6 @@
               "address": "ΗΠΕΙΡΟΥ 1",
               "locality": "Δράμα",
               "phone": "2521032766"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "21:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2521023313",
-              "name": "ΤΖΙΒΑΝΑΚΗΣ Σ. ΔΗΜΗΤΡΙΟΣ",
-              "address": "ΜΕΓ. ΑΛΕΞΑΝΔΡΟΥ 35",
-              "locality": "Δράμα",
-              "phone": "2521023313"
             }
           ]
         }
