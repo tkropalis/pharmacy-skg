@@ -62,6 +62,9 @@ export const appEl = {
     /** The position remembered from an earlier visit (the chip, and "distances from"). */
     lastLocation: 'Τελευταία τοποθεσία',
     lastHere: 'Η τελευταία τοποθεσία σας',
+    /** Opened from a poster's QR code (the chip, and "distances from" and the map). */
+    nearPoster: 'Κοντά στην αφίσα',
+    poster: 'Η αφίσα',
     /** Areas chosen recently, first in the area picker. */
     areaRecent: 'Πρόσφατες',
     areaName: 'Κοντά σε: {name}',

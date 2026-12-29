@@ -17,7 +17,7 @@ export type GeoState = 'idle' | 'locating' | 'denied' | 'unavailable' | 'unsuppo
 
 export interface OriginView {
   readonly label: string;
-  readonly kind: 'geo' | 'last' | 'area';
+  readonly kind: 'geo' | 'last' | 'area' | 'poster';
 }
 
 interface OriginControlsProps {

@@ -42,6 +42,7 @@ import { displayName } from '../../lib/names.ts';
 import { buildLocalities, loadNationalPlaces, PLACES_PATH } from '../../lib/places.ts';
 import type { NationalPlace } from '../../lib/places.ts';
 import { rememberCity } from '../../lib/home-city.ts';
+import { leavePoster } from '../../lib/poster.ts';
 import type { Locality } from '../../lib/places.ts';
 import { openedWith } from '../../lib/shortcuts.ts';
 import { describeStatus } from '../../lib/status-label.ts';
@@ -101,8 +102,8 @@ const FLIP_ROWS = 12;
 type Tab = 'open' | 'favourites';
 
 interface OriginState extends Origin {
-  /** The position now, the one remembered from an earlier visit, or a chosen area. */
-  readonly kind: 'geo' | 'last' | 'area';
+  /** The position now, the one remembered from an earlier visit, a chosen area or a poster. */
+  readonly kind: 'geo' | 'last' | 'area' | 'poster';
   readonly label: string;
 }
 
@@ -123,6 +124,12 @@ interface HomeAppProps {
    * position is not asked for by itself, because the page is about this place.
    */
   readonly initialArea?: string | null;
+  /**
+   * Opened from a poster's QR code (lib/poster.ts, decision D34): the list and the map start from
+   * where the poster hangs. Like an area's page, nothing is saved and the position is not asked
+   * for by itself, because the person is standing there.
+   */
+  readonly initialPoster?: Origin | null;
   readonly locale: Locale;
   readonly text: Dictionary['app'];
   readonly title: string;
@@ -195,6 +202,7 @@ export default function HomeApp({
   pageCity = false,
   initialPharmacy = null,
   initialArea = null,
+  initialPoster = null,
   locale,
   text,
   title,
@@ -212,10 +220,14 @@ export default function HomeApp({
   // A shortcut on the installed icon opens the list on that choice (lib/shortcuts.ts).
   const [tab, setTab] = useState<Tab>(openedWith === 'favourites' ? 'favourites' : 'open');
   const [timeMode, setTimeMode] = useState<TimeMode>({ kind: 'now' });
-  const [origin, setOrigin] = useState<OriginState | null>(() =>
-    initialArea === null ? initialOrigin(text.origin.lastHere, pinnedCity.current) : null,
-  );
-  const [originNonce, setOriginNonce] = useState(0);
+  const [origin, setOrigin] = useState<OriginState | null>(() => {
+    if (initialPoster !== null) {
+      return { kind: 'poster', ...initialPoster, label: text.origin.poster };
+    }
+    return initialArea === null ? initialOrigin(text.origin.lastHere, pinnedCity.current) : null;
+  });
+  // A poster is a place to show: the map goes there as soon as it has started.
+  const [originNonce, setOriginNonce] = useState(initialPoster === null ? 0 : 1);
   const [geo, setGeo] = useState<GeoState>(() => initialGeo());
   const [showClosed, setShowClosed] = useState(false);
   // The pharmacies opened most, on the device only. Read when the favourites tab opens, so its
@@ -351,6 +363,8 @@ export default function HomeApp({
   }, [localities, city.id, nationalPlaces, locale]);
   const restoredArea = useRef(false);
   const pageArea = useRef(initialArea);
+  // The saved area does not replace the poster, only on this first list.
+  const fromPoster = useRef(initialPoster !== null);
 
   /** Shows another covered city, and opens on it next time. */
   const switchCity = useCallback(
@@ -391,6 +405,10 @@ export default function HomeApp({
   useEffect(() => {
     if (restoredArea.current || localities.length === 0) return;
     restoredArea.current = true;
+    if (fromPoster.current) {
+      fromPoster.current = false;
+      return;
+    }
     const saved = pageArea.current ?? readItem(AREA_KEY);
     pageArea.current = null;
     const found = saved === null ? undefined : localities.find((l) => l.name === saved);
@@ -400,6 +418,12 @@ export default function HomeApp({
       setControlsOpen(false);
     }
   }, [localities]);
+
+  // Another starting point was chosen: a reload keeps to it.
+  const leftPoster = initialPoster !== null && origin?.kind !== 'poster';
+  useEffect(() => {
+    if (leftPoster) leavePoster();
+  }, [leftPoster]);
 
   const originPoint: Origin | null = useMemo(
     () => (origin ? { lat: origin.lat, lon: origin.lon } : null),
@@ -768,6 +792,12 @@ export default function HomeApp({
 
   function clearOrigin() {
     pendingAnnouncement.current = true;
+    // The poster was never the person's own position or area: there is nothing else to forget.
+    if (origin?.kind === 'poster') {
+      setOrigin(null);
+      announce(text.origin.cleared);
+      return;
+    }
     writeItem(AREA_KEY, null);
     // Clearing the position is also saying "not now": it is not asked for again by itself,
     // and the remembered one is forgotten.
@@ -807,7 +837,7 @@ export default function HomeApp({
       const decision = autoLocateDecision({
         dismissed: readItem(LOCATION_KEY) === 'off',
         // Read when the permission has come back: the saved area may have been restored since.
-        areaChosen: initialArea !== null || readItem(AREA_KEY) !== null,
+        areaChosen: initialArea !== null || initialPoster !== null || readItem(AREA_KEY) !== null,
         permission,
         remembered: loadPosition() !== null,
       });
@@ -964,9 +994,11 @@ export default function HomeApp({
                   ? text.origin.myLocation
                   : origin.kind === 'last'
                     ? text.origin.lastLocation
-                    : fill(text.origin.areaName, {
-                        name: locale === 'en' ? romanizeLocality(origin.label) : origin.label,
-                      })
+                    : origin.kind === 'poster'
+                      ? text.origin.nearPoster
+                      : fill(text.origin.areaName, {
+                          name: locale === 'en' ? romanizeLocality(origin.label) : origin.label,
+                        })
             }
             when={showWhen}
             locating={origin === null}
@@ -1459,9 +1491,9 @@ export default function HomeApp({
                         type="button"
                         className="action"
                         onClick={() => {
-                          // An area chosen in this city means nothing in the other one.
-                          if (origin?.kind === 'area') {
-                            writeItem(AREA_KEY, null);
+                          // An area or a poster in this city means nothing in the other one.
+                          if (origin?.kind === 'area') writeItem(AREA_KEY, null);
+                          if (origin?.kind === 'area' || origin?.kind === 'poster') {
                             setOrigin(null);
                           }
                           switchCity(other);

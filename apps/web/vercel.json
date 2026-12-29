@@ -4,6 +4,11 @@
   "trailingSlash": true,
   "git": { "deploymentEnabled": { "master": true, "**": false } },
   "rewrites": [
+    {
+      "source": "/:id([0-9A-Za-z]{3})/",
+      "has": [{ "type": "host", "value": "(?:www\\.)?frmk\\.app" }],
+      "destination": "/api/poster?id=:id"
+    },
     { "source": "/api/report/", "destination": "/api/report" },
     { "source": "/api/feedback/", "destination": "/api/feedback" },
     { "source": "/api/cron/", "destination": "/api/cron" },
@@ -23,6 +28,12 @@
     { "path": "/api/indexnow/", "schedule": "45 * * * *" }
   ],
   "redirects": [
+    {
+      "source": "/((?![0-9A-Za-z]{3}/?$).*)",
+      "has": [{ "type": "host", "value": "(?:www\\.)?frmk\\.app" }],
+      "destination": "https://farmakeiotwra.gr/",
+      "permanent": false
+    },
     {
       "source": "/efimeries/tinos/:rest*",
       "destination": "/efimeries/cyclades/:rest*",

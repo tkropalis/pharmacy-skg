@@ -53,6 +53,8 @@ export const appEn: Dictionary['app'] = {
     here: 'Your location',
     lastLocation: 'Last location',
     lastHere: 'Your last location',
+    nearPoster: 'Near the poster',
+    poster: 'The poster',
     areaRecent: 'Recent',
     areaName: 'Near: {name}',
     areaLabel: 'Area',

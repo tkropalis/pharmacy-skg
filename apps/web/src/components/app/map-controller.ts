@@ -63,10 +63,10 @@ export interface MapControllerOptions {
 
 /**
  * Where distances are measured from: the device's position, now or remembered from an earlier
- * visit (a dot), or a chosen area (a ring).
+ * visit (a dot), or a chosen area or a poster (a ring with its name).
  */
 export interface OriginMark extends Origin {
-  readonly kind: 'geo' | 'last' | 'area';
+  readonly kind: 'geo' | 'last' | 'area' | 'poster';
   readonly label: string;
 }
 
@@ -510,6 +510,8 @@ export async function createMapController(
     },
 
     setOrigin(origin, fly, occludedBottom) {
+      // A place, not the person: a ring with its name, and no blue dot.
+      const place = origin?.kind === 'area' || origin?.kind === 'poster';
       source(SOURCES.origin)?.setData(
         origin === null
           ? (EMPTY as never)
@@ -519,8 +521,8 @@ export async function createMapController(
                 {
                   type: 'Feature',
                   properties: {
-                    kind: origin.kind === 'area' ? 'area' : 'geo',
-                    name: origin.kind === 'area' ? origin.label : text.you,
+                    kind: place ? 'area' : 'geo',
+                    name: place ? origin.label : text.you,
                   },
                   geometry: { type: 'Point', coordinates: [origin.lon, origin.lat] },
                 },

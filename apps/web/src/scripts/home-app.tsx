@@ -1,11 +1,12 @@
 import { createRoot } from 'react-dom/client';
-import { cityById } from '@pharmacy-skg/core';
+import { cityAt, cityById } from '@pharmacy-skg/core';
 import type { Locale } from '@pharmacy-skg/core';
 import HomeApp from '../components/app/HomeApp.tsx';
 import { prefetchCityData } from '../components/app/use-city-data.ts';
 import type { Dictionary } from '../i18n/index.ts';
 import { openedOn } from '../lib/deep-link.ts';
 import { homeCity } from '../lib/home-city.ts';
+import { loadPoster } from '../lib/poster.ts';
 
 /**
  * Mounts the map and list into #app. The Content-Security-Policy allows scripts from 'self'
@@ -17,7 +18,9 @@ if (root !== null) {
   // A city's page for today names its city, and so does a link from a pharmacy's page; the home
   // screen opens on the person's own.
   const pageCity = cityById(root.dataset.city ?? openedOn?.cityId ?? '');
-  const city = pageCity ?? homeCity();
+  // A poster's QR code opens the home screen where the poster hangs; a page about a city wins.
+  const poster = pageCity === undefined ? (loadPoster()?.start ?? null) : null;
+  const city = pageCity ?? (poster === null ? undefined : cityAt(poster)) ?? homeCity();
   // The requests leave now, not after React has rendered once and run its effects.
   prefetchCityData(city.id);
   const locale: Locale = root.dataset.locale === 'en' ? 'en' : 'el';
@@ -28,6 +31,7 @@ if (root !== null) {
       pageCity={pageCity !== undefined}
       initialPharmacy={pageCity === undefined ? null : (openedOn?.pharmacyId ?? null)}
       initialArea={root.dataset.area ?? null}
+      initialPoster={poster}
       locale={locale}
       text={text}
       title={root.dataset.title ?? ''}

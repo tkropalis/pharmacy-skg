@@ -144,7 +144,7 @@ export const en: Dictionary = {
       {
         heading: 'Statistics',
         paragraphs: [
-          'We count visits and some actions anonymously and without cookies, with Vercel Web Analytics: which pharmacy was called or asked for directions, and which city was opened. Never your position or what you searched for.',
+          'We count visits and some actions anonymously and without cookies, with Vercel Web Analytics: which pharmacy was called or asked for directions, and which city was opened. If you scanned one of our posters, we also count which one. Never your position or what you searched for.',
         ],
       },
       {

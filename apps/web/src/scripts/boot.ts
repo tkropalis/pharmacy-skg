@@ -1,10 +1,11 @@
-import { setupLinkEvents, trackOnce } from '../lib/analytics.ts';
+import { setupLinkEvents, track, trackOnce } from '../lib/analytics.ts';
 import { loadMeta } from '../lib/data.ts';
 import { clearPharmacyLink } from '../lib/deep-link.ts';
 import { homeCity } from '../lib/home-city.ts';
 import { markConnection, onConnectionChange } from '../lib/connection.ts';
 import { checkedAt, formatUpdatedAt, isStale } from '../lib/freshness.ts';
 import { setupInstall } from '../lib/install.ts';
+import { takeNewPoster } from '../lib/poster.ts';
 import { keepOfflineDataWarm, registerServiceWorker } from '../lib/pwa.ts';
 import { clearShortcut } from '../lib/shortcuts.ts';
 import { DATA_UPDATED_KEY, LANG_KEY, writeItem } from '../lib/storage.ts';
@@ -109,6 +110,13 @@ function rememberLanguageChoice(): void {
   });
 }
 
+/** Counts a poster's scan once: not again on a reload or a change of language. */
+function countPosterScan(): void {
+  const poster = takeNewPoster();
+  if (poster !== null) track('poster-opened', { poster });
+}
+
+countPosterScan();
 rememberLanguageChoice();
 setupMedicineSearch();
 setupFeedback();

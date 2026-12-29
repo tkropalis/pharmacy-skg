@@ -8,6 +8,7 @@
 import { track as send } from '@vercel/analytics';
 import { EMERGENCY_NUMBERS } from '../config.ts';
 import type { DirectionsApp } from './directions.ts';
+import { loadPoster } from './poster.ts';
 
 /** Where a call or a directions link was tapped. */
 export type EventSource =
@@ -40,6 +41,10 @@ export interface Events {
   'feedback-shown': { readonly from: 'timer' | 'call' | 'directions' };
   /** The bar's X: before a thumb ('ask') or after one, leaving the comment ('comment'). */
   'feedback-closed': { readonly stage: 'ask' | 'comment' };
+  /** A poster's QR code was scanned (decision D34): the poster's id, never where it hangs. */
+  'poster-opened': { readonly poster: string };
+  /** A call or directions in a tab opened from a poster, beside the usual event. */
+  'poster-action': { readonly poster: string; readonly action: 'call' | 'directions' };
 }
 
 export type EventName = keyof Events;
@@ -132,7 +137,11 @@ export function eventForLink(link: LinkContext): LinkEvent | null {
 export function setupLinkEvents(root: Document = document): void {
   root.addEventListener('click', (event) => {
     const found = linkEventOfClick(event);
-    if (found) track(found.name, found.data);
+    if (!found) return;
+    track(found.name, found.data);
+    if (found.name !== 'call' && found.name !== 'directions') return;
+    const poster = loadPoster();
+    if (poster !== null) track('poster-action', { poster: poster.id, action: found.name });
   });
 }
 
