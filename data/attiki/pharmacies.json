@@ -378,7 +378,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0117252,
         "lon": 23.7351022,
@@ -743,7 +743,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0205646,
         "lon": 23.7316725,
@@ -1756,7 +1756,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0160986,
         "lon": 23.7285421,
@@ -2663,7 +2663,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-10-13",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0960336,
         "lon": 23.7389845,
@@ -3915,7 +3915,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0888866,
         "lon": 23.7155679,
@@ -4199,27 +4199,6 @@
       "location": {
         "lat": 38.0699386,
         "lon": 23.7044538,
-        "ref": "https://fsa-efimeries.gr/",
-        "source": "list",
-        "precision": "exact"
-      }
-    },
-    {
-      "id": "2102484303",
-      "name": "ΣΑΜΙΩΤΗΣ ΙΩΑΝΝΗΣ",
-      "address": "ΦΥΛΗΣ 83",
-      "locality": "Άνω Λιόσια",
-      "postcode": null,
-      "phone": "2102484303",
-      "groupId": "attiki",
-      "sources": [
-        "fsa"
-      ],
-      "firstSeen": "2027-06-13",
-      "lastSeen": "2027-06-13",
-      "location": {
-        "lat": 38.075418,
-        "lon": 23.7047682,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -4844,7 +4823,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.051444,
         "lon": 23.7415609,
@@ -6035,7 +6014,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0289787,
         "lon": 23.7190977,
@@ -7167,7 +7146,7 @@
     },
     {
       "id": "2102772536",
-      "name": "ΚΑΡΑΒΑΣ ΘΕΟΔΩΡΟΣ - ΚΑΒΒΑΔΑΣ ΧΑΡΙΛΑΟΣ",
+      "name": "ΚΑΒΒΑΔΑΣ ΧΑΡΙΛΑΟΣ",
       "address": "ΡΟΔΩΝ 58",
       "locality": "Νέα Ιωνία, Αλσούπολη",
       "postcode": null,
@@ -7324,8 +7303,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-01-30",
-      "lastSeen": "2027-01-30",
+      "firstSeen": "2027-03-16",
+      "lastSeen": "2027-03-16",
       "location": {
         "lat": 38.039854,
         "lon": 23.7647773,
@@ -7500,7 +7479,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0365356,
         "lon": 23.7788699,
@@ -8476,7 +8455,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0630746,
         "lon": 23.7606564,
@@ -10115,7 +10094,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0173189,
         "lon": 23.7581129,
@@ -11996,7 +11975,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9684136,
         "lon": 23.7078016,
@@ -12902,7 +12881,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-10-19",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9836169,
         "lon": 23.7405461,
@@ -13012,7 +12991,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9770923,
         "lon": 23.7388929,
@@ -13444,7 +13423,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9174307,
         "lon": 23.7439156,
@@ -13982,7 +13961,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-12",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0442801,
         "lon": 23.700158,
@@ -14284,7 +14263,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-10-25",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0368796,
         "lon": 23.6757691,
@@ -14933,7 +14912,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-10-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9938447,
         "lon": 23.7167232,
@@ -16118,7 +16097,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9760049,
         "lon": 23.7319248,
@@ -17349,7 +17328,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0435569,
         "lon": 23.5426179,
@@ -17719,7 +17698,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0745356,
         "lon": 23.4983096,
@@ -18151,7 +18130,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0622118,
         "lon": 23.5889053,
@@ -18711,7 +18690,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-10-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.988569,
         "lon": 23.675893,
@@ -18797,10 +18776,10 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-08",
+      "lastSeen": "2027-01-06",
       "location": {
-        "lat": 37.9892903,
-        "lon": 23.6526199,
+        "lat": 37.9870211,
+        "lon": 23.655526,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -18992,7 +18971,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0199376,
         "lon": 23.6960276,
@@ -19273,7 +19252,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0222657,
         "lon": 23.6791474,
@@ -21138,7 +21117,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0048951,
         "lon": 23.6941715,
@@ -22065,7 +22044,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0045373,
         "lon": 23.6722357,
@@ -23170,7 +23149,7 @@
         "fsa"
       ],
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0201385,
         "lon": 23.8356405,
@@ -23970,7 +23949,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8966228,
         "lon": 23.8762966,
@@ -23992,7 +23971,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9496496,
         "lon": 23.8627168,
@@ -25727,7 +25706,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0554088,
         "lon": 23.7933572,
@@ -26290,7 +26269,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0729172,
         "lon": 23.814998,
@@ -28537,7 +28516,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9954771,
         "lon": 23.8001997,
@@ -30073,7 +30052,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.967026,
         "lon": 23.9168198,
@@ -30247,7 +30226,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2027-01-05",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9551662,
         "lon": 23.8552646,
@@ -30574,7 +30553,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0072436,
         "lon": 23.8485834,
@@ -30640,7 +30619,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.004308,
         "lon": 23.8811432,
@@ -30662,7 +30641,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0039162,
         "lon": 23.8816412,
@@ -31290,7 +31269,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0060278,
         "lon": 23.7933985,
@@ -32969,7 +32948,7 @@
     {
       "id": "2106855333",
       "name": "ΠΛΕΤΣΑ ΧΡΥΣΟΥΛΑ",
-      "address": "Λ. ΠΕΝΤΕΛΗΣ 73",
+      "address": "ΧΑΪΜΑΝΤΑ 30, ΧΑΛΑΝΔΡΙ 15234",
       "locality": "Χαλάνδρι",
       "postcode": null,
       "phone": "2106855333",
@@ -35376,7 +35355,7 @@
         "fsa"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9695884,
         "lon": 23.7525154,
@@ -40522,7 +40501,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.048582,
         "lon": 23.8042247,
@@ -40804,7 +40783,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.041191,
         "lon": 23.8323181,
@@ -43003,7 +42982,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.1199673,
         "lon": 23.8597987,
@@ -43675,7 +43654,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9971076,
         "lon": 23.7296006,
@@ -46328,7 +46307,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0063021,
         "lon": 23.7322513,
@@ -46629,8 +46608,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-04-10",
-      "lastSeen": "2027-04-10",
+      "firstSeen": "2027-07-02",
+      "lastSeen": "2027-07-02",
       "location": {
         "lat": 38.0001319,
         "lon": 23.7360352,
@@ -47668,7 +47647,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8476249,
         "lon": 23.7548991,
@@ -47766,7 +47745,7 @@
     },
     {
       "id": "2108954493",
-      "name": "ΚΑΡΑΓΕΩΡΓΙΑΔΟΥ ΜΑΡΙΑ - ΣΑΒΒΑΛΑ ΑΝΝΑ",
+      "name": "ΣΑΒΒΑΛΑ ΑΝΝΑ",
       "address": "ΒΑΣ.ΠΑΥΛΟΥ 67",
       "locality": "Βούλα",
       "postcode": null,
@@ -47777,7 +47756,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8396168,
         "lon": 23.7672764,
@@ -48315,7 +48294,8 @@
       "phone": "2108993018",
       "groupId": "attiki",
       "sources": [
-        "fsa"
+        "fsa",
+        "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-10-18",
@@ -49400,7 +49380,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9626349,
         "lon": 23.7201813,
@@ -49871,8 +49851,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "firstSeen": "2027-03-30",
+      "lastSeen": "2027-03-30",
       "location": {
         "lat": 37.9599923,
         "lon": 23.7294455,
@@ -50178,7 +50158,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.934593,
         "lon": 23.71974,
@@ -52429,7 +52409,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9540964,
         "lon": 23.7044885,
@@ -53830,7 +53810,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9571107,
         "lon": 23.7109668,
@@ -54174,7 +54154,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-07",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.876166,
         "lon": 23.7654546,
@@ -54303,7 +54283,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9033007,
         "lon": 23.7551708,
@@ -57262,7 +57242,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9481335,
         "lon": 23.7250807,
@@ -57393,7 +57373,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9530144,
         "lon": 23.7335553,
@@ -57715,7 +57695,7 @@
         "fsa"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9318908,
         "lon": 23.7070882,
@@ -59815,8 +59795,8 @@
       "sources": [
         "fsa"
       ],
-      "firstSeen": "2027-01-16",
-      "lastSeen": "2027-01-16",
+      "firstSeen": "2027-03-26",
+      "lastSeen": "2027-03-26",
       "location": {
         "lat": 37.9094371,
         "lon": 23.7468104,
@@ -60898,7 +60878,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-10-19",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9290335,
         "lon": 23.748345,
@@ -61509,7 +61489,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2027-01-04",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0100822,
         "lon": 23.8593662,
@@ -63791,7 +63771,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9926351,
         "lon": 23.7620146,
@@ -64224,7 +64204,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.737019,
         "lon": 23.9500316,
@@ -64418,7 +64398,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.7154458,
         "lon": 24.056522,
@@ -64718,7 +64698,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2027-01-04",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0220753,
         "lon": 24.0068724,
@@ -64980,7 +64960,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.1588298,
         "lon": 23.9587926,
@@ -65133,7 +65113,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.0187237,
         "lon": 24.0011887,
@@ -65763,7 +65743,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9413271,
         "lon": 24.0088519,
@@ -65829,7 +65809,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.1968717,
         "lon": 23.8421288,
@@ -65959,7 +65939,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.3197043,
         "lon": 23.79384,
@@ -66044,7 +66024,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.2148918,
         "lon": 23.876126,
@@ -66173,7 +66153,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 38.2952271,
         "lon": 23.9105608,
@@ -66433,7 +66413,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.9948445,
         "lon": 23.3374686,
@@ -66950,7 +66930,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8877519,
         "lon": 23.9297418,
@@ -67253,7 +67233,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8124326,
         "lon": 23.9675478,
@@ -67275,7 +67255,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8108119,
         "lon": 23.9721531,
@@ -67404,7 +67384,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8405655,
         "lon": 23.9277299,
@@ -67776,7 +67756,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2027-01-03",
+      "lastSeen": "2027-01-06",
       "location": {
         "lat": 37.8847003,
         "lon": 24.0078065,
@@ -67888,27 +67868,6 @@
         "source": "nominatim",
         "precision": "locality",
         "ref": "Δροσιά"
-      }
-    },
-    {
-      "id": "x-d18c88e484",
-      "name": "ΔΙΑΘΕΣΙΜΗ ΔΙΑΝΥΚΤΕΡΕΥΣΗ 2",
-      "address": "ΤΥΜΦΡΗΣΤΟΥ 1, ΜΕΛΙΣΣΙΑ",
-      "locality": "Μελίσσια",
-      "postcode": null,
-      "phone": null,
-      "groupId": "attiki",
-      "sources": [
-        "fsa"
-      ],
-      "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
-      "location": {
-        "lat": 38.0223168,
-        "lon": 23.8146057,
-        "ref": "https://fsa-efimeries.gr/",
-        "source": "list",
-        "precision": "exact"
       }
     },
     {

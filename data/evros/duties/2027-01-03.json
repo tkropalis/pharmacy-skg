@@ -7,29 +7,9 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-29T12:42:43.445Z"
+        "uploadedAt": "2026-12-30T22:16:06.147Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551039445",
-              "name": "ΘΕΟΔΟΣΙΟΥ Ν.-ΦΡΑΓΚΟΥΛΗ Α.",
-              "address": "Λ. Μάκρης 32, Νέα Χιλή",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551039445"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "08:00-08:00",
@@ -54,26 +34,6 @@
               "address": "ΠΛΑΤ. ΕΛΕΥΘΕΡΙΑΣ 1",
               "locality": "Διδυμότειχο",
               "phone": "2553023466"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "11:00-19:00",
-          "hours": {
-            "from": "11:00",
-            "to": "19:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551029082",
-              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
-              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551029082"
             }
           ]
         },
@@ -149,6 +109,46 @@
               "address": "Θράκης 10 (περιοχή Μουσικού Γυμνασίου)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551031988"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551039445",
+              "name": "ΘΕΟΔΟΣΙΟΥ Ν.-ΦΡΑΓΚΟΥΛΗ Α.",
+              "address": "Λ. Μάκρης 32, Νέα Χιλή",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551039445"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "11:00-19:00",
+          "hours": {
+            "from": "11:00",
+            "to": "19:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551029082",
+              "name": "Σ.Φ. ΑΝΤΩΝΑΡΟΥ Ζ.-ΖΩΗ Α.",
+              "address": "28ης Οκτωβρίου 16Α (έναντι 1ου δημοτικού)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551029082"
             }
           ]
         }

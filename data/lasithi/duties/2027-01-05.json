@@ -7,7 +7,7 @@
       "name": "Λασίθι",
       "source": {
         "url": "https://lasithi.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T11:59:28.473Z"
+        "uploadedAt": "2026-12-30T22:17:14.420Z"
       },
       "sections": [
         {
@@ -29,18 +29,18 @@
               "phone": "2843024416"
             },
             {
-              "pharmacyId": "2842022236",
-              "name": "ΠΑΠΑΔΑΚΗΣ Γ. ΧΑΡΑΛΑΜΠΟΣ",
-              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 25 / 25, ELEFTHERIAS SQ.",
-              "locality": "Ιεράπετρα",
-              "phone": "2842022236"
-            },
-            {
               "pharmacyId": "2841028210",
               "name": "Σ.Φ. ΤΑΒΛΑ ΜΑΡΙΑ-ΤΑΒΛΑ ΑΙΚΑΤΕΡΙΝΗ Ο.Ε.",
               "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΟΥ ΒΕΝΙΖΕΛΟΥ 6 / 6, ELEFTHERIOU VENIZELOU SQ.",
               "locality": "Άγιος Νικόλαος",
               "phone": "2841028210"
+            },
+            {
+              "pharmacyId": "2842022231",
+              "name": "ΤΥΡΑΚΗΣ Π. ΕΜΜΑΝΟΥΗΛ",
+              "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΟΥ ΒΕΝΙΖΕΛΟΥ 4 / 4, ELEFTHERIOU VENIZELOU SQ.",
+              "locality": "Ιεράπετρα",
+              "phone": "2842022231"
             }
           ]
         },

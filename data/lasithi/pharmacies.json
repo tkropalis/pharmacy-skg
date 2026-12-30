@@ -370,32 +370,11 @@
         "iteq-lasithi"
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-05",
       "location": {
         "lat": 35.0103087,
         "lon": 25.7407374,
         "ref": "https://lasithi.efhmeries.gr/Home/Details/4678",
-        "source": "list",
-        "precision": "exact"
-      }
-    },
-    {
-      "id": "2842022236",
-      "name": "ΠΑΠΑΔΑΚΗΣ Γ. ΧΑΡΑΛΑΜΠΟΣ",
-      "address": "ΠΛΑΤΕΙΑ ΕΛΕΥΘΕΡΙΑΣ 25 / 25, ELEFTHERIAS SQ.",
-      "locality": "Ιεράπετρα",
-      "postcode": null,
-      "phone": "2842022236",
-      "groupId": "lasithi",
-      "sources": [
-        "iteq-lasithi"
-      ],
-      "firstSeen": "2027-01-05",
-      "lastSeen": "2027-01-05",
-      "location": {
-        "lat": 35.0087957,
-        "lon": 25.7395243,
-        "ref": "https://lasithi.efhmeries.gr/Home/Details/5249",
         "source": "list",
         "precision": "exact"
       }
