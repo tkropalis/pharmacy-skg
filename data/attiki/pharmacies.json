@@ -17545,7 +17545,7 @@
         "fsa"
       ],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2026-11-09",
       "location": {
         "lat": 38.043654,
         "lon": 23.54006,
@@ -31485,7 +31485,7 @@
         "fsa-hours"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-31",
       "location": {
         "lat": 38.0038164,
         "lon": 23.7752047,
@@ -31879,6 +31879,27 @@
       "location": {
         "lat": 38.0228858,
         "lon": 23.8010618,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2106813559",
+      "name": "ΚΑΦΡΙΤΣΑΣ ΣΤΥΛΙΑΝΟΣ ΚΑΙ ΣΙΑ Ο.Ε.",
+      "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 89 ΝΕΦΕΛΗΣ",
+      "locality": "Χαλάνδρι",
+      "postcode": null,
+      "phone": "2106813559",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-07-18",
+      "lastSeen": "2027-07-18",
+      "location": {
+        "lat": 38.0149816,
+        "lon": 23.8007556,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -35772,6 +35793,27 @@
       "location": {
         "lat": 37.967979,
         "lon": 23.761259,
+        "ref": "https://fsa-efimeries.gr/",
+        "source": "list",
+        "precision": "exact"
+      }
+    },
+    {
+      "id": "2107259513",
+      "name": "ΜΠΡΑΙΛΑ ΠΗΝΕΛΟΠΗ",
+      "address": "ΔΙΟΧΑΡΟΥΣ 21 ΚΑΙ ΠΡΕΜΕΤΗΣ",
+      "locality": "Καισαριανή",
+      "postcode": null,
+      "phone": "2107259513",
+      "groupId": "attiki",
+      "sources": [
+        "fsa"
+      ],
+      "firstSeen": "2027-07-18",
+      "lastSeen": "2027-07-18",
+      "location": {
+        "lat": 37.9733202,
+        "lon": 23.7534327,
         "ref": "https://fsa-efimeries.gr/",
         "source": "list",
         "precision": "exact"
@@ -56348,15 +56390,14 @@
     },
     {
       "id": "2109716491",
-      "name": "ΑΝΑΣΤΑΣΑΚΟΥ ΒΑΣΙΛΙΚΗ - ΠΑΠΑΔΟΠΟΥΛΟΥ ΕΥΓΕΝΙΑ",
+      "name": "ΠΑΠΑΔΟΠΟΥΛΟΥ ΕΥΓΕΝΙΑ",
       "address": "ΚΑΝΑΡΗ 23-ΜΥΚΗΝΩΝ",
       "locality": "Δάφνη",
       "postcode": null,
       "phone": "2109716491",
       "groupId": "attiki",
       "sources": [
-        "fsa",
-        "fsa-hours"
+        "fsa"
       ],
       "firstSeen": "2026-11-08",
       "lastSeen": "2027-01-03",
@@ -67784,6 +67825,27 @@
         "source": "nominatim",
         "precision": "locality",
         "ref": "Αρτέμιδα"
+      }
+    },
+    {
+      "id": "x-4453f18ee1",
+      "name": "ΑΝΑΣΤΑΣΑΚΟΥ ΒΑΣΙΛΙΚΗ",
+      "address": "ΚΑΝΑΡΗ 23-ΜΥΚΗΝΩΝ",
+      "locality": "Δάφνη",
+      "postcode": null,
+      "phone": null,
+      "groupId": null,
+      "sources": [
+        "fsa-hours"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "location": {
+        "lat": 37.951679,
+        "lon": 23.736423,
+        "source": "nominatim",
+        "precision": "exact",
+        "ref": "ΚΑΝΑΡΗ 23, Δάφνη"
       }
     },
     {

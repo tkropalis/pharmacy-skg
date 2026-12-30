@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-05",
+  "groups": [
+    {
+      "id": "arta",
+      "name": "Άρτα",
+      "source": {
+        "url": "https://arta.efhmeries.gr/",
+        "uploadedAt": "2026-12-30T11:57:54.489Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2681069012",
+              "name": "ΚΑΡΑΜΑΝΙΔΗΣ ΝΙΚΟΛΑΟΣ",
+              "address": "ΚΟΜΜΕΝΟ",
+              "locality": "Άρτα",
+              "phone": "2681069012"
+            },
+            {
+              "pharmacyId": "2681073290",
+              "name": "ΜΠΑΝΙΑ ΕΥΑΓΓΕΛΙΑ",
+              "address": "ΖΑΡΑ Α. 25",
+              "locality": "Άρτα",
+              "phone": "2681073290"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

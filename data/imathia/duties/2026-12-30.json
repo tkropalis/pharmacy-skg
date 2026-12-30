@@ -7,36 +7,9 @@
       "name": "Ημαθία",
       "source": {
         "url": "https://imathia.efhmeries.gr/",
-        "uploadedAt": "2026-12-29T12:42:55.851Z"
+        "uploadedAt": "2026-12-30T11:58:32.744Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "14:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "14:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2331023200",
-              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
-              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
-              "locality": "Βέροια",
-              "phone": "2331023200"
-            },
-            {
-              "pharmacyId": "2331060064",
-              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
-              "address": "ΕΛΗΑΣ 4",
-              "locality": "Βέροια",
-              "phone": "2331060064"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "08:00 ΠΡΩΙ ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -103,6 +76,33 @@
               "address": "ΑΡΙΣΤΟΤΕΛΟΥΣ 107 -ΜΑΚΡΟΧΩΡΙ",
               "locality": "Μακροχώρι",
               "phone": "2331504142"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "14:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2331023200",
+              "name": "ΜΑΖΑΡΑΚΗ ΔΗΜ. ΚΩΝΣΤΑΝΤΙΑ",
+              "address": "ΠΑΠΑΓΟΥ-ΔΙΠΛΑ ΣΤΟ ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ",
+              "locality": "Βέροια",
+              "phone": "2331023200"
+            },
+            {
+              "pharmacyId": "2331060064",
+              "name": "ΠΑΠΑΡΗ ΟΛΥΜΠΙΑ ΥΠΟΚ/ΣΜΑ",
+              "address": "ΕΛΗΑΣ 4",
+              "locality": "Βέροια",
+              "phone": "2331060064"
             }
           ]
         },
