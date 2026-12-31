@@ -7,7 +7,7 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T12:26:36.052Z"
+        "uploadedAt": "2026-12-31T12:57:05.611Z"
       },
       "sections": [
         {
@@ -34,6 +34,26 @@
               "address": "25ΗΣ ΜΑΪΟΥ 131",
               "locality": "Διδυμότειχο",
               "phone": "2553025115"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "14:30-22:00",
+          "hours": {
+            "from": "14:30",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551023421",
+              "name": "ΜΑΜΑΤΑ ΒΑΣΙΛΙΚΗ",
+              "address": "Νικομήδειας & Φιλιππίδη 22 (έναντι Αγ. Ελευθερίου)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551023421"
             }
           ]
         },
@@ -69,26 +89,6 @@
               "address": "ΤΡΑΙΑΝΟΥΠΟΛΕΩΣ 3",
               "locality": "Φέρες",
               "phone": "2555022744"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "14:30-22:00",
-          "hours": {
-            "from": "14:30",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551023421",
-              "name": "ΜΑΜΑΤΑ ΒΑΣΙΛΙΚΗ",
-              "address": "Νικομήδειας & Φιλιππίδη 22 (έναντι Αγ. Ελευθερίου)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551023421"
             }
           ]
         },
