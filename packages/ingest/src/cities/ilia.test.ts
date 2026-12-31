@@ -1,10 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import type { CachedTable, TableCache } from '../ilia/cache.ts';
+import { toCached, type CachedTable, type TableCache } from '../ilia/cache.ts';
 import { ILIA_TOWNS } from '../ilia/duties.ts';
 import type { Table, TableRow } from '../ilia/table.ts';
 import { required } from '../required.ts';
 import type { DiavgeiaDecision, DiavgeiaSearch } from '../sources/diavgeia.ts';
-import { createIlia, tableProblems, tableYear, type DiavgeiaSource } from './ilia.ts';
+import {
+  createIlia,
+  misplacedTowns,
+  tableProblems,
+  tableYear,
+  type DiavgeiaSource,
+} from './ilia.ts';
 import type { FetchContext } from './pipeline.ts';
 
 const decision = (ada: string, subject: string, issueDate: string, versionId = 'v1') => ({
@@ -237,6 +243,53 @@ describe('the Ilia pipeline', () => {
     expect(w.writes).toBe(0);
   });
 
+  it("reads a table that ends early for a town, and says until when it has the town's duties", async () => {
+    const w = world({ found: { Διημερεύσεις: [TABLE_2027] } });
+    const full = fullTable(2027);
+    w.tables.set('ΤΕΣΤ7Λ7-ΑΒΓ', {
+      ...full,
+      rows: full.rows.filter((r) => r.town !== 'ΑΜΑΛΙΑΔΑ' || r.date <= '2027-02-28'),
+    });
+    const fetched = await pipeline(w).fetchDutyLists(context('2027-02-26'));
+    expect(fetched.failures).toEqual([
+      {
+        code: 'table-ends',
+        message: "ΤΕΣΤ7Λ7-ΑΒΓ has Αμαλιάδα's duties only until 2027-02-28",
+      },
+    ]);
+    const amaliada = fetched.items.filter((item) => item.list.groupId === 'amaliada');
+    expect(amaliada.map((item) => item.list.date)).toEqual([
+      '2027-02-26',
+      '2027-02-27',
+      '2027-02-28',
+    ]);
+    expect(fetched.items).toHaveLength(7 * 10 + 3);
+  });
+
+  it("does not publish a table that puts a town's pharmacies in another", async () => {
+    const w = world({ found: { Διημερεύσεις: [TABLE_2027, TABLE_2026] } });
+    const swap = new Map([
+      ['ΠΥΡΓΟΣ', 'ΤΡΑΓΑΝΟ'],
+      ['ΤΡΑΓΑΝΟ', 'ΠΥΡΓΟΣ'],
+    ]);
+    const moved = <T extends { town: string }>(x: T): T => ({
+      ...x,
+      town: swap.get(x.town) ?? x.town,
+    });
+    const full = fullTable(2027);
+    w.cache = [toCached(TABLE_2026, fullTable(2026))];
+    w.tables.set('ΤΕΣΤ7Λ7-ΑΒΓ', {
+      ...full,
+      rows: full.rows.map(moved),
+      pharmacies: full.pharmacies.map(moved),
+    });
+    await expect(pipeline(w).fetchDutyLists(context('2026-12-31'))).rejects.toThrow(
+      /ΠΥΡΓΟΣ: 1 of 1 pharmacies were in ΤΡΑΓΑΝΟ; ΤΡΑΓΑΝΟ: 1 of 1 pharmacies were in ΠΥΡΓΟΣ/,
+    );
+    expect(w.writes).toBe(0);
+    expect(misplacedTowns(full, w.cache)).toEqual([]);
+  });
+
   it('leaves the exempted pharmacist off the list and says who', async () => {
     const w = world();
     const base = fullTable(2026);
@@ -305,6 +358,18 @@ describe('the Ilia pipeline', () => {
 describe('tableProblems', () => {
   it('finds nothing wrong with a table that has every town on every day', () => {
     expect(tableProblems(fullTable(2026))).toEqual([]);
+  });
+
+  it('takes a town that ends with a month as published so far, and on another day as cut short', () => {
+    const full = fullTable(2027);
+    const until = (end: string) => ({
+      ...full,
+      rows: full.rows.filter((r) => r.town !== 'ΑΜΑΛΙΑΔΑ' || r.date <= end),
+    });
+    expect(tableProblems(until('2027-02-28'))).toEqual([]);
+    expect(tableProblems(until('2027-02-25'))).toEqual([
+      'ΑΜΑΛΙΑΔΑ: no duty on 309 days, from 2027-02-26',
+    ]);
   });
 
   it('names a missing town, a missing day, an unknown town and a row that was not read', () => {

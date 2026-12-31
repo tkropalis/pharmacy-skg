@@ -181,6 +181,69 @@ describe('parseDutyTable', () => {
     expect(rowsOn(table, '2026-01-04')).toHaveLength(1);
   });
 
+  describe('the 2027 print (Ψ25Ζ7Λ6-ΘΘΗ), whose headings name no town', () => {
+    // The decision's page 2, Amaliada's first two pages, and the first three rows of the others.
+    const print = () => {
+      const url = new URL('../../fixtures/ilia/duty-table-2027_p002-159.json', import.meta.url);
+      const rows = JSON.parse(readFileSync(url, 'utf8')) as [
+        number,
+        number,
+        number,
+        number,
+        number,
+        string,
+      ][];
+      return rows.map(([page, x, y, width, height, text]) => ({ page, x, y, width, height, text }));
+    };
+
+    it("gives each table its town, in the order of the decision's list", () => {
+      const table = parseDutyTable(print());
+      expect(table.warnings).toEqual([]);
+      expect(table.year).toBe(2027);
+      const night = rowsOn(table, '2027-01-01').filter((row) => row.overnight);
+      expect(night.map((row) => [row.town, row.phone])).toEqual([
+        ['ΑΜΑΛΙΑΔΑ', '2622021543'],
+        ['ΑΝΔΡΑΒΙΔΑ', '2623054714'],
+        ['ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ', '2624023306'],
+        ['ΒΑΡΔΑ', '2623071601'],
+        ['ΒΑΡΘΟΛΟΜΙΟ', '2623041300'],
+        ['ΓΑΣΤΟΥΝΗ', '2623033003'],
+        ['ΖΑΧΑΡΩ', '2625033175'],
+        ['ΚΡΕΣΤΕΝΑ', '2625022806'],
+        ['ΛΕΧΑΙΝΑ', '2623022686'],
+        ['ΠΥΡΓΟΣ', '2621022212'],
+        ['ΤΡΑΓΑΝΟ', '2623061525'],
+      ]);
+      expect(shape(rowsOn(table, '2027-01-13')).slice(0, 2)).toEqual([
+        ['08:00-14:30 & 17:30-08:00', true, expect.stringMatching(/^2622/)],
+        ['08:00-21:00', false, '2622027979'],
+      ]);
+      expect(table.pharmacies.find((p) => p.phone === '2623071484')).toEqual({
+        phone: '2623071484',
+        town: 'ΒΑΡΔΑ',
+        name: 'ΛΕΥΚΑΔΙΤΗ Σ. ΓΕΩΡΓΙΑ',
+        address: 'ΠΑΤΡΩΝ - ΠΥΡΓΟΥ 100',
+      });
+    });
+
+    it('fails when the tables are not as many as the towns listed', () => {
+      expect(() => parseDutyTable(print().filter((item) => item.page !== 71))).toThrow(
+        'The decision names 11 towns and the PDF has 10 tables',
+      );
+    });
+
+    it('fails when the decision lists no towns, or one that is not known', () => {
+      expect(() => parseDutyTable(print().filter((item) => item.page !== 2))).toThrow(
+        /names no towns/,
+      );
+      const renamed = print().map((item) => ({
+        ...item,
+        text: item.text.replace('Ανδραβίδας', 'Πάτρας'),
+      }));
+      expect(() => parseDutyTable(renamed)).toThrow('Unknown town "Πάτρας"');
+    });
+  });
+
   it('fails when there is no town heading', () => {
     expect(() =>
       parseDutyTable(pages('p007-008').filter((item) => !/ 2026$/.test(item.text))),

@@ -200,6 +200,20 @@ describe('HttpClient', () => {
     }
   });
 
+  it("reports Imunify360's denial as blocked, which has no header to tell it by", async () => {
+    // What thess.guide answered GitHub's runners on 31 Dec 2026.
+    const denial = new Response(
+      '{"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"}',
+      { status: 403, headers: { server: 'nginx/1.31.9' } },
+    );
+    const { client, sleeps } = fake([denial, new Response('never asked')]);
+    const failure = await client.fetch('https://www.thess.guide/x').catch((e: unknown) => e);
+    expect(failure).toBeInstanceOf(BlockedError);
+    expect(String(failure)).toContain('(server: nginx/1.31.9): {"message": "Access denied by');
+    expect(client.requests).toBe(1);
+    expect(sleeps).toEqual([]);
+  });
+
   it('does not take a plain 403 for a challenge', async () => {
     const { client } = fake([new Response('Access denied', { status: 403 })]);
     const failure = await client.fetch('https://a.gr/').catch((e: unknown) => e);

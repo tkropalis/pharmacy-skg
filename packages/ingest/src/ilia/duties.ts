@@ -22,22 +22,29 @@ export interface IliaTown {
   readonly id: string;
   /** The heading as the table prints it. */
   readonly printed: string;
+  /** The name in the decision's list of towns, in the genitive ("των πόλεων Αμαλιάδας, …"). */
+  readonly listed: string;
   /** The name shown to people, which is also each pharmacy's locality. */
   readonly name: string;
 }
 
 export const ILIA_TOWNS: readonly IliaTown[] = [
-  { id: 'amaliada', printed: 'ΑΜΑΛΙΑΔΑ', name: 'Αμαλιάδα' },
-  { id: 'andravida', printed: 'ΑΝΔΡΑΒΙΔΑ', name: 'Ανδραβίδα' },
-  { id: 'ancient-olympia', printed: 'ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ', name: 'Αρχαία Ολυμπία' },
-  { id: 'varda', printed: 'ΒΑΡΔΑ', name: 'Βάρδα' },
-  { id: 'vartholomio', printed: 'ΒΑΡΘΟΛΟΜΙΟ', name: 'Βαρθολομιό' },
-  { id: 'gastouni', printed: 'ΓΑΣΤΟΥΝΗ', name: 'Γαστούνη' },
-  { id: 'zacharo', printed: 'ΖΑΧΑΡΩ', name: 'Ζαχάρω' },
-  { id: 'krestena', printed: 'ΚΡΕΣΤΕΝΑ', name: 'Κρέστενα' },
-  { id: 'lechaina', printed: 'ΛΕΧΑΙΝΑ', name: 'Λεχαινά' },
-  { id: 'pyrgos', printed: 'ΠΥΡΓΟΣ', name: 'Πύργος' },
-  { id: 'tragano', printed: 'ΤΡΑΓΑΝΟ', name: 'Τραγανό' },
+  { id: 'amaliada', printed: 'ΑΜΑΛΙΑΔΑ', listed: 'Αμαλιάδας', name: 'Αμαλιάδα' },
+  { id: 'andravida', printed: 'ΑΝΔΡΑΒΙΔΑ', listed: 'Ανδραβίδας', name: 'Ανδραβίδα' },
+  {
+    id: 'ancient-olympia',
+    printed: 'ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ',
+    listed: 'Αρχαίας Ολυμπίας',
+    name: 'Αρχαία Ολυμπία',
+  },
+  { id: 'varda', printed: 'ΒΑΡΔΑ', listed: 'Βάρδας', name: 'Βάρδα' },
+  { id: 'vartholomio', printed: 'ΒΑΡΘΟΛΟΜΙΟ', listed: 'Βαρθολομιού', name: 'Βαρθολομιό' },
+  { id: 'gastouni', printed: 'ΓΑΣΤΟΥΝΗ', listed: 'Γαστούνης', name: 'Γαστούνη' },
+  { id: 'zacharo', printed: 'ΖΑΧΑΡΩ', listed: 'Ζαχάρως', name: 'Ζαχάρω' },
+  { id: 'krestena', printed: 'ΚΡΕΣΤΕΝΑ', listed: 'Κρέστενας', name: 'Κρέστενα' },
+  { id: 'lechaina', printed: 'ΛΕΧΑΙΝΑ', listed: 'Λεχαινών', name: 'Λεχαινά' },
+  { id: 'pyrgos', printed: 'ΠΥΡΓΟΣ', listed: 'Πύργου', name: 'Πύργος' },
+  { id: 'tragano', printed: 'ΤΡΑΓΑΝΟ', listed: 'Τραγανού', name: 'Τραγανό' },
 ];
 
 const TOWN_BY_PRINTED = new Map(ILIA_TOWNS.map((town) => [matchKey(town.printed), town]));

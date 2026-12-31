@@ -21,6 +21,10 @@
  *   Όχι Δευτέρα");
  * - a name and an address can be merged into one run of text, or an address and a phone.
  *
+ * The 2027 table (Ψ25Ζ7Λ6-ΘΘΗ) is a print of another page, with whole rows and Varda's like the
+ * others', but it heads every town's table "Εκτύπωση εφημεριών" and never says which town it is.
+ * The decision's text names the towns in the order of the tables (`nameSections`).
+ *
  * So a row is found by its date and takes the cells that follow it up to the next date. Cells are
  * told apart by what they say (a phone is ten digits, hours have colons, "Ναι" or "Όχι") rather
  * than by where they are, and the two halves of a cut row are joined. Only the hours, the phone
@@ -32,6 +36,7 @@ import { isoWeekday } from '@pharmacy-skg/core';
 import type { TextItem } from '../pdf.ts';
 import type { Warning } from '../registry/build.ts';
 import { cleanDisplay, joinLines, matchKey, squash } from '../text.ts';
+import { ILIA_TOWNS } from './duties.ts';
 
 /** One duty: a town's pharmacy on a date, in the hours printed. */
 export interface TableRow {
@@ -62,7 +67,7 @@ export interface TablePharmacy {
 }
 
 export interface Table {
-  /** The year in the town headings ("ΑΜΑΛΙΑΔΑ 2026"). */
+  /** The year in the town headings ("ΑΜΑΛΙΑΔΑ 2026"), or of the dates where they name no town. */
   readonly year: number;
   readonly rows: readonly TableRow[];
   /** One per phone (or per name, where there is no phone): what most of its rows print. */
@@ -538,8 +543,60 @@ function readPage(
   return { rows, town: lastTown, year, held: nextHeld };
 }
 
+/** What heads each town's table in the 2027 print, in place of its name. */
+const UNNAMED_HEADING = 'Εκτύπωση εφημεριών';
+/** The decision's list of its towns: "των πόλεων Αμαλιάδας, … Πύργου & Τραγανού από 01-01-2027". */
+const TOWN_LIST = /των πόλεων (.+?) από \d/u;
+
+/** The towns the decision's text names, as their headings print them, in its order. */
+function listedTowns(text: string): string[] {
+  const list = TOWN_LIST.exec(text)?.[1];
+  if (list === undefined) {
+    throw new Error('The duty table names no towns: not in its headings, nor in its decision');
+  }
+  return list.split(/[,&]/).map((part) => {
+    const town = ILIA_TOWNS.find(({ listed }) => matchKey(listed) === matchKey(part));
+    if (!town) throw new Error(`Unknown town "${squash(part)}" in the duty table's decision`);
+    return town.printed;
+  });
+}
+
+/**
+ * The items with a town's heading ("ΑΜΑΛΙΑΔΑ 2027") in place of each "Εκτύπωση εφημεριών": the
+ * decision lists the towns in the order of their tables. Fails unless there is one table for each
+ * town listed, since a table more or less would give the others the wrong town. Items whose
+ * headings name the towns are returned as they are.
+ */
+function nameSections(items: readonly TextItem[]): readonly TextItem[] {
+  const isHeading = (item: TextItem) => squash(item.text) === UNNAMED_HEADING;
+  const first = items.findIndex(isHeading);
+  if (first < 0) return items;
+  const towns = listedTowns(
+    squash(
+      items
+        .slice(0, first)
+        .map((item) => item.text)
+        .join(' '),
+    ),
+  );
+  const headings = items.filter(isHeading).length;
+  if (headings !== towns.length || new Set(towns).size !== towns.length) {
+    throw new Error(`The decision names ${towns.length} towns and the PDF has ${headings} tables`);
+  }
+  const year = items
+    .slice(first)
+    .map((item) => DATE.exec(squash(item.text))?.[3])
+    .find((found) => found !== undefined);
+  if (year === undefined) throw new Error('No date in the duty table');
+  let next = 0;
+  return items.map((item) =>
+    isHeading(item) ? { ...item, text: `${towns[next++] ?? ''} ${year}` } : item,
+  );
+}
+
 /** Reads every row of the table from the PDF's text items (pdf.ts, `extractTextItems`). */
-export function parseDutyTable(items: readonly TextItem[]): Table {
+export function parseDutyTable(pdfItems: readonly TextItem[]): Table {
+  const items = nameSections(pdfItems);
   const warnings: Warning[] = [];
   const byPage = new Map<number, TextItem[]>();
   for (const item of items) byPage.set(item.page, [...(byPage.get(item.page) ?? []), item]);

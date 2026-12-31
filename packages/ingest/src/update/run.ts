@@ -65,7 +65,7 @@ export async function runUpdate({
     } catch (error) {
       if (isBlocked(error)) {
         (logger.warn ?? logger.error)(
-          `warning [blocked] ${pipeline.city.id}: its site answers this network with a bot challenge; the stored data is kept and goes stale: ${describeError(error)}`,
+          `warning [blocked] ${pipeline.city.id}: its site refuses this network as a bot; the stored data is kept and goes stale: ${describeError(error)}`,
         );
         continue;
       }

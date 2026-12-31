@@ -78,16 +78,24 @@ export async function describeResponse(response: Response, url: string): Promise
 }
 
 /**
- * A site that answered with a bot challenge (Cloudflare's `cf-mitigated: challenge`). It refuses
- * the network the run is on, not the request: efimeria.gr has answered GitHub's runners so since
- * 2 Nov 2026 and fscyclades.gr since 5 Nov, while both answer 200 from Greece. Asking again does
- * not help, and getting past a challenge is not ours to do (CLAUDE.md), so it is not retried.
+ * A site whose bot protection refused the run: Cloudflare's challenge (`cf-mitigated: challenge`)
+ * or Imunify360's denial. It refuses the network the run is on, not the request: efimeria.gr has
+ * answered GitHub's runners so since 2 Nov 2026 and fscyclades.gr since 5 Nov, while both answer
+ * 200 from Greece; thess.guide refused some runners' addresses on 27 and 31 Dec and answered
+ * others in between. Asking again does not help, and getting past a bot protection is not ours to
+ * do (CLAUDE.md), so it is not retried.
  */
 export class BlockedError extends Error {
   override readonly name = 'BlockedError';
 }
 
-/** Whether an error, or one it was caused by, is a bot challenge (`BlockedError`). */
+/**
+ * Imunify360's denial, a 403 with only this to tell it from a site's own: "Access denied by
+ * Imunify360 bot-protection. IPs used for automation should be whitelisted".
+ */
+const IMUNIFY_DENIAL = /Access denied by Imunify360 bot-protection/i;
+
+/** Whether an error, or one it was caused by, is a bot protection's refusal (`BlockedError`). */
 export function isBlocked(error: unknown): boolean {
   let current = error;
   for (let depth = 0; current && depth < 4; depth++) {
@@ -257,11 +265,15 @@ export class HttpClient {
         });
         this.onResponse(response);
         if (response.ok) return await read(response);
-        if (response.headers.get('cf-mitigated') === 'challenge') {
-          lastError = new BlockedError(await describeResponse(response, url));
+        const description = await describeResponse(response, url);
+        if (
+          response.headers.get('cf-mitigated') === 'challenge' ||
+          (response.status === 403 && IMUNIFY_DENIAL.test(description))
+        ) {
+          lastError = new BlockedError(description);
           break;
         }
-        lastError = new HttpStatusError(response.status, await describeResponse(response, url));
+        lastError = new HttpStatusError(response.status, description);
         if (response.status < 500 && response.status !== 429) break;
       } catch (error) {
         lastError = error;
