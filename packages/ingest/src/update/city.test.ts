@@ -504,7 +504,7 @@ describe('runUpdate', () => {
     });
     expect(code).toBe(0);
     expect(warnings).toEqual([
-      'warning [blocked] larisa: its site answers this network with a bot challenge; the stored data is kept and goes stale: BlockedError: HTTP 403 Forbidden for https://www.efimeria.gr/All (server: cloudflare; cf-mitigated: challenge): Just a moment...',
+      'warning [blocked] larisa: its site refuses this network as a bot; the stored data is kept and goes stale: BlockedError: HTTP 403 Forbidden for https://www.efimeria.gr/All (server: cloudflare; cf-mitigated: challenge): Just a moment...',
     ]);
     expect(logger.errors).toEqual([]);
     expect(await readJson(cityPaths('larisa', root).meta, MetaSchema)).toBeUndefined();
