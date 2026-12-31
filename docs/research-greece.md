@@ -270,7 +270,10 @@ Researched and built on 2 Nov 2026 (decision D29) [verified]. Both decisions are
   - 4,845 rows, a duty each, every town on every day of 2026 (Amaliada and Pyrgos have a night and a day pharmacy, Lechaina a second day pharmacy on 50 days, the others one pharmacy a day). 79 phones and, for Varda, six pharmacists named.
   - Row: date and weekday, hours ("08:00-17:00", "08:00-14:30 & 17:30-08:00", "08:00-08:00*"), name, address, phone, "Διανυκτερεύει" Ναι or Όχι. The small towns have one pharmacy on duty round the clock, with a "*" the table never explains. Varda's table is another: date, weekday, a "ΝΑΙ" for a holiday, the pharmacist, "ΔΙΑΝΥΚΤΕΡΕΥΣΗ", the area; no phone, no address, no hours.
   - A web page printed to PDF: cells wrap onto four lines, the columns move from page to page, a row cut at the end of a page has its hours and flag at the foot of the page and the rest at the top of the next (or the other way round), a row can be printed twice or as one line of text, and the table's header falls in the middle of a row. `ilia/table.ts` reads these; its tests use real pages (`fixtures/ilia/`).
-  - The year's table comes in December (the 2025 table, 6Ρ5Φ7Λ6-Ε70, on 24 Dec 2024), so the 2027 table is expected within weeks.
+  - The year's table comes in December (the 2025 table, 6Ρ5Φ7Λ6-Ε70, on 24 Dec 2024; the 2027 one on 30 Dec 2026).
+- **Duty table for 2027, Ψ25Ζ7Λ6-ΘΘΗ** [verified, 31 Dec 2026]: a 1.2 MB PDF of 172 pages with a text layer, dated 29 Dec 2026.
+  - Pages 1 and 2 are the decision, pages 3 to 5 the regular hours of eight towns (Varda, Vartholomio, Gastouni, Lechaina, Tragano, Zacharo, Krestena, Ancient Olympia), from page 6 a table for each town. Each is headed "Εκτύπωση εφημεριών" with no town; page 2 lists the towns in the tables' order, and every phone that was in the 2026 table is in the same town.
+  - 4,049 rows, every town on every day of 2027 but Amaliada (to 28 Feb) and Vartholomio (to 30 Jun). Varda's table is now like the others', with phones, addresses and `08:00-08:00*`.
 - **Regular hours, ΨΛΖΩ7Λ6-2Υ0:** "Υποχρεωτικό ωράριο λειτουργίας Φαρμακείων Φαρμακευτικού Συλλόγου Ηλείας έτους 2026", 6 pages, "per community, from 01-01-2026 to 31-12-2026", 40 hours a week each, a straight 08:00–16:00 in most.
   - Pyrgos, Varda, Gastouni, Zacharo, Tragano: Mon to Fri 08:00–16:00. Amaliada the same, 07:30–15:30 from 1 Jul to 31 Aug. Krestena 07:30–15:30. Ancient Olympia 08:30–13:30 and 18:00–21:00.
   - Andravida and Lechaina (winter): Mon, Wed 08:00–14:30; Tue, Thu, Fri 08:00–14:00 and 17:30–20:30. Vartholomio: Mon, Tue, Thu 08:00–14:00 and 17:30–20:30 (18:00–21:00 in summer), Wed, Fri 08:00–14:30, "afternoon closed".
@@ -432,7 +435,7 @@ On a phone, the 11,000 case means long main-thread tasks every minute.
   - Attica holiday on 14 Sep: 96ΒΙ7Λ7-ΧΛΣ.
   - Attica 2026–27 (13 May to 12 May), checked 8 Oct 2026: Central Athens ΨΔ8Π7Λ7-ΚΒΨ, North Athens Ψ1ΑΗ7Λ7-ΙΞ0 (amended 9ΛΤ07Λ7-149), West Athens Ψ3Δ17Λ7-8Δ0 (amended ΡΞΜΙ7Λ7-ΜΣΗ), West Attica ΡΩΡ47Λ7-ΠΞΡ (amended 96ΒΙ7Λ7-ΧΛΣ), all the same hours from the association's letter 1609/17.04.2026. South Athens and East Attica: nothing on Diavgeia for 2025 or 2026, searched by subject and by their directorates (78997, 80888). The seasons' dates are in none of them; the association's notice of 29 Oct 2024 (fsa.gr/6469-2) gives winter from 1 Nov.
   - Thessaly 2026: Karditsa ΨΞΡΤ7ΛΡ-0ΤΞ, Magnesia and the Sporades 9ΠΠΦ7ΛΡ-45Ρ; see Thessaly and Crete above.
-  - Ilia 2026: duty table ΡΣΦΞ7Λ6-2Κ3, regular hours ΨΛΖΩ7Λ6-2Υ0; see Ilia above.
+  - Ilia: duty tables ΡΣΦΞ7Λ6-2Κ3 (2026) and Ψ25Ζ7Λ6-ΘΘΗ (2027), regular hours ΨΛΖΩ7Λ6-2Υ0 (2026); see Ilia above.
 - **Laws:**
   - https://www.taxheaven.gr/law/4512/2018/arthro/257
   - https://www.taxheaven.gr/law/4613/2019/arthro/26

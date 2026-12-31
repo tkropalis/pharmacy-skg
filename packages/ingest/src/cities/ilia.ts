@@ -8,9 +8,9 @@
  *
  * The table is found by searching the open-data API each run, and read only when it is new: its
  * rows are kept in data/ilia/inputs/duty-table.json under its ADA and version (ilia/cache.ts), so
- * a run costs a few searches, not 212 pages. The 2027 table is expected in December and is found
- * the same way; a table that cannot be read in full fails the run and leaves the stored data as it
- * was.
+ * a run costs a few searches, not 212 pages. The next year's is posted in December (Ψ25Ζ7Λ6-ΘΘΗ
+ * for 2027, on 30 Dec 2026) and is found the same way; a table that cannot be read in full fails
+ * the run and leaves the stored data as it was.
  *
  * Other decisions change who is on duty: "Προσωρινή απαλλαγή από εφημερία" (a pharmacist
  * excused for months) and "προσωρινού κλεισίματος" (a pharmacy closed for days). They are free
@@ -52,7 +52,7 @@ const WESTERN_GREECE: Meta['sources'][number] = {
   id: 'pde',
   name: { el: 'Περιφέρεια Δυτικής Ελλάδας', en: 'Region of Western Greece' },
   url: 'https://diavgeia.gov.gr/',
-  note: 'Duty table ΡΣΦΞ7Λ6-2Κ3 and regular hours ΨΛΖΩ7Λ6-2Υ0, 2026 (diavgeia.gov.gr)',
+  note: 'Duty tables ΡΣΦΞ7Λ6-2Κ3 (2026) and Ψ25Ζ7Λ6-ΘΘΗ (2027), regular hours ΨΛΖΩ7Λ6-2Υ0 (2026) (diavgeia.gov.gr)',
 };
 
 /**
@@ -86,10 +86,23 @@ function datesOf(year: number): string[] {
   return dates;
 }
 
+/** The last day of each town's duties, by the town's heading. */
+function lastDays(table: Table): Map<string, string> {
+  const last = new Map<string, string>();
+  for (const { town, date } of table.rows) {
+    if (date > (last.get(town) ?? '')) last.set(town, date);
+  }
+  return last;
+}
+
+const isMonthEnd = (date: string) => addDays(date, 1).endsWith('-01');
+
 /**
  * What is wrong with a table read from a PDF, if anything: a town of the area missing, a day
  * without a duty in one, or any row or cell the reader could not make sense of. A table like
- * that is not published: it would leave days without a pharmacy on duty.
+ * that is not published: it would leave days without a pharmacy on duty. A town's duties may end
+ * before the year does, with a month: the 2027 table has Amaliada's to 28 Feb and Vartholomio's
+ * to 30 Jun. One that ends on any other day is taken for a table cut short.
  */
 export function tableProblems(table: Table): string[] {
   const problems = table.warnings.map((w) => `${w.code}: ${w.message}`);
@@ -100,18 +113,43 @@ export function tableProblems(table: Table): string[] {
     have.set(row.town, (have.get(row.town) ?? new Set<string>()).add(row.date));
   }
   const year = datesOf(table.year);
+  const last = lastDays(table);
   for (const town of ILIA_TOWNS) {
     const dates = have.get(town.printed);
     if (!dates) {
       problems.push(`no rows for ${town.printed}`);
       continue;
     }
-    const missing = year.filter((date) => !dates.has(date));
+    const end = last.get(town.printed) ?? '';
+    const missing = year.filter((date) => !dates.has(date) && (date < end || !isMonthEnd(end)));
     if (missing.length > 0) {
       problems.push(`${town.printed}: no duty on ${missing.length} days, from ${missing[0]}`);
     }
   }
   return problems;
+}
+
+/**
+ * Towns whose pharmacies were mostly another town's in the tables read before, by phone. The 2027
+ * table says which town is which only by their order, and a wrong one would send people to
+ * another town.
+ */
+export function misplacedTowns(table: Table, before: readonly CachedTable[]): string[] {
+  const townOf = new Map(
+    before.flatMap(({ pharmacies }) =>
+      pharmacies.flatMap(({ phone, town }) => (phone ? [[phone, town] as const] : [])),
+    ),
+  );
+  return ILIA_TOWNS.flatMap(({ printed }) => {
+    const known = table.pharmacies.flatMap(({ phone, town }) => {
+      const was = phone && town === printed ? townOf.get(phone) : undefined;
+      return was === undefined ? [] : [was];
+    });
+    const elsewhere = known.filter((town) => town !== printed);
+    return elsewhere.length * 2 > known.length
+      ? [`${printed}: ${elsewhere.length} of ${known.length} pharmacies were in ${elsewhere[0]}`]
+      : [];
+  });
 }
 
 /** The year a duty table is for, from its subject ("… Ηλείας έτους 2026"), or null. */
@@ -162,7 +200,7 @@ export function createIlia({ diavgeia, cache, readTable }: IliaDeps): CityPipeli
         }
         log(`diavgeia.gov.gr: reading ${decision.ada} (${decision.subject})`);
         const table = await readTable(await diavgeia.document(decision.ada));
-        const problems = tableProblems(table);
+        const problems = [...tableProblems(table), ...misplacedTowns(table, stored)];
         if (problems.length > 0) {
           throw new Error(
             `the duty table ${decision.ada} could not be read in full (${problems.length} problems): ` +
@@ -182,6 +220,15 @@ export function createIlia({ diavgeia, cache, readTable }: IliaDeps): CityPipeli
         const wanted = new Set([...dates].filter((date) => date.startsWith(`${table.year}-`)));
         const built = iliaDutyLists(table, wanted);
         failures.push(...built.warnings);
+        const last = lastDays(table);
+        for (const town of ILIA_TOWNS) {
+          const end = last.get(town.printed);
+          if (end === undefined || end === `${table.year}-12-31`) continue;
+          failures.push({
+            code: 'table-ends',
+            message: `${decision.ada} has ${town.name}'s duties only until ${end}`,
+          });
+        }
         for (const exemption of built.exempted) exempted.set(exemption.ada, exemption.who);
         for (const list of built.lists) {
           items.push({
