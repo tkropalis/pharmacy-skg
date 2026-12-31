@@ -7,9 +7,36 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T22:16:36.964Z"
+        "uploadedAt": "2026-12-31T12:27:07.200Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651042633",
+              "name": "ΑΛΧΑΖΟΒΑ ΜΑΡΙΝΑ",
+              "address": "ΙΩΑΝΝΙΝΩΝ 88, ΑΝΑΤΟΛΗ",
+              "locality": "Ιωάννινα",
+              "phone": "2651042633"
+            },
+            {
+              "pharmacyId": "2651025485",
+              "name": "ΖΥΓΟΥΡΗ ΜΑΡΙΑ",
+              "address": "ΧΑΡΙΛΑΟΥ ΤΡΙΚΟΥΠΗ 2",
+              "locality": "Ιωάννινα",
+              "phone": "2651025485"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 14:30& 18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,33 +74,6 @@
               "address": "ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΜΑΚΑΡΙΟΥ 38",
               "locality": "Ιωάννινα",
               "phone": "2651181270"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651042633",
-              "name": "ΑΛΧΑΖΟΒΑ ΜΑΡΙΝΑ",
-              "address": "ΙΩΑΝΝΙΝΩΝ 88, ΑΝΑΤΟΛΗ",
-              "locality": "Ιωάννινα",
-              "phone": "2651042633"
-            },
-            {
-              "pharmacyId": "2651025485",
-              "name": "ΖΥΓΟΥΡΗ ΜΑΡΙΑ",
-              "address": "ΧΑΡΙΛΑΟΥ ΤΡΙΚΟΥΠΗ 2",
-              "locality": "Ιωάννινα",
-              "phone": "2651025485"
             }
           ]
         }

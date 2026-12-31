@@ -7,7 +7,7 @@
       "name": "Μεσσηνία",
       "source": {
         "url": "https://messinia.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T22:17:26.744Z"
+        "uploadedAt": "2026-12-31T12:27:57.397Z"
       },
       "sections": [
         {
@@ -96,21 +96,21 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "heading": "08:00 ΕΩΣ 20:30",
           "hours": {
             "from": "08:00",
-            "to": "14:00",
+            "to": "20:30",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2721027683",
-              "name": "ΚΟΝΤΟΥ ΜΑΓΔΑΛΗΝΗ",
-              "address": "ΚΙΛΚΙΣ 11 & ΑΘΗΝΩΝ",
+              "pharmacyId": "2721042100",
+              "name": "ΟΙΚΟΝΟΜΑΚΗΣ ΜΙΧΑΗΛ",
+              "address": "ΦΑΡΩΝ 175",
               "locality": "Καλαμάτα",
-              "phone": "2721027683"
+              "phone": "2721042100"
             }
           ]
         },
@@ -150,21 +150,21 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
+          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
             "from": "08:00",
-            "to": "20:30",
+            "to": "14:00",
             "toNextDay": false
           },
           "extraHours": [],
           "notes": [],
           "entries": [
             {
-              "pharmacyId": "2721042100",
-              "name": "ΟΙΚΟΝΟΜΑΚΗΣ ΜΙΧΑΗΛ",
-              "address": "ΦΑΡΩΝ 175",
+              "pharmacyId": "2721023431",
+              "name": "ΔΕΜΠΕΓΙΩΤΗΣ ΦΩΤΙΟΣ",
+              "address": "ΠΛΑΤΩΝΟΣ 8",
               "locality": "Καλαμάτα",
-              "phone": "2721042100"
+              "phone": "2721023431"
             }
           ]
         }

@@ -7,29 +7,9 @@
       "name": "Καρδίτσα",
       "source": {
         "url": "https://karditsa.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T22:16:49.621Z"
+        "uploadedAt": "2026-12-31T12:27:19.694Z"
       },
       "sections": [
-        {
-          "kind": "on-duty",
-          "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2441073454",
-              "name": "ΤΑΜΠΑΚΗ ΑΡΓΥΡΩ - ΕΛΕΝΗ",
-              "address": "ΧΑΡΙΤΟΥ 13",
-              "locality": "Καρδίτσα",
-              "phone": "2441073454"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "8 ΠΡΩΙ - 9 ΒΡΑΔΥ",
@@ -47,6 +27,26 @@
               "address": "ΔΗΜ. ΛΑΠΠΑ 117",
               "locality": "Καρδίτσα",
               "phone": "2441022222"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "8 ΠΡΩΙ - 8 ΠΡΩΙ ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2441073454",
+              "name": "ΤΑΜΠΑΚΗ ΑΡΓΥΡΩ - ΕΛΕΝΗ",
+              "address": "ΧΑΡΙΤΟΥ 13",
+              "locality": "Καρδίτσα",
+              "phone": "2441073454"
             }
           ]
         }

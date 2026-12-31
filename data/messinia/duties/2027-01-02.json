@@ -7,7 +7,7 @@
       "name": "Μεσσηνία",
       "source": {
         "url": "https://messinia.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T11:59:41.760Z"
+        "uploadedAt": "2026-12-31T12:27:57.397Z"
       },
       "sections": [
         {
@@ -129,26 +129,6 @@
           ]
         },
         {
-          "kind": "saturday-extra",
-          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2721093090",
-              "name": "ΝΙΚΟΛΟΠΟΥΛΟΥ ΠΗΝΕΛΟΠΗ",
-              "address": "ΛΕΪ́ΚΩΝ 20",
-              "locality": "Καλαμάτα",
-              "phone": "2721093090"
-            }
-          ]
-        },
-        {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 20:30",
           "hours": {
@@ -165,6 +145,26 @@
               "address": "ΝΑΥΑΡΙΝΟΥ 27",
               "locality": "Καλαμάτα",
               "phone": "2721082575"
+            }
+          ]
+        },
+        {
+          "kind": "saturday-extra",
+          "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721093090",
+              "name": "ΝΙΚΟΛΟΠΟΥΛΟΥ ΠΗΝΕΛΟΠΗ",
+              "address": "ΛΕΪ́ΚΩΝ 20",
+              "locality": "Καλαμάτα",
+              "phone": "2721093090"
             }
           ]
         }

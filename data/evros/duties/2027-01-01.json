@@ -7,9 +7,29 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-30T22:16:06.147Z"
+        "uploadedAt": "2026-12-31T12:26:36.052Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551023378",
+              "name": "ΚΑΖΑΚΟΥ ΚΩΝΣΤΑΝΤΙΝΑ",
+              "address": "Λεωφ. Δημοκρατίας 355 (παραπλεύρως Παιδ. Σταθμού)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551023378"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "08:00-08:00",
@@ -109,26 +129,6 @@
               "address": "Πατριάρχου Κυρίλλου 113 (γεφ. Καλλιθέας-Παπαν/σίου)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551084110"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551023378",
-              "name": "ΚΑΖΑΚΟΥ ΚΩΝΣΤΑΝΤΙΝΑ",
-              "address": "Λεωφ. Δημοκρατίας 355 (παραπλεύρως Παιδ. Σταθμού)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551023378"
             }
           ]
         }
