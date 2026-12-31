@@ -7,9 +7,139 @@
       "name": "Κορινθία",
       "source": {
         "url": "https://korinthia.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T12:27:32.319Z"
+        "uploadedAt": "2026-12-31T21:56:08.913Z"
       },
       "sections": [
+        {
+          "kind": "overnight",
+          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
+          "hours": {
+            "from": "22:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741051751",
+              "name": "ΖΙΟΥΒΑ ΚΩΝΣΤΑΝΤΙΝΑ καιΣΙΑ Ο.Ε.",
+              "address": "ΒΡΑΧΑΤΙ",
+              "locality": "Βραχάτι",
+              "phone": "2741051751"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741022515",
+              "name": "ΚΛΕΠΕΤΣΑΝΗ Ν. ΖΩΗ",
+              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 23",
+              "locality": "Κόρινθος",
+              "phone": "2741022515"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741022515",
+              "name": "ΚΛΕΠΕΤΣΑΝΗ Ν. ΖΩΗ",
+              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 23",
+              "locality": "Κόρινθος",
+              "phone": "2741022515"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2742022206",
+              "name": "ΚΑΚΑΒΑΚΗΣ ΟΘΩΝΑΣ &ΣΙΑ Ε.Ε.",
+              "address": "ΠΛ. ΠΛΟΥΜΙΣΤΟΥ",
+              "locality": "Κιάτο",
+              "phone": "2742022206"
+            },
+            {
+              "pharmacyId": "2743022376",
+              "name": "Σ.Φ. ΑΛΟΓΟΓΙΑΝΝΗΣ ΒΛ.-ΣΚΟΥΛΑΡΙΚΗΣ Γ. καιΣΙΑ Ο.Ε.",
+              "address": "Π. ΤΣΑΛΔΑΡΗ 49",
+              "locality": "Ξυλόκαστρο",
+              "phone": "2743022376"
+            },
+            {
+              "pharmacyId": "2744300722",
+              "name": "ΤΣΙΑΜΗ Γ. ΠΑΝΑΓΙΩΤΑ",
+              "address": "Δ. ΜΑΤΣΗ 27",
+              "locality": "Λουτράκι",
+              "phone": "2744300722"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2741098085",
+              "name": "ΠΑΠΑΘΑΝΑΣΙΟΥ ΛΟΥΤΣΙΑΝΟ & ΣΙΑ Ο.Ε.",
+              "address": "ΧΙΛΙΟΜΟΔΙ",
+              "locality": "Χιλιομόδι",
+              "phone": "2741098085"
+            },
+            {
+              "pharmacyId": "6944332965",
+              "name": "Σ.Φ. ΔΗΜΗΤΡΙΟΥ Κ.-ΔΗΜΗΤΡΙΟΥ Π. Ο.Ε.",
+              "address": "ΦΛΟΙΟΥΝΤΟΣ 2",
+              "locality": "Νεμέα",
+              "phone": "6944332965"
+            },
+            {
+              "pharmacyId": "2741054232",
+              "name": "Σ.Φ. ΣΙΑΠΚΑΡΑΣ ΑΓΓΕΛΟΣ ΣΙΑΠΚΑΡΑ ΜΑΡΙΝΑ Ο.Ε.",
+              "address": "ΖΕΥΓΟΛΑΤΙΟ",
+              "locality": "Ζευγολατιό",
+              "phone": "2741054232"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -146,75 +276,6 @@
           ]
         },
         {
-          "kind": "on-duty",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2742022206",
-              "name": "ΚΑΚΑΒΑΚΗΣ ΟΘΩΝΑΣ &ΣΙΑ Ε.Ε.",
-              "address": "ΠΛ. ΠΛΟΥΜΙΣΤΟΥ",
-              "locality": "Κιάτο",
-              "phone": "2742022206"
-            },
-            {
-              "pharmacyId": "2743022376",
-              "name": "Σ.Φ. ΑΛΟΓΟΓΙΑΝΝΗΣ ΒΛ.-ΣΚΟΥΛΑΡΙΚΗΣ Γ. καιΣΙΑ Ο.Ε.",
-              "address": "Π. ΤΣΑΛΔΑΡΗ 49",
-              "locality": "Ξυλόκαστρο",
-              "phone": "2743022376"
-            },
-            {
-              "pharmacyId": "2744300722",
-              "name": "ΤΣΙΑΜΗ Γ. ΠΑΝΑΓΙΩΤΑ",
-              "address": "Δ. ΜΑΤΣΗ 27",
-              "locality": "Λουτράκι",
-              "phone": "2744300722"
-            }
-          ]
-        },
-        {
-          "kind": "on-duty",
-          "heading": "08:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ*",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741098085",
-              "name": "ΠΑΠΑΘΑΝΑΣΙΟΥ ΛΟΥΤΣΙΑΝΟ & ΣΙΑ Ο.Ε.",
-              "address": "ΧΙΛΙΟΜΟΔΙ",
-              "locality": "Χιλιομόδι",
-              "phone": "2741098085"
-            },
-            {
-              "pharmacyId": "6944332965",
-              "name": "Σ.Φ. ΔΗΜΗΤΡΙΟΥ Κ.-ΔΗΜΗΤΡΙΟΥ Π. Ο.Ε.",
-              "address": "ΦΛΟΙΟΥΝΤΟΣ 2",
-              "locality": "Νεμέα",
-              "phone": "6944332965"
-            },
-            {
-              "pharmacyId": "2741054232",
-              "name": "Σ.Φ. ΣΙΑΠΚΑΡΑΣ ΑΓΓΕΛΟΣ ΣΙΑΠΚΑΡΑ ΜΑΡΙΝΑ Ο.Ε.",
-              "address": "ΖΕΥΓΟΛΑΤΙΟ",
-              "locality": "Ζευγολατιό",
-              "phone": "2741054232"
-            }
-          ]
-        },
-        {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00 (ΠΡΟΑΙΡΕΤΙΚΗ ΜΕΣΗΜΒΡΙΝΗ ΔΙΑΚΟΠΗ)",
           "hours": {
@@ -231,67 +292,6 @@
               "address": "ΛΕΧΑΙΟ",
               "locality": "Λέχαιο",
               "phone": "2741082044"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "22:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ*",
-          "hours": {
-            "from": "22:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "onCall": true,
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741051751",
-              "name": "ΖΙΟΥΒΑ ΚΩΝΣΤΑΝΤΙΝΑ καιΣΙΑ Ο.Ε.",
-              "address": "ΒΡΑΧΑΤΙ",
-              "locality": "Βραχάτι",
-              "phone": "2741051751"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741022515",
-              "name": "ΚΛΕΠΕΤΣΑΝΗ Ν. ΖΩΗ",
-              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 23",
-              "locality": "Κόρινθος",
-              "phone": "2741022515"
-            }
-          ]
-        },
-        {
-          "kind": "overnight",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "17:30",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2741022515",
-              "name": "ΚΛΕΠΕΤΣΑΝΗ Ν. ΖΩΗ",
-              "address": "ΕΘΝ. ΑΝΤΙΣΤΑΣΗΣ 23",
-              "locality": "Κόρινθος",
-              "phone": "2741022515"
             }
           ]
         }

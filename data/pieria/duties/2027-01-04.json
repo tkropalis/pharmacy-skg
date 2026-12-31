@@ -7,29 +7,9 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T12:58:52.105Z"
+        "uploadedAt": "2026-12-31T21:56:59.093Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351079423",
-              "name": "Σ.Φ. ΑΛΚΙΒΙΑΔΗΣ & ΚΩΝΣΤΑΝΤΙΝΟΣ ΤΡΙΑΝΤΑΦΥΛΛΟΠΟΥΛΟΣ Ο.Ε.",
-              "address": "ΑΘ. ΔΙΑΚΟΥ 4",
-              "locality": "Κατερίνη",
-              "phone": "2351079423"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -87,26 +67,6 @@
           ]
         },
         {
-          "kind": "on-duty",
-          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
-          "hours": {
-            "from": "08:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2352021095",
-              "name": "ΝΤΟΡΑ ΔΗΜΗΤΡΑ",
-              "address": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ 102",
-              "locality": "Λιτόχωρο",
-              "phone": "2352021095"
-            }
-          ]
-        },
-        {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 08:00 - 14:30 & 17:30 - 8:00 ΕΠΟΜΕΝΗΣ",
           "hours": {
@@ -143,6 +103,46 @@
               "address": "ΕΙΡΗΝΗΣ 6",
               "locality": "Κατερίνη",
               "phone": "2351025789"
+            }
+          ]
+        },
+        {
+          "kind": "on-duty",
+          "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2352021095",
+              "name": "ΝΤΟΡΑ ΔΗΜΗΤΡΑ",
+              "address": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ 102",
+              "locality": "Λιτόχωρο",
+              "phone": "2352021095"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351079423",
+              "name": "Σ.Φ. ΑΛΚΙΒΙΑΔΗΣ & ΚΩΝΣΤΑΝΤΙΝΟΣ ΤΡΙΑΝΤΑΦΥΛΛΟΠΟΥΛΟΣ Ο.Ε.",
+              "address": "ΑΘ. ΔΙΑΚΟΥ 4",
+              "locality": "Κατερίνη",
+              "phone": "2351079423"
             }
           ]
         }

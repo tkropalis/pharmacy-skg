@@ -7,29 +7,9 @@
       "name": "Έβρος",
       "source": {
         "url": "https://evros.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T12:26:36.052Z"
+        "uploadedAt": "2026-12-31T21:55:12.677Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00-21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2551028396",
-              "name": "ΜΗΤΚΑΣ ΑΔΑΜΑΝΤΙΟΣ",
-              "address": "Ιωακ. Καβύρη 1 (πα/ρως ΟΤΕ)",
-              "locality": "Αλεξανδρούπολη",
-              "phone": "2551028396"
-            }
-          ]
-        },
         {
           "kind": "on-duty",
           "heading": "08:00-08:00",
@@ -129,6 +109,26 @@
               "address": "Ι. Καβύρη 36 (γωνία Βιζβύζη)",
               "locality": "Αλεξανδρούπολη",
               "phone": "2551021444"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2551028396",
+              "name": "ΜΗΤΚΑΣ ΑΔΑΜΑΝΤΙΟΣ",
+              "address": "Ιωακ. Καβύρη 1 (πα/ρως ΟΤΕ)",
+              "locality": "Αλεξανδρούπολη",
+              "phone": "2551028396"
             }
           ]
         }
