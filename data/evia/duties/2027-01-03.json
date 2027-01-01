@@ -7,7 +7,7 @@
       "name": "Εύβοια",
       "source": {
         "url": "https://evia.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T21:55:06.465Z"
+        "uploadedAt": "2027-01-01T12:54:52.585Z"
       },
       "sections": [
         {
@@ -67,6 +67,66 @@
         },
         {
           "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221074492",
+              "name": "ΛΙΑΚΑΤΑ ΠΑΝΑΓΙΩΤΑ",
+              "address": "ΚΑΛΑΜΑ 37",
+              "locality": "Χαλκίδα",
+              "phone": "2221074492"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025704",
+              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
+              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
+              "locality": "Χαλκίδα",
+              "phone": "2221025704"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
+          "hours": {
+            "from": "17:30",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2221025704",
+              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
+              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
+              "locality": "Χαλκίδα",
+              "phone": "2221025704"
+            }
+          ]
+        },
+        {
+          "kind": "day",
           "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
             "from": "08:00",
@@ -102,66 +162,6 @@
               "address": "ΦΑΒΙΕΡΟΥ 9",
               "locality": "Χαλκίδα",
               "phone": "2221087100"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "14:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221025704",
-              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
-              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
-              "locality": "Χαλκίδα",
-              "phone": "2221025704"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 21:00",
-          "hours": {
-            "from": "17:30",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221025704",
-              "name": "ΚΟΖΙΩΝΑ ΟΥΡΑΝΙΑ",
-              "address": "ΑΝ. ΜΑΡΓΑΡΙΤΗ 154",
-              "locality": "Χαλκίδα",
-              "phone": "2221025704"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2221074492",
-              "name": "ΛΙΑΚΑΤΑ ΠΑΝΑΓΙΩΤΑ",
-              "address": "ΚΑΛΑΜΑ 37",
-              "locality": "Χαλκίδα",
-              "phone": "2221074492"
             }
           ]
         }

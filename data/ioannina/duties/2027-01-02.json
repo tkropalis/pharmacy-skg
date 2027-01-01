@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T21:55:43.828Z"
+        "uploadedAt": "2027-01-01T12:55:29.634Z"
       },
       "sections": [
-        {
-          "kind": "overnight",
-          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
-          "hours": {
-            "from": "18:00",
-            "to": "08:00",
-            "toNextDay": true
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651067031",
-              "name": "ΜΗΤΡΙΚΑΣ ΔΗΜΗΤΡΙΟΣ",
-              "address": "ΣΤΑΥΡΟΥ ΝΙΑΡΧΟΥ 9",
-              "locality": "Ιωάννινα",
-              "phone": "2651067031"
-            }
-          ]
-        },
         {
           "kind": "day",
           "heading": "08:00 ΕΩΣ 21:00",
@@ -68,6 +48,26 @@
               "address": "ΒΗΛΑΡΑ 87 & ΒΟΡ.ΗΠΕΙΡΟΥ",
               "locality": "Ιωάννινα",
               "phone": "2651022329"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "18:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651067031",
+              "name": "ΜΗΤΡΙΚΑΣ ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΣΤΑΥΡΟΥ ΝΙΑΡΧΟΥ 9",
+              "locality": "Ιωάννινα",
+              "phone": "2651067031"
             }
           ]
         }

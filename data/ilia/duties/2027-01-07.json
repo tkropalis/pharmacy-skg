@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-07",
+  "groups": [
+    {
+      "id": "amaliada",
+      "name": "Αμαλιάδα",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-14:30 & 17:30-08:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2622022070",
+              "name": "ΚΑΡΡΑΣ ΑΝΤΩΝΙΟΣ",
+              "address": "ΚΑΛΑΒΡΥΤΩΝ 11",
+              "locality": "Αμαλιάδα",
+              "phone": "2622022070"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2622024880",
+              "name": "ΤΣΑΓΑΣ ΝΙΚΟΛΑΟΣ",
+              "address": "ΡΗΓΑ ΦΕΡΑΙΟΥ 14",
+              "locality": "Αμαλιάδα",
+              "phone": "2622024880"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00-14:30 & 17:30-08:00",
+          "hours": {
+            "from": "17:30",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2622022070",
+              "name": "ΚΑΡΡΑΣ ΑΝΤΩΝΙΟΣ",
+              "address": "ΚΑΛΑΒΡΥΤΩΝ 11",
+              "locality": "Αμαλιάδα",
+              "phone": "2622022070"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient-olympia",
+      "name": "Αρχαία Ολυμπία",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2624022000",
+              "name": "ΠΑΠΑΒΑΣΙΛΕΙΟΥ ΔΗΜΗΤΡΙΟΣ",
+              "address": "ΚΟΝΔΥΛΗ ΠΡΑΞΙΤΕΛΗ 60",
+              "locality": "Αρχαία Ολυμπία",
+              "phone": "2624022000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andravida",
+      "name": "Ανδραβίδα",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623055080",
+              "name": "ΒΛΑΓΚΟΥΛΗΣ ΒΑΣΙΛΕΙΟΣ",
+              "address": "ΝΙΚ. ΓΚΟΥΤΖΟΥΡΗ 60",
+              "locality": "Ανδραβίδα",
+              "phone": "2623055080"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gastouni",
+      "name": "Γαστούνη",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623032584",
+              "name": "ΤΣΟΥΚΑΛΑ ΑΦΡΟΔΙΤΗ",
+              "address": "ΓΕΩΡ. ΣΙΣΙΝΗ 145",
+              "locality": "Γαστούνη",
+              "phone": "2623032584"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "krestena",
+      "name": "Κρέστενα",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2625022133",
+              "name": "ΜΑΡΑΓΚΟΥ ΕΛΕΝΗ",
+              "address": "ΞΕΝΟΦΩΝΤΟΣ 119",
+              "locality": "Κρέστενα",
+              "phone": "2625022133"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lechaina",
+      "name": "Λεχαινά",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623022742",
+              "name": "ΠΑΠΑΔΟΠΟΥΛΟΥ ΔΗΜΗΤΡΑ",
+              "address": "ΨΥΧΟΓΙΟΥ 19",
+              "locality": "Λεχαινά",
+              "phone": "2623022742"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyrgos",
+      "name": "Πύργος",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00-14:30 & 18:00-08:00",
+          "hours": {
+            "from": "08:00",
+            "to": "14:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2621026800",
+              "name": "ΚΟΡΚΟΛΗ ΕΛΕΝΗ",
+              "address": "ΜΑΝΩΛΟΠΟΥΛΟΥ 1",
+              "locality": "Πύργος",
+              "phone": "2621026800"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00-20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2621034655",
+              "name": "ΒΑΡΔΑΜΙΔΗΣ ΝΙΚΟΛΑΟΣ",
+              "address": "ΕΡΜΟΥ 2",
+              "locality": "Πύργος",
+              "phone": "2621034655"
+            }
+          ]
+        },
+        {
+          "kind": "overnight",
+          "heading": "08:00-14:30 & 18:00-08:00",
+          "hours": {
+            "from": "18:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2621026800",
+              "name": "ΚΟΡΚΟΛΗ ΕΛΕΝΗ",
+              "address": "ΜΑΝΩΛΟΠΟΥΛΟΥ 1",
+              "locality": "Πύργος",
+              "phone": "2621026800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tragano",
+      "name": "Τραγανό",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623061303",
+              "name": "ΜΠΑΚΟΠΟΥΛΟΥ ΑΡΤΕΜΙΣ",
+              "address": "ΑΡΧΑΙΑΣ ΟΛΥΜΠΙΑΣ 54",
+              "locality": "Τραγανό",
+              "phone": "2623061303"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "varda",
+      "name": "Βάρδα",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623071601",
+              "name": "Σ.Φ. ΘΕΟΔΩΡΑΣ ΧΟΥΝΤΡΑ -ΔΗΜΗΤΡΑΣ ΧΟΥΝΤΡΑ Ο.Ε.",
+              "address": "ΑΓ.ΝΙΚΟΛΑΟΥ 6",
+              "locality": "Βάρδα",
+              "phone": "2623071601"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vartholomio",
+      "name": "Βαρθολομιό",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2623041300",
+              "name": "Σ.Φ. ΜΑΚΡΥΔΗΜΑ ΧΑΡΑΛΑΜΠΙΑ ΚΑΙ ΣΔΟΥΓΑΣ ΑΛΕΞΑΝΔΡΟΣ",
+              "address": "ΑΝΔΡΕΑ ΠΑΠΑΝΔΡΕΟΥ 17",
+              "locality": "Βαρθολομιό",
+              "phone": "2623041300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zacharo",
+      "name": "Ζαχάρω",
+      "source": {
+        "url": "https://diavgeia.gov.gr/decision/view/Ψ25Ζ7Λ6-ΘΘΗ",
+        "uploadedAt": "2026-12-30T12:02:48.804Z"
+      },
+      "sections": [
+        {
+          "kind": "on-duty",
+          "heading": "08:00-08:00*",
+          "hours": {
+            "from": "08:00",
+            "to": "08:00",
+            "toNextDay": true
+          },
+          "onCall": true,
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2625032300",
+              "name": "ΤΕΡΖΗΣ ΓΕΩΡΓΙΟΣ",
+              "address": "ΕΡΜΟΥ 9",
+              "locality": "Ζαχάρω",
+              "phone": "2625032300"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

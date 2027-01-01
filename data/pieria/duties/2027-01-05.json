@@ -7,9 +7,29 @@
       "name": "Πιερία",
       "source": {
         "url": "https://pieria.efhmeries.gr/",
-        "uploadedAt": "2026-12-31T21:56:59.093Z"
+        "uploadedAt": "2027-01-01T12:56:44.631Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2351035148",
+              "name": "ΤΣΙΟΥΜΑΝΗ ΕΛΕΝΗ",
+              "address": "ΣΒΟΡΩΝΟΥ 16 & Δ. ΓΟΥΝΑΡΗ ΓΩΝΙΑ",
+              "locality": "Κατερίνη",
+              "phone": "2351035148"
+            }
+          ]
+        },
         {
           "kind": "on-duty",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 8:00 ΕΠΟΜΕΝΗΣ*",
@@ -123,26 +143,6 @@
               "address": "ΠΛ. ΔΗΜΑΡΧΕΙΟΥ 10",
               "locality": "Κατερίνη",
               "phone": "2351029128"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2351035148",
-              "name": "ΤΣΙΟΥΜΑΝΗ ΕΛΕΝΗ",
-              "address": "ΣΒΟΡΩΝΟΥ 16 & Δ. ΓΟΥΝΑΡΗ ΓΩΝΙΑ",
-              "locality": "Κατερίνη",
-              "phone": "2351035148"
             }
           ]
         }
