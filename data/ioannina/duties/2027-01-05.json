@@ -7,29 +7,9 @@
       "name": "Ιωάννινα",
       "source": {
         "url": "https://ioannina.efhmeries.gr/",
-        "uploadedAt": "2027-01-01T12:55:29.634Z"
+        "uploadedAt": "2027-01-01T22:19:57.586Z"
       },
       "sections": [
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 21:00",
-          "hours": {
-            "from": "08:00",
-            "to": "21:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2651027681",
-              "name": "ΣΑΛΤΑΣ ΠΑΝΑΓΙΩΤΗΣ",
-              "address": "ΚΡΥΣΤΑΛΛΗ 4",
-              "locality": "Ιωάννινα",
-              "phone": "2651027681"
-            }
-          ]
-        },
         {
           "kind": "overnight",
           "heading": "21:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
@@ -47,6 +27,26 @@
               "address": "ΔΩΔΩΝΗΣ 2",
               "locality": "Ιωάννινα",
               "phone": "2651023658"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 21:00",
+          "hours": {
+            "from": "08:00",
+            "to": "21:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2651027681",
+              "name": "ΣΑΛΤΑΣ ΠΑΝΑΓΙΩΤΗΣ",
+              "address": "ΚΡΥΣΤΑΛΛΗ 4",
+              "locality": "Ιωάννινα",
+              "phone": "2651027681"
             }
           ]
         }

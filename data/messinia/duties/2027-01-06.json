@@ -7,7 +7,7 @@
       "name": "Μεσσηνία",
       "source": {
         "url": "https://messinia.efhmeries.gr/",
-        "uploadedAt": "2027-01-01T12:56:19.429Z"
+        "uploadedAt": "2027-01-01T22:20:47.131Z"
       },
       "sections": [
         {
@@ -130,26 +130,6 @@
         },
         {
           "kind": "day",
-          "heading": "08:00 ΕΩΣ 20:30",
-          "hours": {
-            "from": "08:00",
-            "to": "20:30",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2721096444",
-              "name": "ΚΑΜΙΝΙΩΤΗΣ ΣΤΕΦΑΝΟΣ",
-              "address": "ΦΙΛΕΛΛΗΝΩΝ 52",
-              "locality": "Καλαμάτα",
-              "phone": "2721096444"
-            }
-          ]
-        },
-        {
-          "kind": "day",
           "heading": "08:00 ΕΩΣ 14:00 ΚΑΙ 17:00 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ ΗΜΕΡΑΣ",
           "hours": {
             "from": "08:00",
@@ -165,6 +145,26 @@
               "address": "ΑΡΤΕΜΙΔΟΣ 103",
               "locality": "Καλαμάτα",
               "phone": "2721021460"
+            }
+          ]
+        },
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 20:30",
+          "hours": {
+            "from": "08:00",
+            "to": "20:30",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2721096444",
+              "name": "ΚΑΜΙΝΙΩΤΗΣ ΣΤΕΦΑΝΟΣ",
+              "address": "ΦΙΛΕΛΛΗΝΩΝ 52",
+              "locality": "Καλαμάτα",
+              "phone": "2721096444"
             }
           ]
         }
