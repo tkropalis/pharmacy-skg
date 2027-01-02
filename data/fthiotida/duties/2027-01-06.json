@@ -7,9 +7,29 @@
       "name": "Φθιώτιδα",
       "source": {
         "url": "https://fthiotida.efhmeries.gr/",
-        "uploadedAt": "2027-01-01T22:21:36.939Z"
+        "uploadedAt": "2027-01-02T11:37:11.844Z"
       },
       "sections": [
+        {
+          "kind": "day",
+          "heading": "08:00 ΕΩΣ 22:00",
+          "hours": {
+            "from": "08:00",
+            "to": "22:00",
+            "toNextDay": false
+          },
+          "extraHours": [],
+          "notes": [],
+          "entries": [
+            {
+              "pharmacyId": "2231030900",
+              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
+              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
+              "locality": "Λαμία",
+              "phone": "2231030900"
+            }
+          ]
+        },
         {
           "kind": "day",
           "heading": "ΔΙΑΝΥΚΤΕΡΕΥΕΙ 8:00 ΕΩΣ 14:00 & 17:30 ΕΩΣ 08:00 ΕΠΟΜΕΝΗΣ",
@@ -103,26 +123,6 @@
               "address": "ΛΑΜΙΑΣ 7",
               "locality": "Στυλίδα",
               "phone": "2238023928"
-            }
-          ]
-        },
-        {
-          "kind": "day",
-          "heading": "08:00 ΕΩΣ 22:00",
-          "hours": {
-            "from": "08:00",
-            "to": "22:00",
-            "toNextDay": false
-          },
-          "extraHours": [],
-          "notes": [],
-          "entries": [
-            {
-              "pharmacyId": "2231030900",
-              "name": "Σ.Φ. ΜΟΣΧΟΥ ΕΛΕΝΗ - ΚΩΣΤΗΣ ΑΘΑΝΑΣΙΟΣ",
-              "address": "ΔΡΟΣΟΠΟΥΛΟΥ 1",
-              "locality": "Λαμία",
-              "phone": "2231030900"
             }
           ]
         },
