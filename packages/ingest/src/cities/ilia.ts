@@ -52,7 +52,7 @@ const WESTERN_GREECE: Meta['sources'][number] = {
   id: 'pde',
   name: { el: 'Περιφέρεια Δυτικής Ελλάδας', en: 'Region of Western Greece' },
   url: 'https://diavgeia.gov.gr/',
-  note: 'Duty tables ΡΣΦΞ7Λ6-2Κ3 (2026) and Ψ25Ζ7Λ6-ΘΘΗ (2027), regular hours ΨΛΖΩ7Λ6-2Υ0 (2026) (diavgeia.gov.gr)',
+  note: 'Duty tables ΡΣΦΞ7Λ6-2Κ3 (2026) and Ψ25Ζ7Λ6-ΘΘΗ (2027), regular hours ΨΛΖΩ7Λ6-2Υ0 (2026) and 99387Λ6-0ΓΧ (2027) (diavgeia.gov.gr)',
 };
 
 /**
@@ -61,8 +61,22 @@ const WESTERN_GREECE: Meta['sources'][number] = {
  * Panagopoulou, a partner of Bafi, whose pharmacy keeps serving), a pharmacy that is not in the
  * table (Kypriotis, 12 Jun 2026; Tsiklira, 1 Jul 2026), and Kampitsi's, which ended on 30 Jan
  * 2026. Those that take duties off the table are in `EXEMPTIONS`.
+ *
+ * For 2027, against the table of 30 Dec 2026: the exemptions of 11 Dec 2026 and the closures of
+ * Tsiklira and Kypriotis (to 30 Jun) are of pharmacies it leaves out or that a partner keeps
+ * serving, and Bachourou's closure (11 to 17 May) falls on no duty of hers
+ * (docs/research-greece.md).
  */
-const REVIEWED = new Set(['9ΦΝΖ7Λ6-9ΡΨ', 'Ψ7857Λ6-3ΞΞ', 'ΨΦΦΡ7Λ6-ΔΥΛ', 'ΡΘ1Ξ7Λ6-ΟΞΑ']);
+const REVIEWED = new Set([
+  '9ΦΝΖ7Λ6-9ΡΨ',
+  'Ψ7857Λ6-3ΞΞ',
+  'ΨΦΦΡ7Λ6-ΔΥΛ',
+  'ΡΘ1Ξ7Λ6-ΟΞΑ',
+  'ΨΚ1Η7Λ6-ΟΝΑ',
+  '9ΝΒΧ7Λ6-ΨΛΩ',
+  'Ρ9ΙΑ7Λ6-70Ψ',
+  'ΨΙΟ67Λ6-ΠΙ3',
+]);
 
 /** What the pipeline needs of Diavgeia (the client, or a test's). */
 export interface DiavgeiaSource {

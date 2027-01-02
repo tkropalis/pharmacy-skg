@@ -300,15 +300,37 @@ describe('Ilia', () => {
     expect(hours(winter, 'patras')).toEqual([]);
   });
 
-  it('counts only while the decision is in force, from 1 Jan to 31 Dec 2026', () => {
+  it('has the 2027 decision (99387Λ6-0ΓΧ), with no summer hours of its own for Amaliada', () => {
+    // Monday 4, Tuesday 5 and Friday 8 Jan; Tuesday 13 Jul 2027.
+    for (const group of ['pyrgos', 'amaliada', 'varda', 'gastouni', 'zacharo', 'tragano']) {
+      for (const date of ['2027-01-04', '2027-07-13', '2027-12-31']) {
+        expect(hours(date, group), `${group} ${date}`).toEqual(['08:00-16:00']);
+      }
+    }
+    expect(hours('2027-01-04', 'krestena')).toEqual(['07:30-15:30']);
+    expect(hours('2027-01-04', 'ancient-olympia')).toEqual(['08:30-13:30', '18:00-21:00']);
+    for (const group of ['andravida', 'lechaina']) {
+      expect(hours('2027-01-04', group), group).toEqual(['08:00-14:30']);
+      expect(hours('2027-01-05', group), group).toEqual(['08:00-14:00', '17:30-20:30']);
+    }
+    expect(hours('2027-07-13', 'andravida')).toEqual(['08:00-14:00', '17:30-20:30']);
+    expect(hours('2027-07-13', 'lechaina')).toEqual([]);
+    expect(hours('2027-01-05', 'vartholomio')).toEqual(['08:00-14:00', '17:30-20:30']);
+    expect(hours('2027-01-08', 'vartholomio')).toEqual(['08:00-14:30']);
+    expect(hours('2027-07-13', 'vartholomio')).toEqual(['08:00-14:00', '18:00-21:00']);
+  });
+
+  it('counts only while a decision is in force, from 1 Jan 2026 to 31 Dec 2027', () => {
     expect(hasRegularHours('ilia', '2025-12-31')).toBe(false);
     expect(hasRegularHours('ilia', '2026-01-01')).toBe(true);
     expect(hasRegularHours('ilia', '2026-12-31')).toBe(true);
-    expect(hasRegularHours('ilia', '2027-01-01')).toBe(false);
-    expect(hours('2027-01-05', 'pyrgos')).toEqual([]);
+    expect(hasRegularHours('ilia', '2027-01-01')).toBe(true);
+    expect(hasRegularHours('ilia', '2027-12-31')).toBe(true);
+    expect(hasRegularHours('ilia', '2028-01-01')).toBe(false);
+    expect(hours('2028-01-04', 'pyrgos')).toEqual([]);
   });
 
-  it("has hours for every community on every weekday of the year but Lechaina's summer", () => {
+  it("has hours for every community on every weekday of 2026 and 2027 but Lechaina's summer", () => {
     const groups = [
       'pyrgos',
       'amaliada',
@@ -322,12 +344,12 @@ describe('Ilia', () => {
       'varda',
       'zacharo',
     ];
-    for (let day = 0; day < 365; day++) {
+    for (let day = 0; day < 730; day++) {
       const date = new Date(Date.UTC(2026, 0, 1 + day));
       const iso = date.toISOString().slice(0, 10);
       if (date.getUTCDay() === 0 || date.getUTCDay() === 6) continue;
       for (const group of groups) {
-        const gap = group === 'lechaina' && iso >= '2026-07-01' && iso <= '2026-08-31';
+        const gap = group === 'lechaina' && iso.slice(5) >= '07-01' && iso.slice(5) <= '08-31';
         expect(hours(iso, group).length > 0, `${group} ${iso}`).toBe(!gap);
       }
     }

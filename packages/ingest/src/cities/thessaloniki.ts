@@ -95,6 +95,16 @@ export const thessaloniki: CityPipeline = {
         if (list.date !== link.date) {
           log(`  note: ${link.url} is named ${link.date} but lists ${list.date}`);
         }
+        // The generator prints a day with no duties entered as a title and a footer (1 to 7 Jan
+        // 2027). The parser throws on text it cannot place, so no sections means the source has
+        // published nothing for the day, not a misread: hence not an "unreadable" code.
+        if (list.sections.length === 0) {
+          failures.push({
+            code: 'empty-list',
+            message: `${list.date} ${list.groupId}: the PDF names no pharmacies (${link.url})`,
+          });
+          continue;
+        }
         items.push({ list, source: { url: link.url, uploadedAt: link.uploadedAt } });
       } catch (error) {
         // Report and carry on: validation fails the run if this leaves today's or tomorrow's

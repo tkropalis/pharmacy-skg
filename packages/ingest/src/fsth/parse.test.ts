@@ -37,6 +37,8 @@ describe('parseDutyList on real ΦΣΘ PDFs', () => {
     for (const file of files) {
       const list = await parseFixture(file);
       expect(`${list.date}_${list.groupId}.pdf`).toBe(file);
+      // Published empty by the association.
+      if (file !== '2027-01-02_metro.pdf') expect(list.sections.length).toBeGreaterThan(0);
       for (const section of list.sections) expect(section.entries.length).toBeGreaterThan(0);
     }
   });
@@ -150,6 +152,14 @@ describe('parseDutyList on real ΦΣΘ PDFs', () => {
       name: 'ΚΑΠΝΑ ΖΩΗ',
       address: 'ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΗΣ 38',
       phone: '2391021224',
+    });
+  });
+
+  it('reads a PDF with a title and no pharmacies as a list without sections', async () => {
+    expect(await parseFixture('2027-01-02_metro.pdf')).toMatchObject({
+      groupId: 'metro',
+      date: '2027-01-02',
+      sections: [],
     });
   });
 

@@ -168,8 +168,11 @@ const MAGNESIA_REGULAR: readonly RegularHoursPeriod[] = [
  * decision's "ΧΕΙΜΕΡΙΝΟ" is 1 Jan to 30 Jun and 1 Sep to 31 Dec, its "ΘΕΡΙΝΟ" 1 Jul to 31 Aug, where
  * it has two. Lechaina's summer table is left out, being read two ways: it prints 8:00 14:30 and
  * 18:00 21:00 on Tuesday, Thursday and Friday, which is 9.5 hours, and 9,00 as the day's hours,
- * as in its winter table (14:00). The decision runs out on 31 Dec 2026; the next is expected in
- * December.
+ * as in its winter table (14:00). It ran out on 31 Dec 2026.
+ *
+ * 99387Λ6-0ΓΧ of 11 Dec 2026 sets the same hours for 1 Jan to 31 Dec 2027, but for Amaliada, whose
+ * summer is now 08:00–16:00 like its winter. Lechaina's summer table is the same as in 2026 and
+ * left out again. The next decision is expected in December 2027.
  */
 const ILIA_DECISION = 'Περιφέρεια Δυτικής Ελλάδας, ΨΛΖΩ7Λ6-2Υ0 (16 Dec 2025)';
 const ILIA_WINTER = { from: '2026-01-01', to: '2026-06-30' } as const;
@@ -264,6 +267,59 @@ const ILIA_REGULAR: readonly RegularHoursPeriod[] = [
   },
 ];
 
+const ILIA_DECISION_2027 = 'Περιφέρεια Δυτικής Ελλάδας, 99387Λ6-0ΓΧ (11 Dec 2026)';
+const ILIA_2027 = { from: '2027-01-01', to: '2027-12-31' } as const;
+const ILIA_WINTER_2027 = { from: '2027-01-01', to: '2027-06-30' } as const;
+const ILIA_AUTUMN_2027 = { from: '2027-09-01', to: '2027-12-31' } as const;
+const ILIA_SUMMER_2027 = { from: '2027-07-01', to: '2027-08-31' } as const;
+
+const ILIA_REGULAR_2027: readonly RegularHoursPeriod[] = [
+  {
+    ...ILIA_2027,
+    groups: ['pyrgos', 'amaliada', 'varda', 'gastouni', 'zacharo', 'tragano'],
+    days: weekdays(...ILIA_RUN),
+    source: `${ILIA_DECISION_2027}; 08:00–16:00 all year`,
+  },
+  {
+    ...ILIA_2027,
+    groups: ['krestena'],
+    days: weekdays({ from: '07:30', to: '15:30' }),
+    source: `${ILIA_DECISION_2027}; Krestena, no seasons`,
+  },
+  {
+    ...ILIA_2027,
+    groups: ['ancient-olympia'],
+    days: weekdays({ from: '08:30', to: '13:30' }, { from: '18:00', to: '21:00' }),
+    source: `${ILIA_DECISION_2027}; Ancient Olympia, no seasons`,
+  },
+  {
+    ...ILIA_2027,
+    groups: ['andravida'],
+    days: ilia1430({ from: '17:30', to: '20:30' }),
+    source: `${ILIA_DECISION_2027}; Andravida, no seasons`,
+  },
+  ...[ILIA_WINTER_2027, ILIA_AUTUMN_2027].flatMap((season): RegularHoursPeriod[] => [
+    {
+      ...season,
+      groups: ['lechaina'],
+      days: ilia1430({ from: '17:30', to: '20:30' }),
+      source: `${ILIA_DECISION_2027}; Lechaina, winter`,
+    },
+    {
+      ...season,
+      groups: ['vartholomio'],
+      days: iliaVartholomio({ from: '17:30', to: '20:30' }),
+      source: `${ILIA_DECISION_2027}; Vartholomio, winter`,
+    },
+  ]),
+  {
+    ...ILIA_SUMMER_2027,
+    groups: ['vartholomio'],
+    days: iliaVartholomio({ from: '18:00', to: '21:00' }),
+    source: `${ILIA_DECISION_2027}; Vartholomio, summer`,
+  },
+];
+
 /** Corfu's Monday to Friday: Wednesday a long morning, the other four a morning and an afternoon. */
 function corfuWeek(afternoon: TimeRange): RegularHoursPeriod['days'] {
   const split: readonly TimeRange[] = [{ from: '08:30', to: '14:00' }, afternoon];
@@ -311,7 +367,7 @@ export const REGULAR_HOURS: Readonly<Record<string, readonly RegularHoursPeriod[
   corfu: CORFU_REGULAR,
   karditsa: KARDITSA_REGULAR,
   magnesia: MAGNESIA_REGULAR,
-  ilia: ILIA_REGULAR,
+  ilia: [...ILIA_REGULAR, ...ILIA_REGULAR_2027],
 };
 
 /**
